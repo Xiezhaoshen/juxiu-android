@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <com.benben.widget.ToolBarView
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:setTitleText="创建公会" />
+
+            <com.allen.library.shape.ShapeLinearLayout
+                android:id="@+id/ll_exam_status"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_34"
+                android:layout_marginHorizontal="@dimen/dp_16"
+                android:layout_marginTop="@dimen/dp_4"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                app:shapeCornersRadius="@dimen/dp_8"
+                app:shapeSolidColor="#FFBF6D"
+                tools:visibility="visible">
+
+                <ImageView
+                    android:id="@+id/iv_exam_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/dp_8"
+                    tools:src="@mipmap/ic_exam_success" />
+
+                <TextView
+                    android:id="@+id/tv_exam_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:textColor="@color/color_063A52"
+                    android:textSize="@dimen/sp_12"
+                    tools:text="审核未通过" />
+
+                <TextView
+                    android:id="@+id/tv_reason"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/dp_12"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="@dimen/sp_12"
+                    android:visibility="gone"
+                    tools:text="拒绝原因：人数太少" />
+            </com.allen.library.shape.ShapeLinearLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginTop="@dimen/dp_30">
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/iv_header"
+                    android:layout_width="102dp"
+                    android:layout_height="102dp"
+                    android:layout_centerInParent="true"
+                    android:scaleType="centerCrop"
+                    android:src="@mipmap/ic_add_img"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:riv_oval="true" />
+
+                <LinearLayout
+                    android:id="@+id/iv_camera"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/shape_main_25radius"
+                    android:gravity="center"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="2dp"
+                    app:layout_constraintBottom_toBottomOf="@id/iv_header"
+                    app:layout_constraintEnd_toEndOf="@id/iv_header"
+                    app:layout_constraintStart_toStartOf="@id/iv_header">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:src="@mipmap/ic_familt_avatar_tips" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="更换"
+                        android:textColor="@color/color_063A52"
+                        android:textSize="10sp" />
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="@dimen/dp_16"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingBottom="@dimen/dp_16">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_24"
+                        android:text="公会名称"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/sp_16" />
+
+                    <EditText
+                        android:id="@+id/et_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:background="@drawable/shape_212121_8"
+                        android:hint="请输入公会名称"
+                        android:maxLength="8"
+                        android:padding="12dp"
+                        android:singleLine="true"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/color_FFFFFF_40"
+                        android:textSize="@dimen/sp_14" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_26"
+                        android:text="公会类型"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/sp_16" />
+
+                    <EditText
+                        android:id="@+id/et_type"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:background="@drawable/shape_212121_8"
+                        android:inputType="number"
+                        android:maxLength="6"
+                        android:padding="12dp"
+                        android:singleLine="true"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/color_FFFFFF_40"
+                        android:textSize="@dimen/sp_14" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_26"
+                        android:text="公会主播人数"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/sp_16" />
+
+                    <EditText
+                        android:id="@+id/et_people_number"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:background="@drawable/shape_212121_8"
+                        android:hint="请输入数量"
+                        android:inputType="number"
+                        android:maxLength="6"
+                        android:padding="12dp"
+                        android:singleLine="true"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/color_FFFFFF_40"
+                        android:textSize="@dimen/sp_14" />
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_26"
+                        android:text="公会联系人"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/sp_16" />
+
+                    <EditText
+                        android:id="@+id/et_user_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:background="@drawable/shape_212121_8"
+                        android:hint="请输入联系人"
+                        android:maxLength="6"
+                        android:padding="12dp"
+                        android:singleLine="true"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/color_FFFFFF_40"
+                        android:textSize="@dimen/sp_14" />
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_26"
+                        android:text="公会联系方式"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/sp_16" />
+
+                    <EditText
+                        android:id="@+id/et_user_phone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:background="@drawable/shape_212121_8"
+                        android:hint="请输入联系方式"
+                        android:inputType="number"
+                        android:maxLength="11"
+                        android:padding="12dp"
+                        android:singleLine="true"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/color_FFFFFF_40"
+                        android:textSize="@dimen/sp_14" />
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_26"
+                        android:text="公会简介"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/sp_16" />
+
+                    <EditText
+                        android:id="@+id/et_content"
+                        android:layout_width="match_parent"
+                        android:layout_height="180dp"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="12dp"
+                        android:background="@drawable/shape_212121_8"
+                        android:gravity="left"
+                        android:hint="请输入公会简介"
+                        android:maxLength="100"
+                        android:padding="12dp"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/color_FFFFFF_40"
+                        android:textSize="@dimen/sp_14" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+
+            <TextView
+                android:id="@+id/tv_submit"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_44"
+                android:layout_marginHorizontal="@dimen/dp_28"
+                android:layout_marginTop="@dimen/dp_40"
+                android:layout_marginBottom="@dimen/dp_32"
+                android:background="@drawable/shape_main_22radius"
+                android:gravity="center"
+                android:text="提交入驻信息"
+                android:textColor="@color/color_063A52"
+                android:textSize="@dimen/sp_16" />
+        </LinearLayout>
+    </RelativeLayout>
+</layout>

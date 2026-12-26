@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="wallet_detail_diamond_tab_">
+        <item>全部</item>
+        <item>充值记录</item>
+        <item>消费记录</item>
+    </string-array>
+    <string-array name="wallet_detail_tab">
+        <item>收益明细</item>
+        <item>充值明细</item>
+        <item>消费明细</item>
+        <item>提现明细</item>
+    </string-array>
+</resources>

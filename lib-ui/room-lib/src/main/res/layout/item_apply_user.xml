@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/item_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/riv_header"
+        android:layout_width="@dimen/dp_48"
+        android:layout_height="@dimen/dp_48"
+        android:layout_marginVertical="@dimen/dp_16"
+        android:layout_marginStart="@dimen/dp_12"
+        android:scaleType="centerCrop"
+        tools:src="@mipmap/ava_default"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_oval="true" />
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_10"
+        android:textColor="@color/white"
+        android:textSize="@dimen/sp_16"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/riv_header"
+        app:layout_constraintStart_toEndOf="@id/riv_header"
+        app:layout_constraintTop_toTopOf="@id/riv_header"
+        tools:text="手可摘星辰" />
+
+    <ImageView
+        android:id="@+id/iv_sex"
+        android:layout_width="@dimen/dp_12"
+        android:layout_height="@dimen/dp_12"
+        android:layout_marginStart="@dimen/dp_6"
+        app:layout_constraintBottom_toBottomOf="@id/tv_name"
+        app:layout_constraintStart_toEndOf="@id/tv_name"
+        app:layout_constraintTop_toTopOf="@id/tv_name"
+        tools:src="@mipmap/ic_sex_man" />
+
+    <TextView
+        android:id="@+id/tv_apply_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/dp_16"
+        android:background="@drawable/selector_room_invite_pk"
+        android:enabled="false"
+        android:paddingHorizontal="@dimen/dp_13"
+        android:paddingVertical="@dimen/dp_6"
+        android:text="排队中"
+        android:textColor="@drawable/selector_room_invite_pk_text"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/riv_header"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/riv_header" />
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/space_0.5"
+        android:layout_marginHorizontal="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_16"
+        android:background="#e5e5e5"
+        app:layout_constraintTop_toBottomOf="@id/riv_header" />
+</androidx.constraintlayout.widget.ConstraintLayout>

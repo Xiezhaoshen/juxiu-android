@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:orientation="vertical"
+        android:id="@+id/rl_back"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:background="@drawable/shape_30_000_8">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/ll_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@+id/iv_avatar"
+                android:layout_width="@dimen/dp_20"
+                android:layout_height="@dimen/dp_20"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ava_default"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/iv_frame"
+                app:layout_constraintEnd_toEndOf="@id/iv_frame"
+                app:layout_constraintStart_toStartOf="@id/iv_frame"
+                app:layout_constraintTop_toTopOf="@id/iv_frame"
+                app:riv_oval="true"
+                tools:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/iv_frame"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginTop="2dp"
+                android:visibility="gone"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_goneMarginStart="4dp"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/tv_name"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="2dp"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:singleLine="true"
+                android:textColor="@color/color_81FFFC"
+                android:textSize="14sp"
+                app:layout_constraintBottom_toBottomOf="@id/iv_frame"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/iv_frame"
+                app:layout_constraintTop_toTopOf="@id/iv_frame"
+                tools:text="旺小旺" />
+
+            <com.benben.widget.UserDetailsLabelView
+                android:id="@+id/user_details_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:layout_constraintStart_toStartOf="@id/iv_avatar"
+                app:layout_constraintTop_toBottomOf="@id/iv_frame"
+                tools:visibility="visible" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- wrap_content：短文案气泡不占满一行；constrainedWidth：长文不超过内容区 -->
+        <FrameLayout
+            android:id="@+id/fl_bubble"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintEnd_toEndOf="@id/ll_content"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintStart_toStartOf="@id/ll_content"
+            app:layout_constraintTop_toBottomOf="@id/ll_content">
+
+            <TextView
+                android:id="@+id/tv_msg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:includeFontPadding="false"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="4dp"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                tools:text="暖心 跟随 蓝天 进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间进入直播间" />
+
+            <!-- 角标伸入动态 padding；贴圆角且计入测量，避免裁切与误伤其它消息 -->
+            <ImageView
+                android:id="@+id/iv_bubble_lt"
+                android:layout_width="@dimen/dp_32"
+                android:layout_height="@dimen/dp_32"
+                android:layout_gravity="start|top"
+                android:layout_marginStart="@dimen/dp_m_12"
+                android:layout_marginTop="@dimen/dp_m_12"
+                android:scaleType="fitXY"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/iv_bubble_rt"
+                android:layout_width="@dimen/dp_32"
+                android:layout_height="@dimen/dp_32"
+                android:layout_gravity="end|top"
+                android:layout_marginEnd="@dimen/dp_m_12"
+                android:layout_marginTop="@dimen/dp_m_12"
+                android:scaleType="fitXY"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/iv_bubble_lb"
+                android:layout_width="@dimen/dp_32"
+                android:layout_height="@dimen/dp_32"
+                android:layout_gravity="start|bottom"
+                android:layout_marginStart="@dimen/dp_m_12"
+                android:layout_marginBottom="@dimen/dp_m_12"
+                android:scaleType="fitXY"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/iv_bubble_rb"
+                android:layout_width="@dimen/dp_32"
+                android:layout_height="@dimen/dp_32"
+                android:layout_gravity="end|bottom"
+                android:layout_marginEnd="@dimen/dp_m_12"
+                android:layout_marginBottom="@dimen/dp_m_12"
+                android:scaleType="fitXY"
+                android:visibility="gone"
+                tools:visibility="visible" />
+        </FrameLayout>
+
+        <ImageView
+            android:id="@+id/iv_message_image"
+            android:layout_width="@dimen/dp_52"
+            android:layout_height="@dimen/dp_52"
+            android:layout_marginVertical="4dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="@id/ll_content"
+            app:layout_constraintTop_toBottomOf="@id/fl_bubble"
+            tools:src="@mipmap/img_test"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

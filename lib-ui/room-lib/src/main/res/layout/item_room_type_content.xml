@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tv_content"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="@dimen/dp_8"
+    tools:text="星球房"
+    android:gravity="center"
+    android:background="@drawable/selector_labels_text_bg"
+    android:textColor="@drawable/selector_33_ff_text"
+    android:textSize="@dimen/sp_14" />

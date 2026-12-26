@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+        <com.benben.basecommon.widget.StatusBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <ImageView
+            android:id="@+id/img_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/ic_back_white"
+            android:padding="@dimen/dp_16"/>
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="@dimen/dp_16"
+            android:paddingTop="@dimen/dp_24">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="完善基本信息"
+                android:textColor="@color/future_text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="(1/4)"
+                android:textColor="@color/future_text_primary"
+                android:textSize="12sp"
+                android:layout_marginStart="4dp" />
+        </LinearLayout>
+
+
+        <!-- 提示文本 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="您可选择输入对方邀请码，或者直接完成注册"
+            android:textColor="@color/space_text_tertiary"
+            android:textSize="14sp"
+            android:paddingStart="@dimen/dp_16"/>
+
+        <!-- 输入框布局 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/dp_16">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="邀请码"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/dp_16" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="（选填）"
+                android:textColor="@color/future_text_primary"
+                android:textSize="14sp" />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/transparent"
+                android:hint="请输入邀请码"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textColorHint="@color/space_text_secondary"
+                android:textSize="14sp"
+                android:singleLine="true"
+                android:gravity="end"
+                android:layout_marginRight="@dimen/dp_16"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_0.5"
+            android:background="@color/future_stroke"
+            android:layout_marginTop="@dimen/dp_19"
+            android:layout_marginHorizontal="@dimen/dp_16"/>
+
+
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/tv_next"
+            style="@style/main_button"
+            android:layout_marginHorizontal="@dimen/dp_28"
+            android:layout_marginTop="@dimen/dp_60"
+            android:text="下一步"
+            app:shapeCornersRadius="@dimen/main_radius"
+            app:shapeGradientStartColor="#FC355F"
+            app:shapeGradientEndColor="#FC622A"
+            />
+
+    </LinearLayout>
+
+</layout>

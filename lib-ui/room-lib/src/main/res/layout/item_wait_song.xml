@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.allen.library.shape.ShapeConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cl_start_song"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/dp_12"
+    android:layout_marginTop="@dimen/dp_12"
+    android:paddingVertical="@dimen/dp_12"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@id/tv"
+    app:shapeCornersRadius="@dimen/dp_12"
+    app:shapeSolidColor="@color/color_FFFFFF">
+
+    <TextView
+        android:id="@+id/tv_position"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_12"
+        android:textColor="@color/future_text_primary"
+        android:textSize="@dimen/sp_14"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/iv_cover"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_cover"
+        tools:text="1" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/iv_cover"
+        android:layout_width="@dimen/dp_44"
+        android:layout_height="@dimen/dp_44"
+        android:layout_marginStart="@dimen/dp_30"
+        android:layout_marginTop="@dimen/dp_12"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ava_default"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_title"
+        app:riv_oval="true" />
+
+    <TextView
+        android:id="@+id/tv_user_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_10"
+        android:textColor="@color/future_text_primary"
+        android:textSize="@dimen/sp_14"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/iv_cover"
+        app:layout_constraintTop_toTopOf="@id/iv_cover"
+        tools:text="蓝天空" />
+
+    <TextView
+        android:id="@+id/tv_song_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_10"
+        android:layout_marginTop="@dimen/dp_4"
+        android:textColor="#808080"
+        android:textSize="@dimen/sp_14"
+        app:layout_constraintBottom_toBottomOf="@id/iv_cover"
+        app:layout_constraintStart_toEndOf="@id/iv_cover"
+        app:layout_constraintTop_toBottomOf="@id/tv_user_name"
+        tools:text="歌曲：星空" />
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0_5"
+        android:layout_marginHorizontal="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_16"
+        android:background="@color/future_surface"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_cover" />
+
+    <TextView
+        android:id="@+id/tv2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_12"
+        android:text="点歌老板："
+        android:textColor="@color/future_text_primary"
+        android:textSize="@dimen/sp_14"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/view" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/iv_demand_avatar"
+        android:layout_width="@dimen/dp_24"
+        android:layout_height="@dimen/dp_24"
+        android:layout_marginStart="@dimen/dp_8"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ava_default"
+        app:layout_constraintBottom_toBottomOf="@id/tv2"
+        app:layout_constraintStart_toEndOf="@id/tv2"
+        app:layout_constraintTop_toTopOf="@id/tv2"
+        app:riv_oval="true" />
+
+    <TextView
+        android:id="@+id/tv_demand_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_5"
+        android:textColor="@color/future_text_primary"
+        android:textSize="@dimen/sp_14"
+        app:layout_constraintBottom_toBottomOf="@id/iv_demand_avatar"
+        app:layout_constraintStart_toEndOf="@id/iv_demand_avatar"
+        app:layout_constraintTop_toTopOf="@id/iv_demand_avatar"
+        tools:text="呆呆" />
+
+    <com.allen.library.shape.ShapeTextView
+        android:id="@+id/tv_in_song"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_24"
+        android:layout_marginEnd="@dimen/dp_12"
+        android:drawableStart="@mipmap/icon_song_start"
+        android:drawablePadding="2dp"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/dp_12"
+        android:text="马上唱"
+        android:textColor="@color/color_FC622A"
+        android:textSize="@dimen/sp_12"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/iv_cover"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_cover"
+        app:shapeCornersRadius="@dimen/dp_14"
+        app:shapeSolidColor="@color/color_FFFFFF"
+        app:shapeStrokeColor="@color/color_FC622A"
+        app:shapeStrokeWidth="@dimen/dp_0_5"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@+id/view1"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0_5"
+        android:layout_marginHorizontal="@dimen/dp_12"
+        android:layout_marginTop="@dimen/dp_12"
+        android:background="@color/future_stroke"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv2"
+        tools:visibility="visible" />
+
+    <com.allen.library.shape.ShapeLinearLayout
+        android:id="@+id/ll_song_next"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_24"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginEnd="@dimen/dp_8"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/dp_10"
+        android:visibility="gone"
+        app:layout_constraintEnd_toStartOf="@id/ll_song_reset"
+        app:layout_constraintTop_toBottomOf="@id/view1"
+        app:shapeCornersRadius="@dimen/dp_14"
+        app:shapeSolidColor="#EDEDED"
+        tools:visibility="visible">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/ic_song_next" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="不唱了"
+            android:textColor="@color/future_text_secondary"
+            android:textSize="@dimen/sp_12" />
+    </com.allen.library.shape.ShapeLinearLayout>
+
+    <com.allen.library.shape.ShapeLinearLayout
+        android:id="@+id/ll_song_reset"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_24"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/dp_10"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/view1"
+        app:shapeCornersRadius="@dimen/dp_14"
+        app:shapeSolidColor="#EDEDED"
+        tools:visibility="visible">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/ic_song_reset" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="换一首"
+            android:textColor="@color/future_text_secondary"
+            android:textSize="@dimen/sp_12" />
+    </com.allen.library.shape.ShapeLinearLayout>
+</com.allen.library.shape.ShapeConstraintLayout>
+

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_white_12"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <TextView
+                    android:id="@+id/tv_cancel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/sp_16"
+                    android:textColor="@color/space_text_body"
+                    android:text="取消"
+                    android:padding="@dimen/dp_16"/>
+
+                <TextView
+                    android:layout_width="@dimen/dp_0"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/sp_16"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textColor="@color/future_text_primary"
+                    android:text="选择时间"/>
+
+                <TextView
+                    android:id="@+id/tv_sure"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/sp_16"
+                    android:textColor="@color/color_B961F1"
+                    android:text="确定"
+                    android:padding="@dimen/dp_16"/>
+            </LinearLayout>
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/tab_time"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_32"
+                app:tabBackground="@android:color/transparent"
+                app:tabGravity="fill"
+                app:tabIndicatorHeight="@dimen/dp_0"
+                app:tabMode="fixed"
+                app:tabPaddingBottom="@dimen/dp_0"
+                app:tabPaddingEnd="@dimen/dp_0"
+                app:tabPaddingStart="@dimen/dp_0"
+                app:tabPaddingTop="@dimen/dp_0"
+                android:background="@color/future_surface"
+                app:tabRippleColor="@android:color/transparent" />
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/viewPager_time"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_350" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

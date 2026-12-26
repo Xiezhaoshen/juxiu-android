@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.炬秀直播" parent="Theme.MaterialComponents.Light" />
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!--        <com.benben.widget.tabandviewpage.CustomTabAndTabAndViewpagerViewPager-->
+        <!--            android:id="@+id/ctv"-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="match_parent"-->
+        <!--            tl:bottom_background_full_screen="@color/transparent"-->
+        <!--            tl:bottom_height="@dimen/dp_50"-->
+        <!--            tl:bottom_img_height="@dimen/space_24"-->
+        <!--            tl:bottom_img_marginBottom="@dimen/dp_5"-->
+        <!--            tl:bottom_img_width="@dimen/space_24"-->
+        <!--            tl:bottom_live_height="@dimen/dp_40"-->
+        <!--            tl:bottom_live_width="@dimen/dp_40"-->
+
+        <!--            tl:bottom_selector_textColor="@color/main_color"-->
+        <!--            tl:bottom_textColor="@color/color_1f1f1f"-->
+        <!--            tl:bottom_textSize="@dimen/sp_12"-->
+        <!--            tl:layout_constraintBottom_toBottomOf="parent"-->
+        <!--            tl:layout_constraintEnd_toEndOf="parent"-->
+        <!--            tl:layout_constraintStart_toStartOf="parent"-->
+        <!--            tl:layout_constraintTop_toTopOf="parent"-->
+        <!--            tl:type="bottom_live" />-->
+        <com.benben.widget.tabandviewpage.CustomViewPager
+            android:id="@+id/view_pager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <com.benben.widget.HighlightTabView
+            android:layout_gravity="bottom"
+            android:id="@+id/bottom_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </FrameLayout>
+</layout>

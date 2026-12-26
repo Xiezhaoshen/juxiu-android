@@ -1,0 +1,1106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/cl_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/iv_background"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_default_room_bg"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- 动态背景（.mp4 / .vap）盖在静图之上，失败时回落 iv_background -->
+        <FrameLayout
+            android:id="@+id/fl_backdrop_anim"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.benben.room.widget.clearscreen.ClearScreenLayout
+            android:id="@+id/clear_layout"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+
+                <com.benben.basecommon.widget.StatusBarView
+                    android:id="@+id/bar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.allen.library.shape.ShapeFrameLayout
+                    android:layout_width="0dp"
+                    android:layout_height="80dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/bar"
+                    app:shapeGradientAngle="top_bottom"
+                    app:shapeGradientCenterColor="@color/color_000000_30"
+                    app:shapeGradientEndColor="@color/transparent"
+                    app:shapeGradientStartColor="@color/color_000000_60" />
+
+                <FrameLayout
+                    android:id="@+id/fl_video_content"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <FrameLayout
+                    android:id="@+id/fl_game_content"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/ll_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/bar">
+
+                    <com.allen.library.shape.ShapeLinearLayout
+                        android:id="@+id/cl_room_info"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="@dimen/dp_12"
+                        android:layout_marginEnd="8dp"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingVertical="2dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:shapeCornersRadius="@dimen/dp_22"
+                        app:shapeSolidColor="@color/color_fff_20">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+
+                            <com.makeramen.roundedimageview.RoundedImageView
+                                android:id="@+id/iv_avatar"
+                                android:layout_width="@dimen/dp_32"
+                                android:layout_height="@dimen/dp_32"
+                                android:layout_marginStart="1.5dp"
+                                android:scaleType="centerCrop"
+                                android:src="@mipmap/ava_default"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:riv_border_color="@color/color_FFFFFF"
+                                app:riv_border_width="0.5dp"
+                                app:riv_oval="true" />
+
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:paddingEnd="10dp">
+
+                            <LinearLayout
+                                android:id="@+id/ll_name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="@dimen/dp_4"
+                                android:orientation="vertical"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="0dp"
+                                    android:layout_weight="1"
+                                    android:gravity="center_vertical"
+                                    android:orientation="horizontal">
+
+                                    <TextView
+                                        android:id="@+id/tv_name"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:ellipsize="end"
+                                        android:maxEms="8"
+                                        android:singleLine="true"
+                                        android:textColor="@color/color_FFFFFF"
+                                        android:textSize="11sp"
+                                        android:textStyle="bold"
+                                        app:layout_constraintEnd_toStartOf="@id/iv_sex"
+                                        app:layout_constraintStart_toStartOf="parent"
+                                        app:layout_constraintTop_toTopOf="parent"
+                                        tools:text="蓝天空蓝天空蓝天" />
+
+                                    <ImageView
+                                        android:id="@+id/iv_sex"
+                                        android:layout_width="12dp"
+                                        android:layout_height="12dp"
+                                        android:layout_marginStart="4dp"
+                                        tools:src="@mipmap/ic_sex_man" />
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="0dp"
+                                    android:layout_weight="1"
+                                    android:gravity="center_vertical"
+                                    android:orientation="horizontal">
+
+                                    <TextView
+                                        android:id="@+id/tv_user_id"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="match_parent"
+                                        android:gravity="center_vertical"
+                                        android:textColor="@color/color_FFFFFF"
+                                        android:textSize="8sp"
+                                        app:layout_constraintStart_toStartOf="@id/tv_name"
+                                        app:layout_constraintTop_toBottomOf="@id/tv_name"
+                                        tools:text="ID：25458753" />
+
+                                    <TextView
+                                        android:id="@+id/tv_hot"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="match_parent"
+                                        android:layout_marginStart="4dp"
+                                        android:drawableStart="@mipmap/ic_room_hot"
+                                        android:drawablePadding="2dp"
+                                        android:ellipsize="end"
+                                        android:gravity="center_vertical"
+                                        android:singleLine="true"
+                                        android:text="0"
+                                        android:textColor="@color/white"
+                                        android:textSize="8sp"
+                                        tools:text="986w" />
+
+                                </LinearLayout>
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/tv_flow"
+                                android:layout_width="wrap_content"
+                                android:layout_height="25dp"
+                                android:layout_marginStart="4dp"
+                                android:background="@drawable/shape_main_14"
+                                android:gravity="center"
+                                android:paddingHorizontal="9dp"
+                                android:text="关注"
+                                android:textColor="@color/color_063A52"
+                                android:textSize="12sp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toEndOf="@id/ll_name"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                    </com.allen.library.shape.ShapeLinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rv_online_user"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:orientation="horizontal"
+                        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                        app:layout_constraintBottom_toBottomOf="@id/iv_room_close"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintEnd_toStartOf="@id/ll_people_count"
+                        app:layout_constraintTop_toTopOf="@id/iv_room_close"
+                        tools:itemCount="3"
+                        tools:listitem="@layout/item_room_avatar" />
+
+                    <LinearLayout
+                        android:id="@+id/ll_people_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/shape_white_20_44"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="6dp"
+                        android:paddingVertical="4dp"
+                        app:layout_constraintBottom_toBottomOf="@id/iv_room_close"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintEnd_toStartOf="@id/iv_room_close"
+                        app:layout_constraintTop_toTopOf="@id/iv_room_close">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_room_people"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:id="@+id/tv_room_num"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:textColor="@color/color_FFFFFF"
+                            android:textSize="@dimen/sp_12"
+                            tools:text="25人" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/ll_room_notice"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:orientation="horizontal"
+                        app:layout_constraintBottom_toBottomOf="@id/ll_ranking"
+                        app:layout_constraintEnd_toStartOf="@id/iv_wish"
+                        app:layout_constraintStart_toEndOf="@id/ll_ranking_2"
+                        app:layout_constraintTop_toTopOf="@id/ll_ranking">
+
+                        <ImageView
+                            android:id="@+id/iv_room_notice"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@mipmap/ic_room_notice" />
+
+
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/iv_room_close"
+                        android:layout_width="wrap_content"
+                        android:layout_height="0dp"
+                        android:paddingHorizontal="8dp"
+                        android:src="@mipmap/img_close_pop_white"
+                        app:layout_constraintBottom_toBottomOf="@id/cl_room_info"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/cl_room_info" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/cl_red_package"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:orientation="vertical"
+                        android:visibility="visible"
+                        app:layout_constraintEnd_toStartOf="@id/fl_music"
+                        app:layout_constraintTop_toBottomOf="@id/cl_room_info"
+                        tools:visibility="visible">
+
+
+                        <ImageView
+                            android:id="@+id/iv_red_package"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_below="@id/iv_red_point"
+                            android:layout_marginTop="5dp"
+                            android:layout_marginEnd="5dp"
+                            android:src="@mipmap/ic_room_red_package"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="@id/iv_red_point" />
+
+                        <TextView
+                            android:id="@+id/iv_red_point"
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:background="@drawable/shape_red_point"
+                            android:gravity="center"
+                            android:textColor="@color/white"
+                            android:textSize="8sp"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            tools:text="99" />
+
+                        <TextView
+                            android:id="@+id/tv_red_package_time"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/shape_20_000_50radius"
+                            android:gravity="center"
+                            android:paddingHorizontal="6dp"
+                            android:paddingVertical="1.5dp"
+                            android:text="00:00"
+                            android:textColor="@color/white"
+                            android:textSize="8sp"
+                            android:visibility="gone"
+                            app:layout_constraintEnd_toEndOf="@id/iv_red_package"
+                            app:layout_constraintStart_toStartOf="@id/iv_red_package"
+                            app:layout_constraintTop_toBottomOf="@id/iv_red_package"
+                            tools:text="02:01"
+                            tools:visibility="visible" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <LinearLayout
+                        android:id="@+id/ll_ranking"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/shape_20_fff_12"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/dp_8"
+                        android:paddingEnd="10dp"
+                        android:visibility="visible"
+                        app:layout_constraintStart_toStartOf="@id/cl_room_info"
+                        app:layout_constraintTop_toBottomOf="@id/cl_room_info">
+
+                        <ImageView
+                            android:layout_width="@dimen/dp_16"
+                            android:layout_height="@dimen/dp_16"
+                            android:src="@mipmap/ic_room_ranking" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/dp_4"
+                            android:gravity="center"
+                            android:paddingVertical="@dimen/dp_4"
+                            android:text="排行榜"
+                            android:textColor="@color/color_FFFFFF"
+                            android:textSize="@dimen/sp_11"
+                            android:textStyle="bold" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/dp_4"
+                            android:src="@mipmap/ic_right_white" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/ll_ranking_2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/shape_20_fff_12"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/dp_8"
+                        android:paddingEnd="10dp"
+                        app:layout_constraintStart_toEndOf="@id/ll_ranking"
+                        app:layout_constraintTop_toBottomOf="@id/cl_room_info"
+                        tools:visibility="visible">
+
+                        <ImageView
+                            android:layout_width="@dimen/dp_16"
+                            android:layout_height="@dimen/dp_16"
+                            android:src="@mipmap/ic_room_ranking_hour" />
+
+                        <TextView
+                            android:id="@+id/tv_hour_ranking"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/dp_4"
+                            android:gravity="center"
+                            android:paddingVertical="@dimen/dp_4"
+                            android:text="小时榜"
+                            android:textColor="@color/color_FFFFFF"
+                            android:textSize="@dimen/sp_11"
+                            android:textStyle="bold" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/dp_4"
+                            android:src="@mipmap/ic_right_white" />
+                    </LinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rv_game_wheat"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/cl_red_package"
+                        tools:itemCount="9"
+                        tools:listitem="@layout/item_game_wheat"
+                        tools:visibility="gone" />
+
+
+                    <ImageView
+                        android:id="@+id/iv_wish"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_marginEnd="4dp"
+                        android:src="@mipmap/ic_room_wish"
+                        app:layout_constraintBottom_toBottomOf="@id/cl_red_package"
+                        app:layout_constraintEnd_toStartOf="@id/cl_red_package"
+                        app:layout_constraintTop_toTopOf="@id/cl_red_package" />
+
+                    <LinearLayout
+                        android:id="@+id/ll_effects_switch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/dp_24"
+                        android:layout_marginTop="@dimen/dp_14"
+                        android:layout_marginEnd="@dimen/dp_8"
+                        android:background="@drawable/shape_20_000_12"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/dp_8"
+                        android:paddingEnd="@dimen/dp_10"
+                        android:visibility="gone"
+                        app:layout_constraintEnd_toStartOf="@id/fl_music"
+                        app:layout_constraintTop_toBottomOf="@id/cl_room_info">
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:paddingVertical="@dimen/dp_4"
+                            android:text="礼物特效"
+                            android:textColor="@color/color_FFFFFF"
+                            android:textSize="@dimen/sp_11" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/dp_4"
+                            android:src="@drawable/selection_gift_effect" />
+                    </LinearLayout>
+
+                    <FrameLayout
+                        android:id="@+id/fl_music"
+                        android:layout_width="36dp"
+                        android:layout_height="24dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@mipmap/ic_room_music_bg"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/cl_room_info">
+
+                        <ImageView
+                            android:id="@+id/iv_room_music"
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:layout_gravity="center"
+                            android:src="@mipmap/ic_room_music" />
+
+                    </FrameLayout>
+                    <!--麦位内容-->
+                    <FrameLayout
+                        android:id="@+id/fl_room_content"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        app:layout_constraintBottom_toTopOf="@id/fl_sub_content"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/cl_red_package" />
+                    <!--礼物弹幕/PK进度-->
+                    <FrameLayout
+                        android:id="@+id/fl_sub_content"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/dp_130"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toTopOf="@id/rv_message"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/fl_room_content"
+                        tools:visibility="gone">
+
+                        <TextView
+                            android:id="@+id/tv_gift_message"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:gravity="center"
+                            android:paddingTop="@dimen/dp_16"
+                            android:paddingBottom="@dimen/dp_20"
+                            android:textColor="@color/future_text_secondary"
+                            android:textSize="@dimen/sp_12"
+                            android:visibility="gone"
+                            tools:text="Dr.zy 打赏 Dr.QO 动感碟机×1" />
+
+                        <com.benben.room.widget.PkProgressView
+                            android:id="@+id/layout_pk_progress"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginVertical="@dimen/dp_4"
+                            android:visibility="gone"
+                            tools:visibility="visible" />
+                    </FrameLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rv_message"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_marginTop="8dp"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:overScrollMode="never"
+                        android:scrollbars="none"
+                        app:layout_constraintHeight_percent="0.33"
+                        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                        app:layout_constraintBottom_toTopOf="@id/ll_bottom"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/fl_sub_content"
+                        app:layout_constraintWidth_percent="0.68"
+                        tools:listitem="@layout/item_room_message" />
+
+                    <LinearLayout
+                        android:id="@+id/ll_pk_rule"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="12dp"
+                        android:layout_marginBottom="8dp"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/fl_room_content"
+                        tools:visibility="visible">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="4dp"
+                            android:src="@mipmap/ic_video_pk_rule" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="玩法介绍"
+                            android:textColor="@color/white"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tv_invite_pk_anchor"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/dp_8"
+                        android:background="@drawable/shape_30_000_8"
+                        android:paddingHorizontal="@dimen/dp_10"
+                        android:paddingVertical="@dimen/dp_5"
+                        android:text="邀请主播"
+                        android:textColor="@color/color_FFFFFF"
+                        android:textSize="@dimen/sp_11"
+                        android:visibility="gone"
+                        app:layout_constraintEnd_toStartOf="@id/tv_end_pk"
+                        app:layout_constraintTop_toTopOf="@id/rv_message"
+                        tools:visibility="visible" />
+
+                    <TextView
+                        android:id="@id/tv_end_pk"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/dp_12"
+                        android:background="@drawable/shape_30_000_8"
+                        android:drawableStart="@mipmap/ic_end_pk"
+                        android:drawablePadding="@dimen/dp_5"
+                        android:paddingHorizontal="@dimen/dp_8"
+                        android:paddingVertical="@dimen/dp_5"
+                        android:text="结束PK"
+                        android:textColor="@color/color_FFFFFF"
+                        android:textSize="@dimen/sp_11"
+                        android:visibility="gone"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/rv_message"
+                        tools:visibility="visible" />
+
+                    <ImageView
+                        android:id="@+id/iv_banner"
+                        android:layout_width="@dimen/dp_86"
+                        android:layout_height="@dimen/dp_48"
+                        android:layout_marginEnd="@dimen/dp_12"
+                        android:layout_marginBottom="@dimen/dp_6"
+                        android:scaleType="centerCrop"
+                        android:src="@mipmap/banner_default"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toTopOf="@id/tv_auction_list"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        tools:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/tv_auction_list"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/dp_12"
+                        android:layout_marginBottom="@dimen/dp_6"
+                        android:background="@drawable/shape_30_main_color_8"
+                        android:drawableStart="@mipmap/ic_auction_list"
+                        android:drawablePadding="@dimen/dp_2"
+                        android:gravity="center"
+                        android:paddingHorizontal="@dimen/dp_14"
+                        android:paddingVertical="@dimen/dp_6"
+                        android:text="拍拍列表"
+                        android:textColor="@color/color_FFFFFF"
+                        android:textSize="@dimen/sp_12"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toTopOf="@id/tv_start_auction"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        tools:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/tv_start_auction"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/dp_12"
+                        android:layout_marginBottom="@dimen/dp_6"
+                        android:background="@drawable/shape_30_ffbf6d_color_8"
+                        android:drawableStart="@mipmap/ic_start_auction"
+                        android:drawablePadding="@dimen/dp_2"
+                        android:gravity="center"
+                        android:paddingHorizontal="@dimen/dp_14"
+                        android:paddingVertical="@dimen/dp_6"
+                        android:text="发起拍拍"
+                        android:textColor="@color/color_FFFFFF"
+                        android:textSize="@dimen/sp_12"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toTopOf="@id/iv_game_banner"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        tools:visibility="gone" />
+
+                    <LinearLayout
+                        android:id="@+id/tv_apply_wheat"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/dp_12"
+                        android:layout_marginBottom="20dp"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toTopOf="@id/iv_game_banner"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        tools:visibility="visible">
+
+                        <RelativeLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+
+                            <View
+                                android:id="@+id/view_wheat_apply"
+                                android:layout_width="@dimen/dp_8"
+                                android:layout_height="@dimen/dp_8"
+                                android:layout_alignEnd="@id/iv_wheat_apply"
+                                android:layout_marginTop="2dp"
+                                android:background="@drawable/shape_red_point"
+                                android:visibility="gone"
+                                tools:visibility="visible" />
+
+                            <ImageView
+                                android:id="@+id/iv_wheat_apply"
+                                android:layout_width="36dp"
+                                android:layout_height="36dp"
+                                android:src="@mipmap/ic_room_wheat_apply_tips" />
+
+                        </RelativeLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="连麦列表"
+                            android:textColor="@color/white"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <com.youth.banner.Banner
+                        android:id="@+id/iv_game_banner"
+                        android:layout_width="86dp"
+                        android:layout_height="75dp"
+                        android:layout_marginEnd="@dimen/dp_12"
+                        android:layout_marginBottom="10dp"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toTopOf="@id/ll_submit_wheat"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        tools:visibility="visible" />
+
+                    <!--                    <TextView-->
+                    <!--                        android:id="@+id/tv_apply_wheat"-->
+                    <!--                        android:layout_width="wrap_content"-->
+                    <!--                        android:layout_height="wrap_content"-->
+                    <!--                        android:layout_marginEnd="@dimen/dp_12"-->
+                    <!--                        android:layout_marginBottom="@dimen/dp_6"-->
+                    <!--                        android:background="@drawable/shape_30_000_8"-->
+                    <!--                        android:gravity="center"-->
+                    <!--                        android:paddingHorizontal="@dimen/dp_10"-->
+                    <!--                        android:paddingVertical="@dimen/dp_9"-->
+                    <!--                        android:text="申请列表\n0人申请上麦"-->
+                    <!--                        android:textColor="@color/color_FFFFFF"-->
+                    <!--                        android:textSize="@dimen/sp_12"-->
+                    <!--                        android:visibility="gone"-->
+                    <!--                        app:layout_constraintBottom_toTopOf="@id/ll_submit_wheat"-->
+                    <!--                        app:layout_constraintEnd_toEndOf="parent"-->
+                    <!--                        tools:visibility="gone" />-->
+
+                    <LinearLayout
+                        android:id="@+id/ll_submit_wheat"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginBottom="20dp"
+                        android:background="@drawable/shape_20_fff_12"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="6dp"
+                        android:paddingVertical="4dp"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toTopOf="@id/tv_end_game"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        tools:visibility="visible">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@mipmap/ic_room_latter_mic_status" />
+
+                        <TextView
+                            android:id="@+id/tv_submit_wheat"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:layout_marginEnd="6dp"
+                            android:text="上麦"
+                            android:textColor="@color/white"
+                            android:textSize="11sp" />
+                    </LinearLayout>
+
+
+                    <TextView
+                        android:id="@+id/tv_end_game"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/dp_12"
+                        android:layout_marginBottom="@dimen/dp_6"
+                        android:background="@drawable/shape_30_main_color_8"
+                        android:drawablePadding="@dimen/dp_4"
+                        android:gravity="center"
+                        android:paddingHorizontal="@dimen/dp_14"
+                        android:paddingVertical="@dimen/dp_6"
+                        android:text="关闭游戏"
+                        android:textColor="@color/color_FFFFFF"
+                        android:textSize="@dimen/sp_12"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toTopOf="@id/ll_bottom"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        tools:visibility="gone" />
+
+
+                    <LinearLayout
+                        android:id="@+id/ll_bottom"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/shape_60_0f0f11_top12"
+                        android:orientation="vertical"
+                        app:layout_constraintBottom_toBottomOf="parent">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <androidx.recyclerview.widget.RecyclerView
+                                android:id="@+id/recyclerShortcut"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:orientation="horizontal"
+                                android:overScrollMode="never"
+                                android:scrollbars="none"
+                                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                                tools:listitem="@layout/item_room_shortcut" />
+
+                            <ImageView
+                                android:id="@+id/iv_add_message"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingStart="@dimen/dp_10"
+                                android:paddingTop="@dimen/dp_12"
+                                android:paddingEnd="@dimen/dp_12"
+                                android:paddingBottom="@dimen/dp_8"
+                                android:src="@mipmap/ic_room_add_message" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:paddingBottom="8dp">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/dp_12"
+                                android:layout_weight="1"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginEnd="@dimen/dp_10"
+                                    android:layout_weight="1"
+                                    android:background="@drawable/shape_30_000_16"
+                                    android:gravity="center_vertical">
+
+                                    <TextView
+                                        android:id="@+id/tv_chat_message"
+                                        android:layout_width="0dp"
+                                        android:layout_height="match_parent"
+                                        android:layout_weight="1"
+                                        android:gravity="center_vertical"
+                                        android:paddingHorizontal="10dp"
+                                        android:text="聊一聊"
+                                        android:textColor="@color/color_FFFFFF_80"
+                                        android:textSize="@dimen/sp_11" />
+
+                                    <ImageView
+                                        android:id="@+id/iv_emoji"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:paddingHorizontal="8dp"
+                                        android:paddingVertical="@dimen/dp_9"
+                                        android:src="@mipmap/ic_room_emoji" />
+                                </LinearLayout>
+
+                                <ImageView
+                                    android:id="@+id/iv_beauty"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="4dp"
+                                    android:src="@mipmap/ic_room_beauty"
+                                    android:visibility="gone"
+                                    tools:visibility="visible" />
+
+                                <ImageView
+                                    android:id="@+id/iv_mic"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="4dp"
+                                    android:src="@drawable/selector_room_mic"
+                                    android:visibility="gone"
+                                    tools:visibility="visible" />
+
+                                <ImageView
+                                    android:id="@+id/iv_music"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="4dp"
+                                    android:src="@mipmap/ic_room_music_latter"
+                                    android:visibility="gone"
+                                    tools:visibility="visible" />
+
+                                <ImageView
+                                    android:id="@+id/iv_voice_chat"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="4dp"
+                                    android:src="@mipmap/ic_room_voice_close"
+                                    android:visibility="gone"
+                                    tools:visibility="visible" />
+
+                                <ImageView
+                                    android:id="@+id/iv_room_type"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="4dp"
+                                    android:src="@mipmap/ic_room_type_latter"
+                                    android:visibility="gone"
+                                    tools:visibility="visible" />
+
+                                <ImageView
+                                    android:id="@+id/iv_carme"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="4dp"
+                                    android:src="@drawable/selector_room_carme"
+                                    android:visibility="gone"
+                                    tools:visibility="visible" />
+
+                                <ImageView
+                                    android:id="@+id/iv_voice"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="4dp"
+                                    android:src="@mipmap/ic_room_voice"
+                                    android:visibility="gone"
+                                    tools:visibility="visible" />
+
+                                <ImageView
+                                    android:id="@+id/iv_pk"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="4dp"
+                                    android:src="@mipmap/ic_room_pk"
+                                    android:visibility="gone"
+                                    tools:visibility="visible" />
+                                <!--                                <ImageView-->
+                                <!--                                    android:id="@+id/iv_mute"-->
+                                <!--                                    android:layout_width="wrap_content"-->
+                                <!--                                    android:layout_height="wrap_content"-->
+                                <!--                                    android:layout_marginEnd="4dp"-->
+                                <!--                                    android:src="@drawable/selector_room_mute" />-->
+
+
+                                <ImageView
+                                    android:id="@+id/iv_send_gift"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="4dp"
+                                    android:src="@mipmap/icon_room_gift" />
+
+                                <ImageView
+                                    android:id="@+id/iv_gift_records"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@mipmap/ic_room_gift_records"
+                                    android:visibility="gone" />
+
+                                <ImageView
+                                    android:id="@+id/iv_room_game"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@mipmap/ic_room_game"
+                                    android:visibility="gone" />
+
+                                <RelativeLayout
+                                    android:id="@+id/rl_chat_message"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content">
+
+                                    <ImageView
+                                        android:id="@+id/iv_chat_message"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:src="@mipmap/ic_room_message_notice" />
+
+                                    <View
+                                        android:id="@+id/view_message_unread"
+                                        android:layout_width="@dimen/dp_5"
+                                        android:layout_height="@dimen/dp_5"
+                                        android:layout_alignEnd="@id/iv_chat_message"
+                                        android:background="@drawable/shape_red_point"
+                                        android:visibility="gone"
+                                        tools:visibility="visible" />
+                                </RelativeLayout>
+
+                            </LinearLayout>
+
+                            <ImageView
+                                android:id="@+id/iv_more_setting"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginEnd="12dp"
+                                android:src="@mipmap/ic_room_more" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <com.benben.widget.effect.EffectView
+                    android:id="@+id/svga"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.benben.room.widget.room.danmu.DanmuView
+                    android:id="@+id/dm_view"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHeight_percent="0.4"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- 全服/进场横幅特效固定槽：麦位底部与公屏顶部之间（图示「爵位通知」） -->
+                <com.benben.room.widget.room.danmu.DanmuView
+                    android:id="@+id/enter_view"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/dp_105"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.52" />
+
+                <!-- 大礼物槽位在游戏槽位下方留 8dp 间距；保留 160dp 高度，避免 VAP 翅膀被裁 -->
+                <com.benben.room.widget.room.danmu.DanmuView
+                    android:id="@+id/top_banner_view"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/dp_160"
+                    android:layout_marginTop="80dp"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/bar" />
+
+                <!-- 礼物连击 -->
+                <com.benben.widget.giftview.GiftComboView
+                    android:id="@+id/gift_combo_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="40dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHeight_percent="0.4"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- 游戏槽位从状态栏下 80dp 起占 40dp，与下方大礼物槽分开；保留在 gift_combo 之上的层级 -->
+                <com.benben.room.widget.room.danmu.DanmuView
+                    android:id="@+id/game_view"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/dp_40"
+                    android:layout_marginTop="@dimen/dp_80"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:elevation="@dimen/dp_4"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="1"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/bar"
+                    app:layout_constraintWidth_percent="0.6" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.benben.room.widget.clearscreen.ClearScreenLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

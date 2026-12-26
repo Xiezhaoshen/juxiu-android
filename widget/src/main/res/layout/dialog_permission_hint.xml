@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <FrameLayout
+        android:id="@+id/fl"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <com.allen.library.shape.ShapeLinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:layout_marginHorizontal="@dimen/dp_10"
+            android:layout_marginTop="@dimen/dp_20"
+            android:orientation="vertical"
+            android:padding="@dimen/dp_16"
+            app:shapeCornersRadius="@dimen/dp_8"
+            app:shapeSolidColor="@color/color_FFFFFF">
+
+            <TextView
+                android:id="@+id/ds_tv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_14"
+                tools:text="111111111" />
+        </com.allen.library.shape.ShapeLinearLayout>
+    </FrameLayout>
+</layout>

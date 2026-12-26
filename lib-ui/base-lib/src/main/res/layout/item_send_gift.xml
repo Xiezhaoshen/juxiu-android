@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@drawable/shape_ff9521_6radius"
+    android:id="@+id/cl_info"
+    android:layout_marginTop="@dimen/space_15">
+
+
+    <ImageView
+        android:id="@+id/iv_image"
+        android:layout_width="@dimen/dp_57"
+        android:layout_height="@dimen/dp_48"
+        android:scaleType="centerCrop"
+        android:layout_marginHorizontal="@dimen/dp_11"
+        android:layout_marginTop="@dimen/dp_3"/>
+
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="爱情直升机"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:layout_marginTop="@dimen/dp_5"
+        android:singleLine="true"
+        android:ellipsize="end"
+        />
+
+    <TextView
+        android:id="@+id/tv_money"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="150"
+        android:textColor="#FFE271"
+        android:textSize="10sp"
+        android:layout_marginTop="@dimen/dp_2"
+        android:layout_marginBottom="@dimen/dp_5"
+        android:drawableLeft="@mipmap/icon_rose"
+        />
+</LinearLayout>

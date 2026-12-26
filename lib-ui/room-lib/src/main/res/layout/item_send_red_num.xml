@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:background="@drawable/selector_bg_wish"
+    android:layout_marginHorizontal="@dimen/dp_4"
+    android:id="@+id/ll_root"
+    android:layout_marginTop="@dimen/dp_12"
+    >
+    <TextView
+        android:id="@+id/tv_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="5"
+        android:textColor="@drawable/selector_text_wish"
+        android:textSize="13sp"
+        android:paddingVertical="@dimen/dp_7"
+        />
+
+
+</LinearLayout>

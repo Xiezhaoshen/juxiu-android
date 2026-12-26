@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 等级胶囊：薄荷实心 + 深色字 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/space_accent" />
+    <corners android:radius="20dp" />
+</shape>

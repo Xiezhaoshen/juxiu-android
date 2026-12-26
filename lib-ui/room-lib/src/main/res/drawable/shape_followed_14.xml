@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  直播间顶栏「已关注」按钮底：透明 + 主色描边。
+  与「关注」的实心绿底形成区分，避免点完只变文字、按钮看起来没变化。
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="@dimen/dp_14" />
+    <solid android:color="#1A5EE7AE" />
+    <stroke
+        android:width="0.5dp"
+        android:color="@color/space_accent" />
+</shape>

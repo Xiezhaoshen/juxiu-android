@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="data"
+            type="com.benben.frame.wallet.bean.YaoqingPeopleBean" />
+    </data>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/riv_header"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            android:layout_margin="@dimen/dp_16"
+            app:imageUrl="@{data.avatar}"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_oval="true" />
+
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:textColor="@color/future_text_primary"
+            android:text='@{data.userName??""}'
+            android:textSize="14sp"
+            app:layout_constraintStart_toEndOf="@id/riv_header"
+            app:layout_constraintTop_toTopOf="@id/riv_header"
+            tools:text="云胡不喜" />
+
+
+        <TextView
+            android:id="@+id/tv_show_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_4"
+            android:textColor="@color/space_text_secondary"
+            android:text='@{"ID:"+(data.showId??"")}'
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="@id/tv_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_name"
+            tools:text="ID:2014545" />
+
+        <TextView
+            android:id="@+id/tv_money"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_16"
+            android:text='@{data.totalBalance??""}'
+            tools:text="47"
+            android:textColor="#fffc622a"
+            android:textSize="14sp"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toBottomOf="@id/tv_name"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tv_name" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:id="@+id/tvMoneyTip"
+            android:layout_height="wrap_content"
+            android:text="累计收益(元)："
+            android:textColor="@color/space_text_secondary"
+            android:textSize="12sp"
+            android:visibility="invisible"
+            app:layout_constraintEnd_toStartOf="@id/tv_money"
+            app:layout_constraintTop_toTopOf="@id/tv_name" />
+
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text='@{"注册时间:"+(data.createTime??"")}'
+            android:layout_marginTop="@dimen/dp_4"
+            tools:text="注册时间：2021-11-22"
+            android:textColor="@color/space_text_secondary"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="@id/tv_money"
+            app:layout_constraintTop_toBottomOf="@id/tv_money" />
+
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="@dimen/space_0.5"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_16"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/riv_header" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

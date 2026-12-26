@@ -1,0 +1,2 @@
+configurations.maybeCreate("default")
+artifacts.add("default", file("WbCloudFaceLiveSdk-face-v6.6.0-9636e382.aar"))

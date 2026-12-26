@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:isShowBottomView="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:setTitleText="个性签名" />
+
+        <EditText
+            android:id="@+id/et"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_188"
+            android:layout_marginHorizontal="@dimen/dp_12"
+            android:layout_marginTop="@dimen/dp_26"
+            android:background="@drawable/shape_fbfbfb_8"
+            android:gravity="top"
+            android:hint="请输入"
+            android:maxLength="50"
+            android:padding="15dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/color_CACCD1"
+            android:textSize="@dimen/sp_14"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+        <TextView
+            android:id="@+id/tv_next"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/space_24"
+            android:layout_marginTop="@dimen/dp_36"
+            android:layout_marginBottom="@dimen/space_72"
+            android:background="@drawable/shape_main_22radius"
+            android:gravity="center_horizontal"
+            android:paddingVertical="@dimen/dp_11"
+            android:text="保存"
+            android:textColor="@color/color_063A52"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/et" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

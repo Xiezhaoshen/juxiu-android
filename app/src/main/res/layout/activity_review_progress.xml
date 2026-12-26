@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/future_surface">
+
+        <com.benben.basecommon.widget.StatusBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <include layout="@layout/layout_common_title_bar"/>
+
+
+        <TextView
+            android:id="@+id/tv_step1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="地区审理通过"
+            android:textColor="@drawable/shape_8radius_progress_color_selector"
+            android:background="@drawable/shape_8radius_progress_selector"
+            android:textSize="16sp"
+            android:gravity="center_horizontal"
+            android:layout_marginHorizontal="@dimen/dp_15"
+            android:layout_marginTop="@dimen/dp_10"
+            android:paddingVertical="@dimen/dp_16"
+            />
+
+        <View
+            android:id="@+id/view_step1"
+            android:layout_width="3dp"
+            android:layout_height="@dimen/dp_35"
+            android:layerType="software"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/vertical_dash_line_selector"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="总部外围审核通过"
+            android:textColor="@drawable/shape_8radius_progress_color_selector"
+            android:background="@drawable/shape_8radius_progress_selector"
+            android:textSize="16sp"
+            android:gravity="center_horizontal"
+            android:layout_marginHorizontal="@dimen/dp_15"
+            android:layout_marginTop="@dimen/dp_10"
+            android:paddingVertical="@dimen/dp_16"
+            />
+
+        <TextView
+            android:layout_width="3dp"
+            android:layout_height="@dimen/dp_35"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/vertical_dash_line_selector"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="风控研判通过"
+            android:textColor="@drawable/shape_8radius_progress_color_selector"
+            android:background="@drawable/shape_8radius_progress_selector"
+            android:textSize="16sp"
+            android:gravity="center_horizontal"
+            android:layout_marginHorizontal="@dimen/dp_15"
+            android:layout_marginTop="@dimen/dp_10"
+            android:paddingVertical="@dimen/dp_16"
+            />
+
+        <TextView
+            android:layout_width="3dp"
+            android:layout_height="@dimen/dp_35"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/vertical_dash_line_selector"/>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="等待总部电联保持电话畅通"
+            android:textColor="@color/future_text_primary"
+            android:textSize="16sp"
+            android:background="@drawable/shape_f8f8fa_8radius"
+            android:gravity="center_horizontal"
+            android:layout_marginHorizontal="@dimen/dp_15"
+            android:layout_marginTop="@dimen/dp_10"
+            android:paddingVertical="@dimen/dp_16"
+            />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/tv_confirm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/dp_12"
+            android:text="查看项目信息"
+            android:gravity="center_horizontal"
+            app:shapeCornersRadius="@dimen/main_radius"
+            app:shapeSolidColor="#FD4B85"
+            android:paddingVertical="@dimen/dp_11"
+            android:paddingHorizontal="@dimen/dp_55"
+            android:textColor="@color/space_text_primary"
+            android:textSize="16sp"
+            android:layout_marginTop="@dimen/dp_32"
+            android:layout_marginBottom="@dimen/dp_20"
+            />
+
+    </LinearLayout>
+
+</layout>

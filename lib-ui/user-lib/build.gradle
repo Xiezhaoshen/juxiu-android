@@ -1,0 +1,75 @@
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+android {
+    namespace 'com.benben.frame.user'
+    compileSdkVersion rootProject.ext.android.compileSdkVersion
+    buildToolsVersion rootProject.ext.android.buildToolsVersion
+
+
+    defaultConfig {
+        minSdkVersion rootProject.ext.android.minSdkVersion
+        targetSdkVersion rootProject.ext.android.targetSdkVersion
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                //注解处理器需要的模块名，作为路径映射的前缀
+                arguments = [AROUTER_MODULE_NAME: project.getName()]
+            }
+        }
+
+        manifestPlaceholders = [qqappid: "5465156153235415"]
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    dataBinding {
+        enabled true
+    }
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+
+dependencies {
+
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation fileTree(dir: 'libs', include: ['*.aar'])
+    api project(':lib-umeng')
+    implementation project(path: ':lib-ui:login-lib')
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.5.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.navigation:navigation-fragment:2.7.7'
+    implementation 'androidx.navigation:navigation-ui:2.7.7'
+    implementation 'androidx.activity:activity:1.9.3'
+    //    implementation project(path: ':picture-selector:picture_library')
+
+    //注解处理器，会将注解编译成Java类
+    annotationProcessor 'com.alibaba:arouter-compiler:1.5.2'
+    implementation project(path: ':lib-ui:wallet-lib')
+
+    // 饺子视频的依赖
+    implementation "cn.jzvd:jiaozivideoplayer:6.2.12"
+
+    implementation project(path: ':lib-tuikit:tuichat')
+    implementation project(path: ':lib-tuikit:tuiconversation')
+    implementation project(path: ':lib-ui:dynamic-lib')
+    implementation project(path: ':lib-tuikit:tuicallkit')
+
+    implementation project(':lib-tuikit:timcommon')
+}
+
+
+
+

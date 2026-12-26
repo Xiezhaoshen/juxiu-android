@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 选中项的圆形背景 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    
+    <!-- 背景颜色（会被代码动态设置） -->
+    <solid android:color="#E75D4D" />
+    
+</shape>

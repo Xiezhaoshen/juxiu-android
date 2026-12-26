@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.allen.library.shape.ShapeConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/dp_20"
+    app:shapeCornersRadius="@dimen/dp_12"
+    app:shapeSolidColor="@color/color_272729"
+    app:shapeStrokeColor="@color/color_909090"
+    app:shapeStrokeWidth="0.5dp">
+
+    <ImageView
+        android:id="@+id/iv_empty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_22"
+        android:src="@mipmap/ic_friend_empty"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_lock_level"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_4"
+        android:text="升级财富等级解锁"
+        android:textColor="@color/color_CACCD1"
+        android:textSize="@dimen/sp_12"
+        app:layout_constraintEnd_toEndOf="@id/iv_empty"
+        app:layout_constraintStart_toStartOf="@id/iv_empty"
+        app:layout_constraintTop_toBottomOf="@id/iv_empty" />
+</com.allen.library.shape.ShapeConstraintLayout>

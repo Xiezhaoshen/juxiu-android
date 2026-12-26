@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:layout_margin="0.25dp"
+    tools:background="@color/color_1B1B1B">
+
+    <com.allen.library.shape.ShapeFrameLayout
+        android:id="@+id/flShapeView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeSolidColor="@color/color_fff_10" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/iv_avatar"
+        android:layout_width="@dimen/dp_47"
+        android:layout_height="@dimen/dp_47"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ic_room_ktv_default_wheat"
+        app:layout_constraintBottom_toBottomOf="@id/iv_svga"
+        app:layout_constraintEnd_toEndOf="@id/iv_svga"
+        app:layout_constraintStart_toStartOf="@id/iv_svga"
+        app:layout_constraintTop_toTopOf="@id/iv_svga"
+        app:riv_oval="true" />
+
+    <com.benben.widget.effect.EffectSingView
+        android:id="@+id/iv_svga"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.benben.widget.effect.EffectSingView
+        android:id="@+id/iv_avatar_aperture"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        app:layout_constraintBottom_toBottomOf="@id/iv_svga"
+        app:layout_constraintEnd_toEndOf="@id/iv_svga"
+        app:layout_constraintStart_toStartOf="@id/iv_svga"
+        app:layout_constraintTop_toTopOf="@id/iv_svga" />
+
+    <ImageView
+        android:id="@+id/iv_mic_status"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:src="@drawable/selector_mic_status"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+        app:layout_constraintStart_toStartOf="@id/iv_avatar"
+        tools:visibility="visible" />
+
+    <LinearLayout
+        android:id="@+id/ll_gift_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:visibility="invisible"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/ic_room_latter_gift" />
+
+        <TextView
+            android:id="@+id/tv_gift_num"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="0"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="10sp"
+            tools:text="111111" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_barley_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/shape_wheat_num_bg"
+        android:paddingHorizontal="4dp"
+        android:textColor="@color/color_9CFDDC"
+        android:textSize="8sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="9号" />
+
+    <TextView
+        android:id="@+id/tv_user_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="4dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/white"
+        android:textSize="8sp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toStartOf="@id/tv_barley_num"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="1010101010110"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/tv_barley_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/shape_wheat_type_bg"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="2dp"
+        android:textColor="@color/color_30A9FF"
+        android:textSize="10sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="主播"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

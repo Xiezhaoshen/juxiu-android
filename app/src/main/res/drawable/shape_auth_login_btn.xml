@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 本机号码一键登录按钮：主色渐变胶囊 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="@dimen/main_radius" />
+    <gradient
+        android:angle="0"
+        android:endColor="@color/main_end_color"
+        android:startColor="@color/main_start_color" />
+</shape>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_white_top20">
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/dp_16"
+            android:paddingBottom="@dimen/dp_32"
+            android:text="1对1 PK"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cl_content"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_127"
+            android:layout_marginHorizontal="@dimen/dp_12"
+            android:background="@mipmap/ic_room_pk_bg"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_title">
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@+id/iv_red_avatar"
+                android:layout_width="@dimen/dp_60"
+                android:layout_height="@dimen/dp_60"
+                android:layout_marginEnd="@dimen/dp_32"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ava_default"
+                app:layout_constraintBottom_toBottomOf="@id/iv_vs"
+                app:layout_constraintEnd_toStartOf="@id/iv_vs"
+                app:riv_oval="true" />
+
+            <TextView
+                android:id="@+id/tv_red_room_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_5"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxLines="1"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_12"
+                app:layout_constraintEnd_toEndOf="@id/iv_red_avatar"
+                app:layout_constraintStart_toStartOf="@id/iv_red_avatar"
+                app:layout_constraintTop_toBottomOf="@id/iv_red_avatar"
+                tools:text="主播昵称" />
+
+            <ImageView
+                android:id="@+id/iv_vs"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_35"
+                android:src="@mipmap/ic_room_pk_vs"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@+id/iv_blue_avatar"
+                android:layout_width="@dimen/dp_60"
+                android:layout_height="@dimen/dp_60"
+                android:layout_marginStart="@dimen/dp_32"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ava_default"
+                app:layout_constraintBottom_toBottomOf="@id/iv_vs"
+                app:layout_constraintStart_toEndOf="@id/iv_vs"
+                app:riv_oval="true" />
+
+            <TextView
+                android:id="@+id/tv_blue_room_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_5"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxLines="1"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_12"
+                app:layout_constraintEnd_toEndOf="@id/iv_blue_avatar"
+                app:layout_constraintStart_toStartOf="@id/iv_blue_avatar"
+                app:layout_constraintTop_toBottomOf="@id/iv_blue_avatar"
+                tools:text="主播昵称" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_pk_duration"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_24"
+            android:layout_marginTop="@dimen/dp_18"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cl_content"
+            tools:visibility="visible">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="PK时长"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_16"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/et_pk_duration"
+                android:layout_width="@dimen/dp_82"
+                android:layout_height="@dimen/dp_40"
+                android:background="@drawable/shape_30_000_8"
+                android:digits="0123456789"
+                android:gravity="center"
+                android:hint="5"
+                android:imeOptions="actionDone"
+                android:inputType="number"
+                android:maxLength="2"
+                android:selectAllOnFocus="true"
+                android:text="5"
+                android:textColor="@color/white"
+                android:textColorHint="#80FFFFFF"
+                android:textSize="@dimen/sp_16" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_8"
+                android:text="分钟"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_14" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_start_room_pk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_88"
+            android:layout_marginTop="@dimen/dp_20"
+            android:layout_marginBottom="@dimen/dp_24"
+            android:background="@drawable/selector_main_f8_22"
+            android:enabled="false"
+            android:gravity="center"
+            android:paddingVertical="@dimen/dp_11"
+            android:text="开始PK"
+            android:textColor="@color/color_063A52"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ll_pk_duration" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

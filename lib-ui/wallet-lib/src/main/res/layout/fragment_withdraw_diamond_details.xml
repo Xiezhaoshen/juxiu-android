@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@mipmap/ic_wallet_top_bg"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <LinearLayout
+                android:id="@+id/ll_gold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="73dp"
+                android:layout_marginBottom="28dp"
+                android:orientation="vertical"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="可用余额"
+                    android:textColor="@color/color_FFFFFF_70"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tv_user_diamond"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:text="0"
+                    android:textColor="@color/white"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    tools:text="231680" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/ll_rule"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@mipmap/ic_wallet_rule_bg"
+                android:gravity="center"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:layout_width="@dimen/dp_16"
+                    android:layout_height="@dimen/dp_16"
+                    android:layout_marginVertical="@dimen/dp_7"
+                    android:src="@mipmap/icon_rule_bule" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/dp_6"
+                    android:text="说明"
+                    android:textColor="@color/color_DBDBDB"
+                    android:textSize="@dimen/sp_14" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ll_gold"
+                android:layout_marginTop="25dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="20dp"
+                android:orientation="vertical"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <TextView
+                    android:id="@+id/tv_exchange_gold"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:paddingVertical="20dp"
+                    android:text="兑换星币"
+                    android:textColor="@color/main_color"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_exchange"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/shape_main_22radius"
+                    android:gravity="center"
+                    android:paddingHorizontal="33dp"
+                    android:paddingVertical="8dp"
+                    android:text="提现"
+                    android:textColor="@color/color_063A52"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!--            <LinearLayout-->
+            <!--                android:id="@id/tv_recharge"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_alignParentEnd="true"-->
+            <!--                android:layout_alignParentBottom="true"-->
+            <!--                android:layout_marginVertical="@dimen/dp_16"-->
+            <!--                android:layout_marginEnd="@dimen/dp_20"-->
+            <!--                android:background="@drawable/shape_stroke_main_white_22radius"-->
+            <!--                android:gravity="center"-->
+            <!--                android:orientation="horizontal"-->
+            <!--                android:paddingHorizontal="@dimen/dp_15"-->
+            <!--                android:visibility="gone">-->
+
+            <!--                <ImageView-->
+            <!--                    android:layout_width="@dimen/dp_16"-->
+            <!--                    android:layout_height="@dimen/dp_16"-->
+            <!--                    android:layout_marginVertical="@dimen/dp_7"-->
+            <!--                    android:src="@mipmap/icon_user_wallet" />-->
+
+            <!--                <TextView-->
+            <!--                    android:layout_width="wrap_content"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginStart="@dimen/dp_6"-->
+            <!--                    android:text="@string/withdraw"-->
+            <!--                    android:textColor="@color/future_text_primary"-->
+            <!--                    android:textSize="@dimen/sp_14" />-->
+            <!--            </LinearLayout>-->
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp">
+
+            <ImageView
+                android:id="@+id/iv_all_line"
+                android:layout_width="@dimen/dp_17"
+                android:layout_height="@dimen/dp_3"
+                android:layout_marginTop="@dimen/dp_7"
+                android:src="@drawable/shape_user_detail_tab"
+                app:layout_constraintEnd_toEndOf="@id/tv_all"
+                app:layout_constraintStart_toStartOf="@id/tv_all"
+                app:layout_constraintTop_toBottomOf="@id/tv_all" />
+
+            <TextView
+                android:id="@+id/tv_all"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/dp_15"
+                android:paddingTop="@dimen/dp_13"
+                android:paddingBottom="@dimen/dp_5"
+                android:text="全部"
+                android:textColor="@color/main_color"
+                android:textSize="@dimen/sp_14"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/iv_type1_line"
+                android:layout_width="@dimen/dp_17"
+                android:layout_height="@dimen/dp_3"
+                android:layout_marginTop="@dimen/dp_5"
+                android:src="@drawable/shape_user_detail_tab"
+                android:visibility="invisible"
+                app:layout_constraintEnd_toEndOf="@id/tv_type1"
+                app:layout_constraintStart_toStartOf="@id/tv_type1"
+                app:layout_constraintTop_toBottomOf="@id/tv_type1" />
+
+            <TextView
+                android:id="@+id/tv_type1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/dp_15"
+                android:paddingTop="@dimen/dp_13"
+                android:paddingBottom="@dimen/dp_5"
+                android:text="收入"
+                android:textColor="@color/future_text_secondary"
+                android:textSize="@dimen/sp_14"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/tv_all"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/iv_type2_line"
+                android:layout_width="@dimen/dp_17"
+                android:layout_height="@dimen/dp_3"
+                android:layout_marginTop="@dimen/dp_7"
+                android:src="@drawable/shape_user_detail_tab"
+                android:visibility="invisible"
+                app:layout_constraintEnd_toEndOf="@id/tv_type2"
+                app:layout_constraintStart_toStartOf="@id/tv_type2"
+                app:layout_constraintTop_toBottomOf="@id/tv_type2" />
+
+            <TextView
+                android:id="@+id/tv_type2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/dp_15"
+                android:paddingTop="@dimen/dp_13"
+                android:paddingBottom="@dimen/dp_5"
+                android:text="支出"
+                android:textColor="@color/future_text_secondary"
+                android:textSize="@dimen/sp_14"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/tv_type1"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <LinearLayout
+                android:id="@+id/ll_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="15dp"
+                android:background="@drawable/shape_1b1b1b_20radius"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="10dp"
+                app:layout_constraintBottom_toBottomOf="@id/tv_all"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tv_all">
+
+                <ImageView
+                    android:id="@+id/iv_expand"
+                    android:layout_width="15dp"
+                    android:layout_height="15dp"
+                    android:src="@mipmap/icon_time_select" />
+
+                <TextView
+                    android:id="@+id/tv_time"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_weight="1"
+                    android:gravity="right"
+                    android:paddingVertical="@dimen/dp_7"
+                    android:textColor="@color/future_text_secondary"
+                    android:textSize="12sp"
+                    tools:text="2024-09-09" />
+
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout
+            android:id="@+id/refresh_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.scwang.smartrefresh.layout.header.ClassicsHeader
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srlAccentColor="@color/white" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/crv_view"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+                <include
+                    android:id="@+id/empty_view"
+                    layout="@layout/widget_empty_view" />
+            </FrameLayout>
+
+            <com.scwang.smartrefresh.layout.footer.ClassicsFooter
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srlAccentColor="@color/white" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </LinearLayout>
+</layout>

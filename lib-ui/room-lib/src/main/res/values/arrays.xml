@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="talent_lists_tab" >
+        <item >才艺单</item>
+        <item >待表演</item>
+        <item >已表演</item>
+    </string-array>
+
+    <string-array name="gift_tab" >
+        <item >本场收益</item>
+        <item >礼物记录</item>
+    </string-array>
+
+
+    <string-array name="apply_invite_list" >
+        <item>申请消息</item>
+        <item>在线观众</item>
+        <item>团成员</item>
+    </string-array>
+    <string-array name="apply_invite_list_chat" >
+        <item>申请消息</item>
+    </string-array>
+
+    <string-array name="publish_sale_tab" >
+        <item >拍拍关系</item>
+        <item >服务类</item>
+    </string-array>
+    <string-array name="room_rank_tab" >
+        <item >在线用户</item>
+        <item >富豪榜</item>
+        <item >魅力榜</item>
+    </string-array>
+    <string-array name="gift_event_tab" >
+        <item >头像框</item>
+        <item >铭牌</item>
+    </string-array>
+</resources>

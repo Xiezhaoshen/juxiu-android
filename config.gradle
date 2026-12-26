@@ -1,0 +1,85 @@
+ext {
+    host = "https://app.fspenghui.com/"
+    host_test = "https://app.fspenghui.com/"
+    host_path = "hzyy-app/api/v1/"
+    appName = "炬秀直播"
+    //友盟
+    umAppKey = "6870b60ebc47b67d83ac87b7"
+    //wx
+    wxAppID = "wx6d0d59222f898a72"
+    wxAppSecret = "895a648914d5b36a1c7750c405447f5b"
+    //QQ
+    QQAppID = "1905411349"
+    QQAppSecret = "9ITfry4AHG3d0A7r"
+    //新浪
+    sinaAppID = ""
+    sinaAppSecret = ""
+    //bugglyID
+    bugglyID = "59455cd8f1"
+    tokenKey = "token"
+    userAgree = "https://use.ietrv.com/user_rule.html"
+    privateAgree = "https://use.ietrv.com/privacy_rule.html"
+    phoneLoginOneKey = ""
+    ossURL = ""
+    //http配置
+    httpConfig = [
+            httpErrorCode  : "code",//错误码字段配置
+            httpErrorMsg   : "msg",//错误码字段配置
+            httpSuccessCode: "1",//接口正确码
+            httpExpireCode : "2"//过期码
+    ]
+    cfgs = [
+            compileSdkVersion             : 34,
+            buildToolsVersion             : "34.0.0",
+            minSdkVersion                 : 23,
+            targetSdkVersion              : 31,
+            versionCode                   : 26,
+            versionName                   : "2.5.6",
+            ucropVersionCode              : 24,
+            ucropVersionName              : "2.2.4-non-native",
+
+            //open version control
+            androidSupportVersion         : "27.0.2",
+            version_recyclerview          : "1.2.1",
+            version_appcompat             : "1.3.1",
+            localbroadcastmanager         : "1.0.0",
+
+            camerax_view                  : "1.0.0-alpha27",
+            camerax_version               : "1.0.0-alpha07",
+            camera_core_version           : "1.0.0-rc04",
+            experimental_version          : "1.1.0",
+            futures_version               : "1.0.0",
+
+            // ucrop
+            androidx_appcompat_version    : "1.1.0",
+            androidx_exifinterface_version: "1.3.2",
+            androidx_transition_version   : "1.4.1",
+            core_core_version             : "1.3.0",
+
+            // okio
+            okio_version                  : "2.6.0",
+
+            // glide
+            glide_version                 : "4.12.0",
+
+            // picasso
+            picasso_version               : "2.71828"
+
+    ]
+
+    android = [
+            compileSdkVersion: 34,
+            buildToolsVersion: "34.0.0",
+            minSdkVersion    : 23,
+            targetSdkVersion : 34,
+            versionCode      : 125,
+            versionName      : "1.2.5",
+    ]
+
+    dependencies = [
+            appcompatv7  : 'androidx.appcompat:appcompat:1.1.0-beta01',
+            design       : 'com.google.android.material:material:1.0.0',
+            transition   : 'androidx.transition:transition:1.2.0-rc01',
+            exifinterface: 'androidx.exifinterface:exifinterface:1.1.0-beta01'
+    ]
+}

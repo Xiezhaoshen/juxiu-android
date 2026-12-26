@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="home_dynamic_title">
+        <item>关注</item>
+        <item>全部</item>
+        <item>最新</item>
+<!--        <item>热门</item>-->
+    </array>
+</resources>

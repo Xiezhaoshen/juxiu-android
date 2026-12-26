@@ -1,0 +1,5 @@
+configurations.maybeCreate("default")
+artifacts.add("default", file("gsyVideoPlayer-base.aar"))
+artifacts.add("default", file("gsyVideoPlayer-exo_player2.aar"))
+artifacts.add("default", file("gsyVideoPlayer-java.aar"))
+artifacts.add("default", file("gsyVideoPlayer-proxy_cache.aar"))

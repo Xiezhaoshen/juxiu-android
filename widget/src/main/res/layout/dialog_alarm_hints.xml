@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/black_60">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="@dimen/dp_0"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/cl_bg"
+                android:layout_width="@dimen/dp_310"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_33"
+                android:layout_marginEnd="@dimen/dp_33"
+                android:layout_marginTop="@dimen/dp_50"
+                android:background="@drawable/shape_white_12radius"
+                android:minHeight="@dimen/dp_130"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/title"
+                    android:layout_width="@dimen/dp_0"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp_20"
+                    android:layout_marginTop="@dimen/dp_66"
+                    android:layout_marginHorizontal="@dimen/dp_16"
+                    android:gravity="center"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="@dimen/font_size_18"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="sssssss" />
+
+                <ImageView
+                    android:id="@+id/iv_right_icon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:paddingTop="@dimen/dp_20"
+                    android:paddingEnd="@dimen/dp_12"
+                    app:layout_constraintTop_toTopOf="parent"/>
+
+                <EditText
+                    android:id="@+id/ed_input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp_20"
+                    android:layout_marginTop="@dimen/dp_18"
+                    android:layout_marginRight="@dimen/dp_20"
+                    android:background="@null"
+                    android:hint="@string/please_input_reason"
+                    android:textColor="@color/future_text_primary"
+                    android:textColorHint="#F6F6F6"
+                    android:textSize="@dimen/font_size_14"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toTopOf="@+id/bottom"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/title"
+                    app:layout_constraintVertical_bias="0.0" />
+
+                <TextView
+                    android:id="@+id/tv_input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp_20"
+                    android:layout_marginTop="@dimen/dp_20"
+                    android:layout_marginRight="@dimen/dp_20"
+                    android:background="@null"
+                    android:gravity="center"
+                    android:textColor="@color/space_text_secondary"
+                    android:textSize="@dimen/font_size_14"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toTopOf="@+id/bottom"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/title"
+                    tools:text="333333"
+                    tools:visibility="visible" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:background="#e4e4e4"
+                    android:visibility="gone"
+                    app:layout_constraintTop_toTopOf="@id/bottom"/>
+
+                <LinearLayout
+                    android:id="@+id/bottom"
+                    android:layout_width="@dimen/dp_0"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_39"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginBottom="@dimen/dp_24"
+                    android:paddingHorizontal="@dimen/dp_24"
+                    app:layout_constraintTop_toBottomOf="@id/tv_input"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent">
+
+                    <TextView
+                        android:id="@+id/cancel"
+                        android:layout_width="@dimen/dp_0"
+                        android:layout_height="@dimen/dp_44"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:text="@string/cancel"
+                        android:textColor="#8F6BFF"
+                        android:visibility="visible"
+                        android:layout_marginRight="@dimen/dp_22"
+                        android:background="@drawable/shape_f2eeff_22"
+                        android:textSize="@dimen/font_size_16" />
+
+                    <View
+                        android:id="@+id/view"
+                        android:visibility="gone"
+                        android:layout_width="@dimen/dp_0_5"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="@dimen/dp_13"
+                        android:layout_marginBottom="@dimen/dp_13"
+                        android:background="#e4e4e4" />
+
+                    <com.lihang.ShadowLayout
+                        android:id="@+id/bt_sl_bg"
+                        android:layout_width="@dimen/dp_0"
+                        android:layout_height="@dimen/dp_44"
+                        android:layout_weight="1"
+                        app:hl_cornerRadius="@dimen/dp_22"
+                        app:hl_startColor="#8F6BFF"
+                        app:hl_endColor="#C69BFF"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+                    <TextView
+                        android:id="@+id/sure"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:text="@string/sure"
+                        android:textColor="#fff"
+                        android:textSize="@dimen/font_size_16" />
+                    </com.lihang.ShadowLayout>
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <ImageView
+                android:layout_width="@dimen/dp_110"
+                android:layout_height="@dimen/dp_100"
+                android:scaleType="centerCrop"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

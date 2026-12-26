@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_space_page">
+
+        <ImageView
+            android:id="@+id/iv_auth_tips"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_auth_tips"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:setBarColor="@color/transparent"
+            app:setBgColor="@color/transparent"
+            app:setTitleText="认证中心" />
+
+        <TextView
+            android:id="@+id/tv_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:text="认证中心"
+            android:textColor="@color/space_accent"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bar" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="仅用于身份实名核验、信用审核、\n信息将严格保密。"
+            android:textColor="@color/color_DBDBDB"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="@+id/tv_1"
+            app:layout_constraintTop_toBottomOf="@+id/tv_1" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_12"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/iv_auth_tips">
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/tv_real_name"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:layout_marginTop="@dimen/dp_1"
+                android:background="@drawable/shape_white_12radius"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="实名认证"
+                app:ctv_left_color="@color/color_DBDBDB"
+                app:ctv_left_textSize="@dimen/sp_16"
+                app:ctv_next_icon="@mipmap/ic_right_gray"
+                app:ctv_right_color="@color/space_accent"
+                app:ctv_right_hint="未认证"
+                app:ctv_right_hint_color="@color/color_898989"
+                app:ctv_right_textSize="@dimen/sp_16"
+                app:ctv_show_line="false" />
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/tv_wx_auth"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/shape_white_12radius"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="绑定微信"
+                app:ctv_left_color="@color/color_DBDBDB"
+                app:ctv_left_textSize="@dimen/sp_16"
+                app:ctv_next_icon="@mipmap/ic_right_gray"
+                app:ctv_right_color="@color/space_accent"
+                app:ctv_right_hint="未绑定"
+                app:ctv_right_hint_color="@color/color_898989"
+                app:ctv_right_textSize="@dimen/sp_16"
+                app:ctv_show_line="false" />
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/tv_zxb_auth"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/shape_white_12radius"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="绑定支付宝"
+                app:ctv_left_color="@color/color_DBDBDB"
+                app:ctv_left_textSize="@dimen/sp_16"
+                app:ctv_next_icon="@mipmap/ic_right_gray"
+                app:ctv_right_color="@color/space_accent"
+                app:ctv_right_hint="未绑定"
+                app:ctv_right_hint_color="@color/color_898989"
+                app:ctv_right_textSize="@dimen/sp_16"
+                app:ctv_show_line="false" />
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/tv_bind_phone"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/shape_white_12radius"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="绑定手机号"
+                app:ctv_left_color="@color/color_DBDBDB"
+                app:ctv_left_textSize="@dimen/sp_16"
+                app:ctv_next_icon="@mipmap/ic_right_gray"
+                app:ctv_right_color="@color/space_accent"
+                app:ctv_right_hint="未绑定"
+                app:ctv_right_hint_color="@color/color_898989"
+                app:ctv_right_textSize="@dimen/sp_16"
+                app:ctv_show_line="false" />
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/tv_bind_bank"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/shape_white_12radius"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="绑定银行卡"
+                app:ctv_left_color="@color/color_DBDBDB"
+                app:ctv_left_textSize="@dimen/sp_16"
+                app:ctv_next_icon="@mipmap/ic_right_gray"
+                app:ctv_right=""
+                app:ctv_right_color="@color/space_accent"
+                app:ctv_right_hint="未绑定"
+                app:ctv_right_hint_color="@color/color_898989"
+                app:ctv_right_textSize="@dimen/sp_16"
+                app:ctv_show_line="false" />
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/tv_sign"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/shape_white_12radius"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="签约信息"
+                app:ctv_left_color="@color/color_DBDBDB"
+                app:ctv_left_textSize="@dimen/sp_16"
+                app:ctv_next_icon="@mipmap/ic_right_gray"
+                app:ctv_right_color="@color/color_1DBD84"
+                app:ctv_right_hint_color="@color/space_text_secondary"
+                app:ctv_right_textSize="@dimen/sp_16"
+                app:ctv_show_line="false" />
+
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginHorizontal="@dimen/dp_5"
+    android:layout_marginTop="@dimen/dp_12">
+
+    <TextView
+        android:id="@+id/tv_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="K歌房"
+        android:textColor="@color/space_text_tertiary"
+        android:textSize="13sp"
+        android:paddingVertical="@dimen/dp_9"
+        android:gravity="center_horizontal"
+        android:background="@drawable/shape_f8_18radius"
+        />
+</LinearLayout>

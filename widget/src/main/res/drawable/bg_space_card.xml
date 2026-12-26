@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    玻璃卡 · 半透明 + 顶部内高光
+    对齐设计稿 rgba(18,34,26,.55) + 0.5dp 描边 + 18dp 圆角
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 卡片底：55% 半透明 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/space_surface" />
+            <stroke
+                android:width="0.5dp"
+                android:color="@color/space_stroke" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+
+    <!-- 顶部内高光：模拟玻璃边缘反光 -->
+    <item android:gravity="top" android:height="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="#00000000"
+                android:startColor="#14FFFFFF" />
+            <corners
+                android:topLeftRadius="18dp"
+                android:topRightRadius="18dp" />
+        </shape>
+    </item>
+
+</layer-list>

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:isShowRightText="true"
+            app:setRightSize="@dimen/sp_14"
+            app:setRightText="联系客服"
+            app:setRightTextColor="@color/main_color"
+            app:setTitleText="@string/setting_feedback" />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_feedTitle"
+                    style="@style/textTitle1_16"
+                    android:paddingLeft="16dp"
+                    android:paddingTop="16dp"
+                    android:text="@string/feedback_type"
+                    android:textColor="@color/color_FFFFFF_70"
+                    android:textSize="16sp" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rlv_type"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:nestedScrollingEnabled="false" />
+
+                <TextView
+                    android:id="@+id/tv_content"
+                    style="@style/textTitle1_16"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/question_des"
+                    android:textColor="@color/color_FFFFFF_70"
+                    android:textSize="16sp" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <EditText
+                        android:id="@+id/edt_content"
+                        style="@style/ediText_14"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/dp_4"
+                        android:layout_marginRight="16dp"
+                        android:gravity="top"
+                        android:hint="@string/question_content"
+                        android:maxLength="300"
+                        android:minHeight="@dimen/dp_100"
+                        android:paddingVertical="12dp" />
+
+                    <TextView
+                        android:id="@+id/tv_num"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginRight="@dimen/dp_16"
+                        android:text="0/300"
+                        android:textColor="@color/space_text_secondary"
+                        android:textSize="14sp" />
+                </RelativeLayout>
+
+
+                <com.benben.widget.selectimageview.CustomSelectImageView
+                    android:id="@+id/iv_select"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginRight="12dp"
+                    app:csiv_add_src="@mipmap/ic_selecotr_add"
+                    app:csiv_del_src="@mipmap/ic_video_delete"
+                    app:csiv_max_num="6"
+                    app:csiv_type="image" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="16dp"
+                    android:text="@string/feedback_pictrue"
+                    android:textColor="#B0AEBF"
+                    android:textSize="@dimen/font_size_12" />
+
+                <LinearLayout
+                    android:id="@+id/ll_reply"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    tools:visibility="visible">
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="10dp"
+
+                        android:background="@color/future_surface" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="20dp"
+                        android:text="@string/feedback_connection"
+                        android:textColor="@color/future_text_primary"
+                        android:textSize="16dp" />
+
+                    <EditText
+                        android:id="@+id/edt_phone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@null"
+                        android:hint="@string/feedback_connection_des"
+                        android:inputType="number"
+                        android:maxLength="30"
+                        android:paddingLeft="16dp"
+                        android:paddingTop="16dp"
+                        android:paddingRight="16dp"
+                        android:paddingBottom="12dp"
+                        android:singleLine="true"
+                        android:textColor="@color/future_text_primary"
+                        android:textColorHint="@color/color_BFBFBF"
+                        android:textSize="14dp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="0.5dp"
+                        android:layout_marginLeft="16dp"
+                        android:background="@color/future_stroke" />
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <TextView
+            android:id="@+id/tv_submit"
+            style="@style/main_bt_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_23"
+            android:layout_marginBottom="@dimen/dp_32"
+            android:text="@string/submit_feedback"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</layout>

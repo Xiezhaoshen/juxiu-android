@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    主播卡片底
+    深空玻璃 + 1dp 绿黄渐变描边（渐变用 layer-list 模拟：底色 + 描边层）
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 外层：1dp 渐变描边 -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:startColor="#CC57D975"
+                android:centerColor="#CC9BE45E"
+                android:endColor="#CCFAEB29" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+
+    <!-- 内层：深色玻璃底，缩进 1dp 露出描边 -->
+    <item
+        android:bottom="1dp"
+        android:left="1dp"
+        android:right="1dp"
+        android:top="1dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#E60B1A14" />
+            <corners android:radius="17dp" />
+        </shape>
+    </item>
+
+</layer-list>

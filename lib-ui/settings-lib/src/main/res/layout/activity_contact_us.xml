@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleText="@string/setting_contact_us" />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_181"
+                    android:scaleType="centerCrop"
+                    android:src="@mipmap/ic_canact_header" />
+
+                <com.benben.widget.customrecyclerview.CustomRecyclerView
+                    android:id="@+id/crv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rcv_refresh_type="close_all"
+                    app:rcv_scrollView="true" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+
+    </LinearLayout>
+</layout>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+
+    <com.allen.library.shape.ShapeConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:shapeCornersTopLeftRadius="@dimen/dp_16"
+        app:shapeCornersTopRightRadius="@dimen/dp_16"
+        app:shapeSolidColor="@color/color_F8F8F8">
+
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/dp_16"
+            android:paddingTop="@dimen/dp_23"
+            android:paddingBottom="@dimen/dp_21"
+            android:src="@mipmap/ic_back_white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/dp_20"
+            android:paddingBottom="@dimen/dp_18"
+            android:text="调音台"
+            android:textColor="@color/color_212121"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.allen.library.shape.ShapeLinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_12"
+            android:layout_marginBottom="@dimen/dp_20"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/dp_16"
+            android:paddingVertical="@dimen/dp_2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_title"
+            app:shapeCornersRadius="@dimen/dp_12"
+            app:shapeSolidColor="@color/color_FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="@dimen/dp_14">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_original_sing" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/dp_4"
+                    android:text="原唱"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="@dimen/sp_16" />
+
+                <ImageView
+                    android:id="@+id/iv_original_sing"
+                    android:layout_width="@dimen/dp_40"
+                    android:layout_height="@dimen/dp_23"
+                    android:layout_marginStart="@dimen/dp_48"
+                    android:src="@drawable/selector_switch" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_people_volume" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/dp_4"
+                    android:text="人声音量"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="@dimen/sp_16" />
+
+                <SeekBar
+                    android:id="@+id/seek_vocal"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="@dimen/dp_16"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:max="100"
+                    android:maxHeight="@dimen/dp_6"
+                    android:minHeight="@dimen/dp_6"
+                    android:paddingVertical="@dimen/dp_14"
+                    android:paddingStart="@dimen/dp_4"
+                    android:paddingEnd="0dp"
+                    android:progressDrawable="@drawable/mixer_seekbar_progress"
+                    android:thumb="@mipmap/mixer_seekbar_thumb" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="@dimen/dp_14">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_accompang_volume" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/dp_4"
+                    android:text="伴奏音量"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="@dimen/sp_16" />
+
+                <SeekBar
+                    android:id="@+id/seek_style"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="@dimen/dp_16"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:max="100"
+                    android:maxHeight="@dimen/dp_6"
+                    android:minHeight="@dimen/dp_6"
+                    android:paddingVertical="@dimen/dp_14"
+                    android:paddingStart="@dimen/dp_4"
+                    android:paddingEnd="0dp"
+                    android:progressDrawable="@drawable/mixer_seekbar_progress"
+                    android:thumb="@mipmap/mixer_seekbar_thumb" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="@dimen/dp_14">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_sound_effect" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/dp_4"
+                    android:text="音效"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="@dimen/sp_16" />
+
+            </LinearLayout>
+
+            <com.donkingliang.labels.LabelsView
+                android:id="@+id/labels"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp_20"
+                app:labelBackground="@drawable/selector_labels_text_bg"
+                app:labelTextColor="@drawable/selector_labels_text_color"
+                app:labelTextPaddingBottom="@dimen/dp_6"
+                app:labelTextPaddingLeft="@dimen/dp_17"
+                app:labelTextPaddingRight="@dimen/dp_17"
+                app:labelTextPaddingTop="@dimen/dp_6"
+                app:labelTextSize="15sp"
+                app:lineMargin="@dimen/dp_10"
+                app:maxSelect="1"
+                app:selectType="SINGLE"
+                app:wordMargin="@dimen/dp_10" />
+        </com.allen.library.shape.ShapeLinearLayout>
+    </com.allen.library.shape.ShapeConstraintLayout>
+</layout>

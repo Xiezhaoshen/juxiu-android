@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="BaseDialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+    <!--自定义导航按钮属性-->
+    <declare-styleable name="CommonTitle">
+        <attr name="left_res" format="reference" />
+        <attr name="center_txt" format="string" />
+        <attr name="right_res" format="reference" />
+        <attr name="right_res_most" format="reference" />
+        <attr name="conter_res" format="reference" />
+        <attr name="center_txt_color" format="color" />
+        <attr name="right_txt" format="string" />
+        <attr name="right_txt_color" format="color" />
+        <attr name="extra_txt" format="string" />
+        <attr name="left_txt" format="string" />
+        <attr name="right_txt_bg" format="reference" />
+        <attr name="title_bg" format="reference" />
+    </declare-styleable>
+    <declare-styleable name="AutoTitle">
+        <attr name="titleLeftpadding" format="dimension|reference" />
+        <attr name="titleRightpadding" format="dimension|reference" />
+
+        <attr name="titleLeftText" format="string|reference" />
+        <attr name="titleLeftTextSize" format="dimension|reference" />
+        <attr name="titleLeftTextColor" format="color|reference" />
+        <attr name="titleLeftDrawable" format="reference" />
+        <attr name="titleLeftAppearance" format="reference" />
+
+        <attr name="titleCenterText" format="string|reference" />
+        <attr name="titleCenterTextSize" format="dimension|reference" />
+        <attr name="titleCenterTextColor" format="color|reference" />
+        <attr name="titleCenterDrawable" format="reference" />
+        <attr name="titleCenterAppearance" format="reference" />
+
+        <attr name="titleRightText" format="string|reference" />
+        <attr name="titleRightTextSize" format="dimension|reference" />
+        <attr name="titleRightTextColor" format="color|reference" />
+        <attr name="titleRightDrawable" format="reference" />
+        <attr name="titleRightAppearance" format="reference" />
+
+        <attr name="titleLeftView" format="reference" />
+        <attr name="titleRightView" format="reference" />
+        <attr name="titleCenterView" format="reference" />
+    </declare-styleable>
+    <declare-styleable name="RoundCornerImageView">
+        <attr name="radius" format="dimension" />
+        <attr name="left_top_radius" format="dimension" />
+        <attr name="right_top_radius" format="dimension" />
+        <attr name="right_bottom_radius" format="dimension" />
+        <attr name="left_bottom_radius" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="CircleImageView">
+        <attr name="civ_border_width" format="dimension" />
+        <attr name="civ_border_color" format="color" />
+        <attr name="civ_border_overlay" format="boolean" />
+        <attr name="civ_circle_background_color" format="color" />
+    </declare-styleable>
+    <declare-styleable name="NineGridLayout">
+        <attr name="sapcing" format="dimension" />
+    </declare-styleable>
+    <declare-styleable name="RatioImageView">
+        <attr name="ratio" format="float" />
+    </declare-styleable>
+
+    <declare-styleable name="CornerLayout">
+        <attr name="attr_stroke_color" format="color" />
+        <attr name="attr_round_corner" format="dimension" />
+        <attr name="attr_round_corner_top_left" format="dimension" />
+        <attr name="attr_round_corner_top_right" format="dimension" />
+        <attr name="attr_round_corner_bottom_left" format="dimension" />
+        <attr name="attr_round_corner_bottom_right" format="dimension" />
+        <attr name="attr_stroke_width" format="dimension" />
+        <attr name="attr_clip_background" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="DulidayCalendar">
+        <attr name="multiselect" format="boolean"></attr>
+    </declare-styleable>
+    <declare-styleable name="MaxHeightRecyclerView">
+        <attr name="maxHeight" format="dimension" />
+    </declare-styleable>
+    <declare-styleable name="RatingBar">
+        <!--未选中-->
+        <attr name="starEmptyRes" format="reference" />
+        <!--选中半个-->
+        <attr name="starHalfRes" format="reference" />
+        <!--选中全部-->
+        <attr name="starSelectedRes" format="reference" />
+        <!--星星的总数-->
+        <attr name="startTotalNumber" format="integer" />
+        <!--默认选中的数量 -->
+        <attr name="selectedNumber" format="float" />
+        <!--星星的间距-->
+        <attr name="starDistance" format="dimension" />
+        <!--星星的宽度-->
+        <attr name="starWidth" format="dimension" />
+        <!--星星的高度-->
+        <attr name="starHeight" format="dimension" />
+        <!--是不是只画整个星星，不画半个-->
+        <attr name="starIsFull" format="boolean" />
+        <!--是否只读-->
+        <attr name="isOnlyRead" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="ScanView">
+        <attr name="scan_text" format="string" />
+        <attr name="is_take" format="boolean" />
+    </declare-styleable>
+
+<!--    <declare-styleable name="PasswordView">-->
+<!--        <attr name="passwordLength" format="integer" />-->
+<!--        <attr name="passwordPadding" format="dimension" />-->
+<!--        <attr name="borderColor" format="color" />-->
+<!--        <attr name="borderWidth" format="dimension" />-->
+<!--        <attr name="cursorFlashTime" format="integer" />-->
+<!--        <attr name="isCursorEnable" format="boolean" />-->
+<!--        <attr name="cipherEnable" format="boolean" />-->
+<!--        <attr name="cursorColor" format="color" />-->
+<!--        <attr name="mode" format="enum">-->
+<!--            <enum name="underline" value="0" />-->
+<!--            <enum name="rect" value="1" />-->
+<!--        </attr>-->
+<!--    </declare-styleable>-->
+
+
+    <declare-styleable name="PasswordView">
+        <attr name="passwordLength" format="integer" />
+        <attr name="passwordPadding" format="dimension" />
+        <attr name="borderColor" format="color" />
+        <attr name="borderWidth" format="dimension" />
+        <attr name="cursorFlashTime" format="integer" />
+        <attr name="isCursorEnable" format="boolean" />
+        <attr name="cipherEnable" format="boolean" />
+        <attr name="cursorColor" format="color" />
+        <attr name="textColor" format="color" />
+        <attr name="mode" format="enum">
+            <enum name="underline" value="0" />
+            <enum name="rect" value="1" />
+        </attr>
+    </declare-styleable>
+
+</resources>

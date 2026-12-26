@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+
+    <style name="person">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/dp_55</item>
+        <item name="sLeftTextColor">@color/text_title1</item>
+        <item name="sLeftTextSize">@dimen/font_size_16</item>
+        <item name="sDividerLineColor">@color/view_line</item>
+        <item name="sDividerLineType">bottom</item>
+        <item name="sDividerLineHeight">@dimen/dp_0_5</item>
+        <item name="sRightIconRes">@mipmap/ic_right_gray</item>
+        <item name="sRightIconWidth">@dimen/dp_8</item>
+        <item name="sRightTvDrawableHeight">@dimen/dp_13</item>
+        <item name="sLeftViewMarginLeft">@dimen/dp_16</item>
+        <item name="sRightIconMarginRight">@dimen/dp_16</item>
+        <item name="sBottomDividerLineMarginLeft">@dimen/dp_16</item>
+        <item name="sRightTextColor">@color/future_text_secondary</item>
+        <item name="sRightTextSize">@dimen/font_size_16</item>
+        <item name="sRightViewMarginRight">@dimen/dp_8</item>
+        <item name="sShapeSolidColor">@color/white</item>
+        <item name="sUseShape">true</item>
+    </style>
+    <style name="person_no_right_ico">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/dp_55</item>
+        <item name="sLeftTextColor">@color/text_title1</item>
+        <item name="sLeftTextSize">@dimen/font_size_16</item>
+        <item name="sDividerLineColor">@color/view_line</item>
+        <item name="sDividerLineType">bottom</item>
+        <item name="sDividerLineHeight">@dimen/dp_0_5</item>
+        <item name="sRightTextColor">@color/future_text_secondary</item>
+        <item name="sRightTextSize">@dimen/font_size_16</item>
+        <item name="sRightViewMarginRight">@dimen/dp_16</item>
+        <item name="sLeftViewMarginLeft">@dimen/dp_16</item>
+        <item name="sBottomDividerLineMarginLeft">@dimen/dp_16</item>
+        <item name="sUseShape">@color/white</item>
+    </style>
+</resources>

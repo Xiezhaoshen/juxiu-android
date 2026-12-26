@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  启动窗口背景。
+  点击图标后，系统会在 App 首帧渲染前先显示这个 drawable，
+  避免用户看到 2 秒黑屏（原来 windowDisablePreview=true 会禁用这个预览窗口）。
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:drawable="@color/future_page_bg" />
+
+    <item
+        android:width="100dp"
+        android:height="100dp"
+        android:gravity="center">
+        <bitmap
+            android:gravity="fill"
+            android:src="@mipmap/ic_logo" />
+    </item>
+
+</layer-list>

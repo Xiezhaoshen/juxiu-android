@@ -1,0 +1,75 @@
+apply plugin: 'com.android.library'
+android {
+    namespace 'com.benben.share'
+    compileSdkVersion rootProject.ext.android.compileSdkVersion
+    buildToolsVersion rootProject.ext.android.buildToolsVersion
+
+
+    defaultConfig {
+        minSdkVersion rootProject.ext.android.minSdkVersion
+        targetSdkVersion rootProject.ext.android.targetSdkVersion
+
+
+        buildConfigField("String", "UMAPPKEY", '"' + umAppKey + '"')
+        buildConfigField("String", "WXAPPID", '"' + wxAppID + '"')
+        buildConfigField("String", "WXAPPSECRET", '"' + wxAppSecret + '"')
+        buildConfigField("String", "QQAppID", '"' + QQAppID + '"')
+        buildConfigField("String", "QQAppSecret", '"' + QQAppSecret + '"')
+        buildConfigField("String", "SINAAPPID", '"' + sinaAppID + '"')
+        buildConfigField("String", "SINAAPPSECRET", '"' + sinaAppSecret + '"')
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        manifestPlaceholders = [qqappid: "5465156153235415"]
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = [AROUTER_MODULE_NAME: project.getName()]
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    dataBinding {
+        enabled true
+    }
+}
+
+dependencies {
+
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+
+    // 友盟分享登录基础组件库（所有友盟业务SDK都依赖基础组件库）
+//    implementation 'com.umeng.umsdk:common:9.4.0'// 必选
+//    implementation 'com.umeng.umsdk:asms:1.2.3'// 必选
+//    implementation 'com.umeng.umsdk:share-board:7.1.5'//分享面板功能，可选
+//    implementation 'com.umeng.umsdk:share-wx:7.1.5' //微信完整版
+
+
+    implementation 'com.umeng.umsdk:common:9.7.7'// 必选
+    implementation 'com.umeng.umsdk:asms:1.8.3'// 必选
+    implementation 'com.umeng.umsdk:share-board:7.3.5'//分享面板功能，可选
+    implementation 'com.umeng.umsdk:share-wx:7.3.5' //微信完整版
+
+    api 'com.umeng.umsdk:share-core:7.3.5'//分享核心库，必选
+
+    api 'com.tencent.mm.opensdk:wechat-sdk-android-without-mta:6.8.0'//微信官方依赖库，必选
+
+    implementation 'com.umeng.umsdk:share-qq:7.1.5'//QQ完整版
+
+
+
+    implementation 'com.umeng.umsdk:share-alipay:7.1.5'//支付宝完整版
+
+    api 'com.tencent.tauth:qqopensdk:3.53.0'//QQ官方依赖库，必选
+    api project(path: ':lib-ui:base-lib')//QQ SDK在3.53.0版本及以上时需要集成okhttp官方依赖库，必选
+}
+
+
+
+

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/dp_8"
+    android:paddingTop="@dimen/dp_16">
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_feedback_4radius"
+        android:gravity="center_horizontal"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="6dp"
+        tools:text="下载/加载问题"
+        android:textColor="@color/main_color"
+        android:textSize="14sp" />
+
+</LinearLayout>

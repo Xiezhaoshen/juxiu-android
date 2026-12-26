@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    列表行玻璃卡 · 半透明 + 顶部内高光
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/space_surface" />
+            <stroke
+                android:width="0.5dp"
+                android:color="@color/space_stroke" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+
+    <item android:gravity="top" android:height="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="#00000000"
+                android:startColor="#14FFFFFF" />
+            <corners
+                android:topLeftRadius="16dp"
+                android:topRightRadius="16dp" />
+        </shape>
+    </item>
+
+</layer-list>

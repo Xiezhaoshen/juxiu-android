@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/future_surface">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:setTitleText="我的客服" />
+
+        <com.allen.library.shape.ShapeConstraintLayout
+            android:id="@+id/cl_my_Server"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_17"
+            android:paddingHorizontal="@dimen/dp_12"
+            android:paddingVertical="@dimen/dp_16"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bar"
+            app:shapeCornersRadius="@dimen/dp_12"
+            app:shapeSolidColor="#F7F7F7">
+
+            <TextView
+                android:id="@+id/tv_my_server"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="我的客服"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_16"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_8"
+                android:text="您在平台遇到的各种问题，都可联系客服进行解决"
+                android:textColor="@color/future_text_secondary"
+                android:textSize="@dimen/sp_12"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_my_server" />
+
+            <com.allen.library.shape.ShapeTextView
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_24"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/dp_9"
+                android:text="咨询"
+                android:textColor="@color/color_FFFFFF"
+                android:textSize="@dimen/sp_11"
+                app:layout_constraintBottom_toBottomOf="@id/tv_my_server"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tv_my_server"
+                app:shapeCornersRadius="@dimen/dp_22"
+                app:shapeGradientEndColor="@color/color_FC622A"
+                app:shapeGradientStartColor="@color/color_FC355F" />
+        </com.allen.library.shape.ShapeConstraintLayout>
+
+        <com.allen.library.shape.ShapeConstraintLayout
+            android:id="@+id/cl_vip_server"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_17"
+            android:paddingHorizontal="@dimen/dp_12"
+            android:paddingVertical="@dimen/dp_16"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cl_my_Server"
+            app:shapeCornersRadius="@dimen/dp_12"
+            app:shapeSolidColor="#F7F7F7">
+
+            <TextView
+                android:id="@+id/tv_vip_server"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="VIP客服"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_16"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_8"
+                android:text="需要用户等级40级解锁，优质的VIP专属服务"
+                android:textColor="@color/future_text_secondary"
+                android:textSize="@dimen/sp_12"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_vip_server" />
+
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/tv_vip_consulting"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_24"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/dp_9"
+                android:text="咨询"
+                android:textColor="@color/color_FFFFFF"
+                android:textSize="@dimen/sp_11"
+                app:layout_constraintBottom_toBottomOf="@id/tv_vip_server"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tv_vip_server"
+                app:shapeCornersRadius="@dimen/dp_22"
+                app:shapeGradientEndColor="@color/color_FC622A"
+                app:shapeGradientStartColor="@color/color_FC355F" />
+        </com.allen.library.shape.ShapeConstraintLayout>
+
+        <com.allen.library.shape.ShapeConstraintLayout
+            android:id="@+id/cl_master_server"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_17"
+            android:paddingHorizontal="@dimen/dp_12"
+            android:paddingVertical="@dimen/dp_16"
+            android:visibility="gone"
+            tools:visibility="visible"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cl_vip_server"
+            app:shapeCornersRadius="@dimen/dp_12"
+            app:shapeSolidColor="#F7F7F7">
+
+            <TextView
+                android:id="@+id/tv_master_server"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="大师傅专属通道"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_16"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_8"
+                android:text="您在平台遇到的各种问题，都可联系客服进行解决"
+                android:textColor="@color/future_text_secondary"
+                android:textSize="@dimen/sp_12"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_master_server" />
+
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/tv_master_consulting"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_24"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/dp_9"
+                android:text="咨询"
+                android:textColor="@color/color_FFFFFF"
+                android:textSize="@dimen/sp_11"
+                app:layout_constraintBottom_toBottomOf="@id/tv_master_server"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tv_master_server"
+                app:shapeCornersRadius="@dimen/dp_22"
+                app:shapeGradientEndColor="@color/color_FC622A"
+                app:shapeGradientStartColor="@color/color_FC355F" />
+        </com.allen.library.shape.ShapeConstraintLayout>
+
+        <com.allen.library.shape.ShapeLinearLayout
+            android:id="@+id/tv_wx_server"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_12"
+            android:gravity="center"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cl_master_server"
+            app:shapeCornersRadius="@dimen/dp_12"
+            app:shapeSolidColor="#F7F7F7">
+
+            <ImageView
+                android:layout_width="@dimen/dp_20"
+                android:layout_height="@dimen/dp_20"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ic_wx_tips" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="客服微信"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_16"
+                android:textStyle="bold" />
+        </com.allen.library.shape.ShapeLinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

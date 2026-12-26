@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    直播卡左上角标签（音频/直播）
+    绿→黄 渐变填充，与底部导航、波浪线同一配色
+    左上角与卡片圆角对齐（18dp），右下角 10dp
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="0"
+        android:startColor="#57D975"
+        android:centerColor="#A7DB6F"
+        android:endColor="#FAEB29" />
+    <stroke
+        android:width="0.5dp"
+        android:color="#80FFFFFF" />
+    <corners
+        android:topLeftRadius="18dp"
+        android:topRightRadius="0dp"
+        android:bottomLeftRadius="0dp"
+        android:bottomRightRadius="10dp" />
+</shape>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ══════════════════════════════════════════════════════════
+    深空星轨 SPACE · 文字与组件样式
+    严格对齐设计稿：ui-design/design-space-f.html + space.css
+    ══════════════════════════════════════════════════════════
+-->
+<resources>
+
+    <!-- ── 文字级联 ── -->
+
+    <!-- 页面标题 17sp / 800 -->
+    <style name="space_text_page">
+        <item name="android:textColor">@color/space_text_primary</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <!-- 区块标题 13.5sp / 800 -->
+    <style name="space_text_section">
+        <item name="android:textColor">@color/space_text_primary</item>
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <!-- 列表行主文案 13sp / 700 -->
+    <style name="space_text_row">
+        <item name="android:textColor">@color/space_text_body</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <!-- 正文 12.5sp -->
+    <style name="space_text_body">
+        <item name="android:textColor">@color/space_text_body</item>
+        <item name="android:textSize">12.5sp</item>
+    </style>
+
+    <!-- 次要 11sp -->
+    <style name="space_text_sub">
+        <item name="android:textColor">@color/space_text_tertiary</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
+    <!-- 数值强调 20sp / 800 -->
+    <style name="space_text_value">
+        <item name="android:textColor">@color/space_text_primary</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <!-- 强调色文字 -->
+    <style name="space_text_accent">
+        <item name="android:textColor">@color/space_accent</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ── 容器 ── -->
+
+    <!-- 玻璃卡容器 -->
+    <style name="space_card">
+        <item name="android:background">@drawable/bg_space_card</item>
+    </style>
+
+    <!-- 列表行卡容器 -->
+    <style name="space_card_row">
+        <item name="android:background">@drawable/bg_space_card_row</item>
+    </style>
+
+    <!-- 页底 -->
+    <style name="space_page_bg">
+        <item name="android:background">@drawable/bg_space_page</item>
+    </style>
+
+    <!-- ── 组件 ── -->
+
+    <!-- 主按钮 -->
+    <style name="space_btn_fill">
+        <item name="android:background">@drawable/bg_space_btn_fill</item>
+        <item name="android:textColor">@color/space_on_accent</item>
+        <item name="android:textSize">14.5sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_height">46dp</item>
+    </style>
+
+    <!-- 次按钮 -->
+    <style name="space_btn_line">
+        <item name="android:background">@drawable/bg_space_btn_line</item>
+        <item name="android:textColor">@color/space_text_body</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_height">46dp</item>
+    </style>
+
+    <!-- 实心药丸 -->
+    <style name="space_pill">
+        <item name="android:background">@drawable/bg_space_pill</item>
+        <item name="android:textColor">@color/space_on_accent</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingHorizontal">10dp</item>
+        <item name="android:paddingVertical">3.5dp</item>
+    </style>
+
+    <!-- 描边药丸 -->
+    <style name="space_pill_outline">
+        <item name="android:background">@drawable/bg_space_pill_outline</item>
+        <item name="android:textColor">@color/space_accent</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingHorizontal">10dp</item>
+        <item name="android:paddingVertical">3.5dp</item>
+    </style>
+
+    <!-- 0.5dp 分隔线 -->
+    <style name="space_divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0.5dp</item>
+        <item name="android:background">@color/space_stroke_soft</item>
+    </style>
+
+    <!-- 区块标题前的竖条 -->
+    <style name="space_section_bar">
+        <item name="android:layout_width">3dp</item>
+        <item name="android:layout_height">11dp</item>
+        <item name="android:background">@drawable/bg_space_section_bar</item>
+    </style>
+
+</resources>

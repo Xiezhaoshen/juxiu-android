@@ -1,0 +1,9 @@
+<resources>
+    <string name="select">%1$s/%2$s</string>
+    <string name="not_install_wechat_tips">请先安装微信</string>
+    <string name="share_fail">分享失败</string>
+    <string name="share_cancel">分享取消</string>
+    <string name="share_success">分享成功</string>
+    <string name="longin_fail">绑定失败</string>
+    <string name="longin_cancel">已取消</string>
+</resources>

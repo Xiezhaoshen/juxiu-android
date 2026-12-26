@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="authenticationBean"
+            type="com.benben.frame.user.bean.AuthenticationBean" />
+
+        <variable
+            name="enabled"
+            type="java.lang.Boolean" />
+        <variable
+            name="defaultImage"
+            type="int" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/future_surface">
+        <com.benben.widget.ToolBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleSize="@dimen/sp_18"
+            app:setTitleText="实名认证" />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/dp_16"
+                android:paddingEnd="@dimen/dp_16"
+                android:paddingBottom="@dimen/dp_16">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_55"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        style="@style/textTitle1_16"
+                        android:text="姓名"
+                        android:visibility="gone"/>
+
+
+                    <EditText
+                        android:id="@+id/et_input_name"
+                        style="@style/ediText_16"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:enabled='@{enabled}'
+                        android:gravity="left|center_vertical"
+                        android:hint="请输入姓名"
+                        android:maxLength="12"
+                        android:text='@={authenticationBean.realName}' />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/space_0.5"
+                    android:background="@color/view_line" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_55"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        style="@style/textTitle1_16"
+                        android:text="手机号"
+                        android:visibility="gone"/>
+
+
+                    <EditText
+                        android:id="@+id/et_input_phone"
+                        style="@style/ediText_16"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:enabled='@{enabled}'
+                        android:gravity="left|center_vertical"
+                        android:hint="请输入手机号码"
+                        android:inputType="number"
+                        android:maxLength="11"
+                        android:text='@={authenticationBean.realMobile}' />
+
+
+                    <com.benben.widget.CustomTimeDeadTextView
+                        android:id="@+id/tv_get_code"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:text="获取验证码"
+                        android:textColor="@color/space_accent"
+                        android:textSize="12sp"
+                        android:gravity="center_vertical"
+
+                        />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/space_0.5"
+                    android:background="@color/view_line" />
+
+
+                <EditText
+                    android:id="@+id/et_code"
+                    style="@style/ediText_16"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_55"
+                    android:inputType="number"
+                    android:enabled='@{enabled}'
+                    android:gravity="left|center_vertical"
+                    android:hint="请填写验证码"
+                    android:text='@={authenticationBean.code}' />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_55"
+                    android:gravity="center_vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/textTitle1_16"
+                        android:text="现住址" />
+
+
+                    <TextView
+                        android:id="@+id/tv_address"
+                        android:layout_width="@dimen/dp_0"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:hint="请选择省市区/县"
+                        android:text="@{authenticationBean.province+authenticationBean.city+authenticationBean.county}"
+                        android:gravity="center_vertical|right"
+                        android:layout_marginRight="@dimen/dp_12"
+                        android:textColorHint="@color/color_BFBFBF"/>
+                    <ImageView
+                        android:layout_width="@dimen/dp_6"
+                        android:layout_height="@dimen/dp_12"
+                        android:src="@mipmap/ic_right_gray"/>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/space_0.5"
+                    android:background="@color/view_line" />
+                <TextView
+                    style="@style/textTitle1_16"
+                    android:layout_marginTop="@dimen/dp_16"
+                    android:text="详细地址"
+                    android:visibility="gone"/>
+
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_80"
+                    android:layout_marginTop="@dimen/dp_16"
+                    android:background="@drawable/shape_f6_4"
+                    android:padding="@dimen/dp_12"
+                    android:textColor="@color/future_text_primary"
+                    android:textColorHint="@color/color_BFBFBF"
+                    android:gravity="top"
+                    android:textSize="@dimen/font_size_14"
+                    android:text="@={authenticationBean.detailAddress}"
+                    android:hint="请输入详细地址"
+                    android:visibility="gone"/>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_55"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        style="@style/textTitle1_16"
+                        android:text="身份证号"
+                        android:visibility="gone"/>
+
+                    <EditText
+                        android:id="@+id/et_input_id_card"
+                        style="@style/ediText_16"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:digits="0123456789Xx"
+                        android:enabled='@{enabled}'
+                        android:gravity="left|center_vertical"
+                        android:hint="请输入身份证号码"
+                        android:maxLength="18"
+                        android:text='@={authenticationBean.idNumber}' />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/space_0.5"
+                    android:background="@color/color_EDEDED" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_16"
+                    android:gravity="center">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginRight="@dimen/dp_14"
+                        android:orientation="vertical">
+                        <TextView
+                            style="@style/textTitle1_16"
+                            android:text="身份证信息"
+                            android:visibility="gone"/>
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@+id/iv_id_card_back"
+                            imageGlide='@{authenticationBean.idCardSide??""}'
+                            isLocal="@{authenticationBean.idCardSideLocation}"
+                            defaultImage="@{defaultImage}"                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp_102"
+                            android:layout_marginTop="@dimen/dp_12"
+                            app:riv_oval="false"
+                            app:riv_corner_radius="@dimen/dp_4"
+                            android:src="@mipmap/ic_card_add"
+                           />
+                        <TextView
+                            style="@style/textTitle1_14"
+                            android:layout_marginTop="@dimen/dp_12"
+                            android:layout_gravity="center_horizontal"
+                            android:text="身份证反面照片"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginLeft="@dimen/dp_14">
+                        <TextView
+                            style="@style/textTitle1_16"
+                            android:text="身份证信息"
+                            android:layout_marginRight="@dimen/dp_14"
+                            android:visibility="gone"/>
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp_102"
+                            android:layout_marginTop="@dimen/dp_12"
+                            app:riv_oval="false"
+                            app:riv_corner_radius="@dimen/dp_4"
+                            android:src="@mipmap/ic_card_back"
+                            android:scaleType="centerCrop" />
+                        <TextView
+                            style="@style/textTitle1_14"
+                            android:layout_marginTop="@dimen/dp_12"
+                            android:layout_gravity="center_horizontal"
+                            android:text="样图实例"/>
+                    </LinearLayout>
+
+
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_32"
+                    android:gravity="center">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginRight="@dimen/dp_14"
+                        android:orientation="vertical">
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@+id/iv_id_card_front"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp_102"
+                            app:riv_oval="false"
+                            app:riv_corner_radius="@dimen/dp_4"
+                            android:layout_marginTop="@dimen/dp_12"
+                            defaultImage="@{defaultImage}"
+                            imageGlide='@{authenticationBean.idCardFront??""}'
+                            isLocal="@{authenticationBean.idCardFrontLocation}"
+                            android:src="@mipmap/ic_card_add"
+                            />
+                        <TextView
+                            style="@style/textTitle1_14"
+                            android:layout_marginTop="@dimen/dp_12"
+                            android:layout_gravity="center_horizontal"
+                            android:text="身份证正面照片"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginLeft="@dimen/dp_14">
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp_102"
+                            app:riv_oval="false"
+                            app:riv_corner_radius="@dimen/dp_4"
+                            android:layout_marginTop="@dimen/dp_12"
+                            android:src="@mipmap/ic_card_front_new"
+                            android:scaleType="centerCrop" />
+                        <TextView
+                            style="@style/textTitle1_14"
+                            android:layout_marginTop="@dimen/dp_12"
+                            android:layout_gravity="center_horizontal"
+                            android:text="样图实例"/>
+                    </LinearLayout>
+
+
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/space_0.5"
+                    android:layout_marginTop="@dimen/dp_16"
+                    android:background="@color/color_EDEDED" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_32"
+                    android:gravity="center">
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginRight="@dimen/dp_14"
+                        android:orientation="vertical">
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@+id/iv_id_my"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp_102"
+                            app:riv_oval="false"
+                            app:riv_corner_radius="@dimen/dp_4"
+                            android:layout_marginTop="@dimen/dp_12"
+                            android:src="@mipmap/ic_card_add"
+
+                            defaultImage="@{defaultImage}"
+                            imageGlide='@{authenticationBean.cardHand??""}'
+                            isLocal="@{authenticationBean.cardHandLocation}"/>
+
+                        <TextView
+                            style="@style/textTitle1_14"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="@dimen/dp_12"
+                            android:text="本人正面照" />
+                    </LinearLayout>
+
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"/>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/ll_agree"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_20"
+                    android:visibility="gone">
+                    <ImageView
+                        android:id="@+id/iv_agree"
+                        android:layout_width="@dimen/dp_16"
+                        android:layout_height="@dimen/dp_16"
+                        android:src="@mipmap/ic_check_no"/>
+                    <TextView
+                        style="@style/textTitle2_12"
+                        android:layout_marginStart="@dimen/dp_8"
+                        android:text="已阅读并同意"/>
+                    <TextView
+                        android:id="@+id/agree"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/main_color"
+                        android:textSize="@dimen/font_size_12"
+                        android:text="《实名认证协议》"/>
+                </LinearLayout>
+
+                <com.allen.library.shape.ShapeButton
+                    android:id="@+id/but_submit"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_44"
+                    android:layout_margin="@dimen/dp_28"
+                    android:gravity="center"
+                    android:text="@string/submit"
+                    android:textColor="@color/color_FFFFFF"
+                    android:textSize="@dimen/sp_16"
+                    app:shapeCornersRadius="@dimen/dp_30"
+                    app:shapeSolidColor="#00E898" />
+
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+
+    </LinearLayout>
+</layout>

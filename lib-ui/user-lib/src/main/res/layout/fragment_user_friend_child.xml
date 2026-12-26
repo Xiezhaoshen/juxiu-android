@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@+id/refreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/future_surface">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/view_friend_love"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/dp_16">
+
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_mine_friend_top_bg"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tv_friend_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="0dp"
+                    android:layout_marginBottom="@dimen/dp_8"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_10"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHeight_default="wrap"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:text="相伴 7 天" />
+
+                <com.allen.library.shape.ShapeTextView
+                    android:id="@+id/tv_friend_level"
+                    android:layout_width="@dimen/dp_180"
+                    android:layout_height="@dimen/dp_18"
+                    android:layout_marginBottom="@dimen/dp_32"
+                    android:gravity="center"
+                    android:textColor="@color/color_FF2781"
+                    android:textSize="@dimen/sp_10"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:shapeGradientCenterColor="#4DFB569B"
+                    app:shapeGradientEndColor="#00E849CA"
+                    app:shapeGradientStartColor="#00E849CA"
+                    tools:text="Lv.5 CP"
+                    tools:visibility="visible" />
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/iv_header"
+                    android:layout_width="@dimen/dp_48"
+                    android:layout_height="@dimen/dp_48"
+                    android:layout_marginTop="@dimen/dp_52"
+                    android:scaleType="centerCrop"
+                    android:src="@mipmap/ava_default"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.11"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:riv_border_color="@color/white"
+                    app:riv_border_width="@dimen/dp_half"
+                    app:riv_oval="true" />
+
+                <TextView
+                    android:id="@+id/tv_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_6"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="@dimen/sp_14"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="@id/iv_header"
+                    app:layout_constraintStart_toStartOf="@id/iv_header"
+                    app:layout_constraintTop_toBottomOf="@id/iv_header" />
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/iv_header_friend"
+                    android:layout_width="@dimen/dp_48"
+                    android:layout_height="@dimen/dp_48"
+                    android:scaleType="centerCrop"
+                    android:src="@mipmap/ic_add_friend"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.9"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/iv_header"
+                    app:riv_oval="true" />
+
+                <TextView
+                    android:id="@+id/tv_name_friend"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_6"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="@dimen/sp_14"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="@id/iv_header_friend"
+                    app:layout_constraintStart_toStartOf="@id/iv_header_friend"
+                    app:layout_constraintTop_toBottomOf="@id/iv_header_friend" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@id/view_friend_love"
+                android:layout_marginHorizontal="@dimen/dp_16"
+                android:overScrollMode="never"
+                app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+                app:spanCount="3"
+                tools:itemCount="13"
+                tools:listitem="@layout/item_user_friend_child_normal" />
+
+            <include
+                android:id="@+id/noData"
+                layout="@layout/layout_information_view_no_data"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+</layout>

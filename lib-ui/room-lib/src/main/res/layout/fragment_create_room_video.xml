@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cl_header"
+            android:layout_width="0dp"
+            android:layout_height="115dp"
+            android:layout_marginHorizontal="32dp"
+            android:layout_marginTop="40dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <net.center.blurview.ShapeBlurView
+                android:id="@+id/blurView"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:blur_corner_radius="12dp"
+                app:blur_overlay_color="@color/color_FFFFFF_30"
+                app:blur_radius="4dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@+id/iv_select_cover"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ic_room_select_image"
+                app:layout_constraintBottom_toBottomOf="@id/blurView"
+                app:layout_constraintStart_toStartOf="@id/blurView"
+                app:layout_constraintTop_toTopOf="@id/blurView"
+                app:riv_corner_radius="12dp" />
+
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/tv_cover_tips"
+                android:layout_width="0dp"
+                android:layout_height="29dp"
+                android:gravity="center"
+                android:text="更换封面"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/iv_select_cover"
+                app:layout_constraintEnd_toEndOf="@id/iv_select_cover"
+                app:layout_constraintStart_toStartOf="@id/iv_select_cover"
+                app:shapeCornersBottomLeftRadius="8dp"
+                app:shapeCornersBottomRightRadius="8dp"
+                app:shapeGradientAngle="top_bottom"
+                app:shapeGradientEndColor="@color/color_000000_50"
+                app:shapeGradientStartColor="@color/transparent"
+                tools:visibility="visible" />
+
+            <EditText
+                android:id="@+id/edRoomTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:background="@null"
+                android:hint="设置标题吸引更多粉丝"
+                android:maxLength="10"
+                android:singleLine="true"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toEndOf="@id/iv_select_cover"
+                app:layout_constraintTop_toTopOf="@id/iv_select_cover" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cl_partition"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintEnd_toEndOf="@id/cl_header"
+            app:layout_constraintStart_toStartOf="@id/cl_header"
+            app:layout_constraintTop_toBottomOf="@id/cl_header">
+
+            <net.center.blurview.ShapeBlurView
+                android:id="@+id/blurView1"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:blur_corner_radius="12dp"
+                app:blur_overlay_color="@color/color_FFFFFF_30"
+                app:blur_radius="4dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/iv"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="16dp"
+                android:src="@mipmap/ic_create_room_video_tips"
+                app:layout_constraintBottom_toBottomOf="@id/blurView1"
+                app:layout_constraintStart_toStartOf="@id/blurView1"
+                app:layout_constraintTop_toTopOf="@id/blurView1" />
+
+            <TextView
+                android:id="@+id/tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="分区"
+                android:textColor="@color/white"
+                app:layout_constraintBottom_toBottomOf="@id/blurView1"
+                app:layout_constraintStart_toEndOf="@id/iv"
+                app:layout_constraintTop_toTopOf="@id/blurView1" />
+
+            <TextView
+                android:id="@+id/tvSelectPartition"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginEnd="16dp"
+                android:drawableEnd="@mipmap/ic_right_white"
+                android:drawablePadding="9dp"
+                android:gravity="end|center"
+                android:hint="请选择"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:textSize="14sp"
+                app:layout_constraintBottom_toBottomOf="@id/blurView1"
+                app:layout_constraintEnd_toEndOf="@id/blurView1"
+                app:layout_constraintStart_toEndOf="@id/tv"
+                app:layout_constraintTop_toTopOf="@id/blurView1" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:id="@+id/llRule"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            app:layout_constraintBottom_toTopOf="@id/tvSubmit"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <ImageView
+                android:id="@+id/ivCheck"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="22dp"
+                android:src="@drawable/selector_check" />
+
+            <TextView
+                android:id="@+id/tv_rule"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/color_BFBFBF"
+                android:textSize="14sp"
+                tools:text="勾选表示您已仔细阅读并同意《开播协议》" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llFlip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toTopOf="@id/llRule"
+            app:layout_constraintEnd_toStartOf="@id/llBeauty"
+            app:layout_constraintStart_toStartOf="@id/llRule">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/ic_video_flip" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="翻转"
+                android:textColor="@color/white"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/llBeauty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="@id/llFlip"
+            app:layout_constraintEnd_toEndOf="@id/llRule"
+            app:layout_constraintStart_toEndOf="@id/llFlip"
+            app:layout_constraintTop_toTopOf="@id/llFlip">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/ic_video_beauty" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="美颜"
+                android:textColor="@color/white"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvSubmit"
+            style="@style/main_bt_style"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp"
+            android:text="开始直播"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

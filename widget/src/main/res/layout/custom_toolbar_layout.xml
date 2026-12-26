@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rl_toolbar_title"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent"
+    android:orientation="vertical">
+
+    <com.benben.basecommon.widget.StatusBarView
+        android:id="@+id/bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44">
+
+        <ImageButton
+
+            android:id="@+id/tv_back_toolbar"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:paddingHorizontal="@dimen/dp_16"
+            android:src="@mipmap/ic_back_white"
+            android:tint="@color/future_text_primary"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <TextView
+            android:id="@+id/im_back_toolbar"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_44"
+            android:layout_marginStart="@dimen/dp_8"
+            android:layout_toEndOf="@+id/tv_back_toolbar"
+            android:gravity="center"
+            android:text="返回"
+            android:textColor="@color/future_text_primary"
+            android:textSize="@dimen/sp_14"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/tv_title_toolbar"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_44"
+            android:layout_centerInParent="true"
+            android:layout_marginStart="@dimen/dp_80"
+            android:layout_marginEnd="@dimen/dp_80"
+            android:gravity="center"
+            android:singleLine="true"
+            android:textColor="@color/future_text_primary"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold"
+            tools:text="标题" />
+
+
+        <ImageView
+            android:id="@+id/iv_right_icon"
+            android:layout_width="@dimen/dp_60"
+            android:layout_height="@dimen/dp_44"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@null"
+            android:paddingVertical="@dimen/dp_12"
+            android:src="@mipmap/icon_rule_black"
+            android:tint="@color/future_text_primary"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/tv_clear_toolbar"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_44"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:gravity="center"
+            android:text="绑定账号"
+            android:textColor="@color/text_title1"
+            android:textSize="@dimen/sp_14"
+            android:visibility="visible"
+            tools:ignore="RtlCompat" />
+
+        <LinearLayout
+            android:id="@+id/ll_right_icon_text"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_44"
+            android:layout_alignParentEnd="true"
+            android:paddingStart="@dimen/dp_12"
+            android:paddingEnd="@dimen/dp_12"
+            android:visibility="gone"
+            tools:visibility="gone">
+
+            <ImageButton
+                android:id="@+id/but_right_icon_all"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_44"
+                android:layout_marginEnd="@dimen/dp_4"
+                android:background="@null"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/tv_right_text_all"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_44"
+                android:gravity="center"
+                android:text="@string/clear"
+                android:textColor="@color/text_title1"
+                android:textSize="@dimen/sp_14"
+                android:visibility="visible"
+                tools:ignore="RtlCompat" />
+
+        </LinearLayout>
+    </RelativeLayout>
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="match_parent"
+        android:layout_height="0.6dp"
+        android:background="@color/future_stroke"
+        android:visibility="gone"/>
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  启动页内容。
+  logo 只由 windowBackground(@drawable/bg_splash_window) 绘制一次，
+  这里不再重复放 ImageView，否则会和启动预览窗口叠成两个 logo。
+  本页保持透明，让 windowBackground 透出来。
+-->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:orientation="vertical" />
+
+</layout>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/shape_f3_14radius">
+
+
+        <TextView
+            android:id="@+id/tv_day"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="本日"
+            android:textColor="@color/future_text_primary"
+            android:textSize="16sp"
+            android:gravity="center_horizontal"
+            android:paddingVertical="@dimen/dp_6"
+            android:paddingHorizontal="@dimen/dp_20"
+            />
+
+        <TextView
+            android:id="@+id/tv_week"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="本周"
+            android:textColor="@color/future_text_primary"
+            android:textSize="16sp"
+            android:gravity="center_horizontal"
+            android:paddingVertical="@dimen/dp_6"
+            android:paddingHorizontal="@dimen/dp_20"
+            />
+
+        <TextView
+            android:id="@+id/tv_month"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="本月"
+            android:textColor="@color/future_text_primary"
+            android:textSize="16sp"
+            android:gravity="center_horizontal"
+            android:paddingVertical="@dimen/dp_6"
+            android:paddingHorizontal="@dimen/dp_20"
+            />
+
+    </LinearLayout>
+</layout>

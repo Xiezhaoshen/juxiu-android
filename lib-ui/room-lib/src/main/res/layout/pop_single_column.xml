@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_white_top12"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_8"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/dp_12"
+                android:text="取消"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_16"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_confirm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/dp_12"
+                android:text="确定"
+                android:textColor="@color/main_color"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+
+        <com.github.gzuliyujiang.wheelview.widget.WheelView
+            android:id="@+id/wheel"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_233"
+            app:wheel_indicatorColor="@color/color_EEEEEE"
+            app:wheel_indicatorEnabled="false"
+            app:wheel_itemTextBoldSelected="true"
+            app:wheel_itemTextColor="@color/future_text_secondary"
+            app:wheel_itemTextColorSelected="@color/main_color"
+            app:wheel_itemTextSize="@dimen/sp_14"
+            app:wheel_itemTextSizeSelected="@dimen/sp_16"
+            app:wheel_visibleItemCount="5" />
+
+    </LinearLayout>
+</layout>

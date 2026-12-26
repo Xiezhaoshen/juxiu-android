@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tuicalling_color_white">#FFFFFFFF</color>
+    <color name="tuicalling_color_black">#000000</color>
+    <color name="tuicalling_color_second">#666666</color>
+    <color name="tuicalling_color_audio_background">#FFF1F2F8</color>
+    <color name="tuicalling_color_video_background">#FF55534F</color>
+    <color name="tuicalling_color_transparent">#00000000</color>
+    <color name="tuicalling_color_green">#FF29CC85</color>
+    <color name="tuicalling_color_bg_float_view">#FFBBBBBB</color>
+    <color name="tuicalling_color_gray">#696969</color>
+
+    <color name="tuicallkit_record_text_red">#FF584C</color>
+    <color name="tuicallkit_record_edit">#0365F9</color>
+    <!-- SPACE 主题色（tuikit 模块本地定义，避免跨模块依赖） -->
+    <color name="space_surface_raised">#F00B1813</color>
+    <color name="space_text_primary">#F6FCF9</color>
+    <color name="space_text_body">#E4F2EA</color>
+    <color name="space_text_secondary">#B8D4C6</color>
+    <color name="space_text_tertiary">#8AA89A</color>
+    <color name="space_accent">#5EE7AE</color>
+    <color name="space_surface">#8C12221A</color>
+    <color name="space_bg">#050B08</color></resources>

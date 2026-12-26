@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/shape_f7_top8">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/dp_20"
+            android:gravity="center_vertical"
+            android:layout_marginHorizontal="@dimen/dp_16">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="多人PK方式"
+                android:textColor="@color/future_text_primary"
+                android:textSize="16sp"
+                />
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_tab"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:orientation="vertical"
+           android:background="@drawable/shape_white_10radius"
+           android:layout_marginHorizontal="@dimen/dp_16"
+           android:layout_marginTop="@dimen/dp_20"
+           android:gravity="center_horizontal">
+
+           <androidx.recyclerview.widget.RecyclerView
+               android:id="@+id/rv_anchor1"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"/>
+
+           <androidx.recyclerview.widget.RecyclerView
+               android:id="@+id/rv_anchor2"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"/>
+       </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_start_pk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="开始pk"
+            android:textColor="@color/space_text_primary"
+            android:textSize="16sp"
+            android:paddingVertical="@dimen/dp_11"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:gravity="center_horizontal"
+            android:background="@drawable/shape_main_22radius"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginBottom="@dimen/dp_20"
+            />
+
+    </LinearLayout>
+</layout>

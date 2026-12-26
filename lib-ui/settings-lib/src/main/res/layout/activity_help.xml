@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleText="@string/feedback_help" />
+
+        <com.benben.widget.customrecyclerview.CustomRecyclerView
+            android:id="@+id/crv"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:rcv_refresh_type="close_load" />
+
+        <com.allen.library.shape.ShapeLinearLayout
+            android:id="@+id/ll_feedback"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginBottom="@dimen/dp_32"
+            android:gravity="center"
+            android:orientation="horizontal"
+            app:shapeSolidColor="@color/white"
+            app:shapeCornersRadius="@dimen/dp_22"
+            app:shapeStrokeColor="@color/main_color"
+            app:shapeStrokeWidth="@dimen/dp_1">
+
+            <ImageView
+                android:layout_width="@dimen/dp_15"
+                android:layout_height="@dimen/dp_15"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/setting_feedback"
+                android:textColor="@color/main_color"
+                android:textSize="@dimen/font_size_16" />
+        </com.allen.library.shape.ShapeLinearLayout>
+    </LinearLayout>
+</layout>

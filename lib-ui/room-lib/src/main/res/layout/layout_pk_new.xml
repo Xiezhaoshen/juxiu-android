@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_root"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <com.benben.room.widget.pk.PKVideoLayout
+            android:id="@+id/pk_video_layout"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toTopOf="@id/cl_progress"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cl_progress"
+            android:layout_width="0dp"
+            android:layout_height="15dp"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toTopOf="@id/rv_red_user"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/pk_video_layout"
+            tools:visibility="visible">
+
+            <View
+                android:id="@+id/view_red"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/shape_pk_red"
+                app:layout_constraintEnd_toStartOf="@id/view_blue"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_percent="0.5" />
+
+            <TextView
+                android:id="@+id/tv_gift_red_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_12"
+                android:text="我方  礼物0"
+                android:textColor="@color/space_text_primary"
+                android:textSize="10sp"
+                app:layout_constraintBottom_toBottomOf="@id/view_red"
+                app:layout_constraintStart_toStartOf="@id/view_red"
+                app:layout_constraintTop_toTopOf="@id/view_red" />
+
+
+            <View
+                android:id="@+id/view_blue"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/shape_pk_blue"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/view_red"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_percent="0.5" />
+
+            <TextView
+                android:id="@+id/tv_gift_blue_num"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/dp_12"
+                android:text="对方  礼物0"
+                android:textColor="@color/space_text_primary"
+                android:textSize="10sp"
+                app:layout_constraintBottom_toBottomOf="@id/view_blue"
+                app:layout_constraintEnd_toEndOf="@id/view_blue"
+                app:layout_constraintTop_toTopOf="@id/view_blue" />
+
+            <ImageView
+                android:id="@+id/iv_against"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:src="@mipmap/img_pk_double_img"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ImageView
+            android:id="@+id/iv_result"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/img_pk_room_draw"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/pk_video_layout"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/pk_video_layout"
+            tools:visibility="visible" />
+
+        <LinearLayout
+            android:id="@+id/ll_pk_manager"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/pk_video_layout"
+            tools:visibility="gone">
+
+            <ImageView
+                android:id="@+id/iv_hangup_pk"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/dp_12"
+                android:src="@mipmap/icon_pk_hangup" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_down_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@mipmap/ic_pk_time_bg"
+            android:gravity="center_horizontal"
+            android:minWidth="@dimen/dp_68"
+            android:orientation="horizontal"
+            android:paddingHorizontal="2dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/pk_video_layout">
+
+            <TextView
+                android:id="@+id/tv_pk_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingVertical="2dp"
+                android:text="00:00"
+                android:textColor="@color/space_text_primary"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_red_user"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="12dp"
+            android:orientation="horizontal"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/rv_blue_user"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cl_progress"
+            tools:itemCount="3"
+            tools:listitem="@layout/item_pk_gift_user" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_blue_user"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginEnd="12dp"
+            android:orientation="horizontal"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintBottom_toBottomOf="@id/rv_red_user"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/rv_red_user"
+            app:layout_constraintTop_toTopOf="@id/rv_red_user"
+            tools:itemCount="3"
+            tools:listitem="@layout/item_pk_gift_user" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

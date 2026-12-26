@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tv_count"
+    android:layout_width="@dimen/dp_108"
+    android:layout_height="wrap_content"
+    android:background="@drawable/selector_bg_wish"
+    android:gravity="center"
+    android:paddingVertical="@dimen/dp_6"
+    android:textColor="@drawable/selector_text_wish"
+    tools:text="100" />

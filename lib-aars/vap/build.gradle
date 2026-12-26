@@ -1,0 +1,51 @@
+// 本地 vap AAR 包装模块（与 face-lib / lib-aars:player 同模式）。
+// AGP 8+ 禁止 library 直接 files()/fileTree 依赖 .aar；通过 project 依赖透传。
+// 构建时剔除 BitmapUtil.class，由 widget 内左对齐补丁提供同名实现。
+
+configurations.maybeCreate("default")
+
+def vapSourceAar = file('vap-2.0.28.aar')
+def filteredVapDir = layout.buildDirectory.dir('filtered-vap')
+def filteredVapAar = layout.buildDirectory.file('filtered-vap/vap-2.0.28-nobitmaputil.aar')
+
+def filterVapAar = tasks.register('filterVapAar') {
+    description = 'Strip BitmapUtil from vap AAR so project left-align patch can compile'
+    inputs.file(vapSourceAar)
+    outputs.file(filteredVapAar)
+    doLast {
+        if (!vapSourceAar.exists()) {
+            throw new GradleException("Missing ${vapSourceAar}. Place official vap-2.0.28.aar under lib-aars/vap/")
+        }
+        def workDir = file("${filteredVapDir.get().asFile}/work")
+        delete workDir
+        workDir.mkdirs()
+        copy {
+            from zipTree(vapSourceAar)
+            into workDir
+        }
+        def classesJar = file("${workDir}/classes.jar")
+        def classesTmp = file("${workDir}/classes_tmp")
+        delete classesTmp
+        classesTmp.mkdirs()
+        copy {
+            from zipTree(classesJar)
+            into classesTmp
+        }
+        def removed = fileTree(classesTmp).matching { include '**/BitmapUtil.class' }
+        if (removed.isEmpty()) {
+            throw new GradleException('BitmapUtil.class not found in vap AAR, filter failed')
+        }
+        delete removed
+        ant.jar(destfile: classesJar, basedir: classesTmp)
+        delete classesTmp
+        def outAar = filteredVapAar.get().asFile
+        outAar.parentFile.mkdirs()
+        ant.jar(destfile: outAar, basedir: workDir)
+    }
+}
+
+artifacts {
+    add('default', filteredVapAar) {
+        builtBy filterVapAar
+    }
+}

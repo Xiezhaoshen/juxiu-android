@@ -1,0 +1,675 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CustomTabView">
+        <attr name="ct_tab_selector_textColor" format="reference|color" />
+        <attr name="ct_tab_texColor" format="color|reference" />
+        <attr name="ct_tab_background" format="color|reference" />
+        <attr name="ct_tab_background_selector" format="color|reference" />
+        <attr name="ct_tab_texSize" format="reference|dimension" />
+        <attr name="ct_tab_selector_texSize" format="reference|dimension" />
+        <attr name="ct_tab_height" format="reference|dimension" />
+        <attr name="ct_tab_width" format="reference|dimension" />
+        <attr name="ct_tab_line_color" format="color|reference" />
+        <attr name="ct_tab_line_drawable" format="color|reference" />
+        <attr name="ct_tab_line_width" format="dimension|reference" />
+        <attr name="ct_tab_line_height" format="dimension|reference" />
+        <attr name="ct_tab_line_bottom" format="dimension|reference" />
+        <attr name="ct_top_margin_left" format="integer" />
+        <attr name="ct_top_margin_right" format="integer" />
+        <attr name="ct_top_margin_top" format="integer" />
+        <attr name="ct_top_margin_bottom" format="integer" />
+        <attr name="ct_top_padding_left" format="integer" />
+        <attr name="ct_top_padding_right" format="integer" />
+        <attr name="ct_top_padding_top" format="integer" />
+        <attr name="ct_top_padding_bottom" format="integer" />
+        <attr name="ct_gravity">
+            <enum name="left" value="0" />
+            <enum name="right" value="1" />
+            <enum name="center" value="2" />
+        </attr>
+        <!--     当 type = top_scroll是有效  用来表示屏幕显示几个   -->
+        <attr name="ct_tab_pager_count" format="integer" />
+        <attr name="ct_type">
+            <enum name="top_fix" value="0" />
+            <enum name="top_scroll" value="1" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="BaseCustomRecyclerView">
+        <attr name="rcv_refresh_type">
+            <enum name="all" value="0" />
+            <enum name="close_refresh" value="1" />
+            <enum name="close_load" value="2" />
+            <enum name="close_all" value="3" />
+        </attr>
+        <attr name="rcv_type">
+            <enum name="Linear" value="1" />
+            <enum name="Grid" value="2" />
+        </attr>
+        <attr name="grid_column" format="integer" />
+        <attr name="rcv_empty_show" format="boolean" />
+        <attr name="can_scroll_vertical" format="boolean" />
+        <attr name="rcv_margin_left" format="integer" />
+        <attr name="rcv_margin_right" format="integer" />
+        <attr name="rcv_margin_top" format="integer" />
+        <attr name="rcv_margin_bottom" format="integer" />
+        <attr name="rcv_background" format="color|reference" />
+        <attr name="rcv_empty_message" format="string|reference" />
+        <attr name="rcv_empty_click" format="boolean" />
+        <attr name="rcv_scrollView" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="BaseTabAndViewpagerView">
+        <attr name="tab_selector_textColor" format="reference|color" />
+        <attr name="tab_texColor" format="color|reference" />
+        <attr name="tab_background" format="color|reference" />
+        <attr name="tab_background_selector" format="color|reference" />
+        <attr name="tab_texSize" format="reference|dimension" />
+        <attr name="tab_height" format="reference|dimension" />
+        <attr name="tab_width" format="reference|dimension" />
+        <attr name="tab_line_color" format="color|reference" />
+        <attr name="tab_line_width" format="dimension|reference" />
+        <attr name="tab_line_height" format="dimension|reference" />
+        <attr name="tab_line_bottom" format="integer" />
+        <attr name="top_margin_left" format="integer" />
+        <attr name="top_margin_right" format="integer" />
+        <attr name="top_margin_top" format="integer" />
+        <attr name="top_margin_bottom" format="integer" />
+        <attr name="top_padding_left" format="integer" />
+        <attr name="top_padding_right" format="integer" />
+        <attr name="top_padding_top" format="integer" />
+        <attr name="top_padding_bottom" format="integer" />
+        <attr name="gravity">
+            <enum name="left" value="0" />
+            <enum name="right" value="1" />
+            <enum name="center" value="2" />
+        </attr>
+        <!--     当 type = top_scroll是有效  用来表示屏幕显示几个   -->
+        <attr name="tab_pager_count" format="integer" />
+        <attr name="type">
+            <enum name="top_fix" value="0" />
+            <enum name="top_scroll" value="1" />
+            <enum name="bottom_live" value="2" />
+            <enum name="bottom_normal" value="3" />
+        </attr>
+
+        <attr name="bottom_height" format="reference|dimension" />
+        <!--   仅对type = bottom_live 有效     -->
+        <attr name="bottom_live_height" format="reference|dimension" />
+        <attr name="bottom_live_width" format="reference|dimension" />
+        <attr name="bottom_live_marginBottom" format="reference|dimension" />
+        <attr name="bottom_live_marginLeft" format="reference|dimension" />
+        <attr name="bottom_live_marginRight" format="reference|dimension" />
+        <attr name="bottom_img_marginBottom" format="reference|dimension" />
+        <attr name="bottom_background" format="color|reference" />
+        <attr name="bottom_background_full_screen" format="color|reference" />
+        <attr name="bottom_selector_textColor" format="color|reference" />
+        <attr name="bottom_textColor" format="color|reference" />
+        <attr name="bottom_img_width" format="dimension|reference" />
+        <attr name="bottom_img_height" format="dimension|reference" />
+        <attr name="bottom_textSize" format="dimension|reference" />
+        <attr name="cancelScroll" format="boolean" />
+        <attr name="isTopFulScreen" format="boolean" />
+        <attr name="isBottomFulScreen" format="boolean" />
+        <attr name="isShowBar" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="CustomShowPicketerView">
+        <attr name="show_item_horizontalSpacing" format="dimension" />
+        <attr name="show_item_verticalSpacing" format="dimension" />
+        <!--       网格布局个数  默认显示3个 show_wx_circle true 此字段不生效-->
+        <attr name="show_item_count" format="integer" />
+        <!--       图片圆角  默认显示4dp -->
+        <attr name="show_item_corner" format="dimension" />
+        <!--        是否仿微信朋友圈 默认true-->
+        <attr name="show_wx_circle" format="boolean" />
+
+        <attr name="show_type" format="enum">
+            <enum name="Grid" value="1" />
+            <enum name="Linear" value="2" />
+        </attr>
+
+    </declare-styleable>
+    <declare-styleable name="CustomSelectImageView">
+        <attr name="csiv_horizontalSpacing" format="dimension" />
+        <attr name="csiv_verticalSpacing" format="dimension" />
+        <attr name="csiv_add_src" format="reference" />
+        <attr name="csiv_del_src" format="reference" />
+        <attr name="csiv_corner_radius" format="dimension" />
+
+        <!--        限制时长单位秒-->
+        <attr name="csiv_video_limit_time" format="integer" />
+        <!--        单位kb-->
+        <attr name="csiv_img_limit_size" format="integer" />
+        <attr name="csiv_max_num" format="integer" />
+        <attr name="csiv_max_video" format="integer" />
+        <attr name="csiv_grid_num" format="integer" />
+        <attr name="csiv_is_crop" format="boolean" />
+        <attr name="csiv_take" format="boolean" />
+        <attr name="csiv_is_selector" format="boolean" />
+        <attr name="csiv_is_show_deleter" format="boolean" />
+        <!--是否能拍照-->
+        <attr name="csiv_isCamera" format="boolean" />
+
+        <attr name="csiv_type" format="enum">
+            <enum name="image" value="1" />
+            <enum name="video" value="2" />
+            <enum name="all" value="3" />
+        </attr>
+    </declare-styleable>
+
+    <!--以下都是laoddatalayout自定义属性-->
+    <attr name="emptyText" format="reference|string" />
+    <attr name="emptyImgId" format="reference" />
+    <attr name="emptyImageVisible" format="boolean" />
+
+    <attr name="errorText" format="reference|string" />
+    <attr name="errorImgId" format="reference" />
+    <attr name="errorImageVisible" format="boolean" />
+
+    <attr name="noNetWorkText" format="reference|string" />
+    <attr name="noNetWorkImgId" format="reference" />
+    <attr name="noNetWorkImageVisible" format="boolean" />
+
+    <attr name="allTipTextColor" format="reference|color" />
+    <attr name="allTipTextSize" format="integer" />
+    <attr name="allPageBackgroundColor" format="reference|color" />
+
+    <attr name="reloadBtnText" format="reference|string" />
+    <attr name="reloadBtnTextSize" format="integer" />
+    <attr name="reloadBtnTextColor" format="reference|color" />
+    <attr name="reloadBtnBackgroundResource" format="reference" />
+    <attr name="reloadBtnVisible" format="boolean" />
+    <attr name="reloadClickArea">
+        <enum name="full" value="20" />
+        <enum name="button" value="21" />
+    </attr>
+
+    <declare-styleable name="LoadDataLayout">
+        <attr name="loadingText" format="reference|string" />
+        <attr name="loadingTextSize" format="integer" />
+        <attr name="loadingTextColor" format="reference|color" />
+        <attr name="loadingViewLayoutId" format="reference" />
+
+        <attr name="emptyText" />
+        <attr name="emptyImgId" />
+        <attr name="emptyImageVisible" />
+
+        <attr name="errorText" />
+        <attr name="errorImgId" />
+        <attr name="errorImageVisible" />
+
+        <attr name="noNetWorkText" />
+        <attr name="noNetWorkImgId" />
+        <attr name="noNetWorkImageVisible" />
+
+        <attr name="allTipTextColor" />
+        <attr name="allTipTextSize" />
+        <attr name="allPageBackgroundColor" />
+
+        <attr name="reloadBtnText" />
+        <attr name="reloadBtnTextSize" />
+        <attr name="reloadBtnTextColor" />
+        <attr name="reloadBtnBackgroundResource" />
+        <attr name="reloadBtnVisible" />
+        <attr name="reloadClickArea" />
+
+    </declare-styleable>
+
+
+    <declare-styleable name="MaterialProgress">
+        <attr name="mp_startColor" format="color" />
+        <attr name="mp_midColor" format="color" />
+        <attr name="mp_endColor" format="color" />
+        <attr name="mp_radius" format="dimension" />
+        <attr name="mp_strokeWidth" format="dimension" />
+        <attr name="mp_speed" format="float" />
+    </declare-styleable>
+
+    <declare-styleable name="CustomMineTextView">
+        <!--     左侧文字   -->
+        <attr name="ctv_left" format="string" />
+        <!--     左侧文字颜色   -->
+        <attr name="ctv_left_color" format="reference" />
+        <!--     左侧文字大小   -->
+        <attr name="ctv_left_textSize" format="dimension|reference" />
+        <!--     左侧图片   -->
+        <attr name="ctv_left_icon" format="reference" />
+        <!--     左侧文字是否加粗   -->
+        <attr name="ctv_left_is_bold" format="boolean" />
+        <attr name="ctv_right_is_bold" format="boolean" />
+        <attr name="ctv_left_marginLeft" format="dimension" />
+        <attr name="ctv_left_marginRight" format="dimension" />
+
+        <!--     右侧文字  -->
+        <attr name="ctv_right" format="string" />
+        <!--     右侧文字默认文字  -->
+        <attr name="ctv_right_hint" format="string" />
+        <!--     右侧文字颜色  -->
+        <attr name="ctv_right_color" format="reference" />
+        <!--     右侧文字默认文字颜色  -->
+        <attr name="ctv_right_hint_color" format="reference" />
+        <!--     右侧文字大小 -->
+        <attr name="ctv_right_textSize" format="dimension|reference" />
+        <!--     右侧能否输入 -->
+        <attr name="ctv_right_isCanInput" format="boolean" />
+        <attr name="ctv_right_marginHorizontal" format="dimension" />
+        <attr name="ctv_right_marginLeft" format="dimension" />
+        <attr name="ctv_right_marginRight" format="dimension" />
+        <!--     右侧文字靠左还是靠右 -->
+        <attr name="ctv_right_gravity" format="enum">
+            <enum name="ctv_left" value="1" />
+            <enum name="ctv_right" value="2" />
+        </attr>
+
+
+        <attr name="ctv_next" format="boolean" />
+        <attr name="ctv_next_icon" format="reference" />
+
+        <attr name="ctv_show_line" format="boolean" />
+
+    </declare-styleable>
+
+    <declare-styleable name="TagFlowLayout">
+        <attr name="auto_select_effect" format="boolean"></attr>
+        <attr name="max_select" format="integer"></attr>
+        <attr name="flow_gravity">
+            <enum name="left" value="-1" />
+            <enum name="center" value="0" />
+            <enum name="right" value="1" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="count_down">
+        <attr name="item_bg" format="reference"></attr>
+    </declare-styleable>
+    <!--首页小模块-->
+    <declare-styleable name="AutoMaticPageGridView">
+        <!-- 行数 -->
+        <attr name="auto_lines" format="integer" />
+        <!-- 列数 -->
+        <attr name="auto_column" format="integer" />
+        <!-- 指示器宽 -->
+        <attr name="auto_dot_width" format="integer" />
+        <!-- 指示器高 -->
+        <attr name="auto_dot_height" format="integer" />
+        <!-- 指示器间距 -->
+        <attr name="auto_dot_margins" format="integer" />
+        <!-- 指示器距离下面的距离 -->
+        <attr name="auto_dot_bottom" format="integer" />
+        <!-- 指示器选中背景 -->
+        <attr name="auto_dot_select_background" format="reference" />
+        <!-- 指示器未选中背景 -->
+        <attr name="auto_dot_no_select_background" format="reference" />
+        <!-- 是否显示导航点 -->
+        <attr name="auto_button_visible" format="boolean" />
+    </declare-styleable>
+
+    <!--星星评分组件-->
+    <declare-styleable name="CustomRatingBar">
+        <!--尺寸值-->
+        <attr name="starImageSize" format="dimension" />
+        <!--星星间距-->
+        <attr name="starPadding" format="dimension" />
+        <!--星星总数-->
+        <attr name="starCount" format="integer" />
+        <!--空白的星星资源文件值-->
+        <attr name="starEmpty" format="reference" />
+        <!--满星资源文件值-->
+        <attr name="starFill" format="reference" />
+        <!--半星资源文件值-->
+        <attr name="starHalf" format="reference" />
+        <!--是否可点击boolean值-->
+        <attr name="clickable" format="boolean" />
+        <!--当前进度float值-->
+        <attr name="starStep" format="float" />
+        <!--每次进度方式的值，整星还是半星-->
+        <attr name="stepSize">
+            <enum name="Half" value="0" />
+            <enum name="Full" value="1" />
+        </attr>
+    </declare-styleable>
+
+    <!--自定义tabBar-->
+    <!--
+        设置返回图片
+        设置中间标题
+        设置中间标题的颜色
+        设置中间标题大小
+        设置右侧图片
+        设置背景
+    -->
+    <declare-styleable name="ToolBarView">
+        <attr name="setBarColor" format="color" />  <!--状态栏颜色-->
+        <attr name="setTitleSize" format="dimension" />  <!--设置标题大小 默认为14-->
+        <attr name="setTitleColor" format="color" />
+        <attr name="setLeftSize" format="dimension" />   <!--设置左侧字体大小  默认为14-->
+        <attr name="setRightSize" format="dimension" />      <!--设置右侧字体大小  默认14-->
+        <attr name="setTitleText" format="string" />     <!--设置标题显示字体 必须设置-->
+        <attr name="setLeftText" format="string" />      <!--设置左侧标题  默认隐藏-->
+        <attr name="setRightText" format="string" />     <!--设置右侧标题  默认隐藏 (取消)-->
+        <attr name="setLeftTextColor" format="color" />     <!--设置左侧侧标题  默认隐藏 (取消)-->
+        <attr name="setRightTextColor" format="color" />     <!--设置右侧标题  默认隐藏 (取消)-->
+        <attr name="setBgImage" format="integer" />      <!--设置背景图片  默认为纯色-->
+        <attr name="setBgColor" format="color" />        <!--设置背景颜色-->
+        <attr name="isShowLeft" format="boolean" />      <!--是否显示左侧的 箭头默认显示-->
+        <attr name="isShowLeftText" format="boolean" />  <!--是否显示左侧的文字 默认不显示-->
+        <attr name="isShowRightText" format="boolean" />  <!--是否显示右侧的文字 默认不显示-->
+        <attr name="isShowRightAllSelect" format="boolean" /> <!--是否显示右侧全选按钮-->
+        <attr name="isShowMagnifyingGlass" format="boolean" />  <!--是否显示右侧的放大镜 默认不显示-->
+        <attr name="isShowRightIcon" format="boolean" />  <!--是否显示右侧的放大镜 默认不显示-->
+        <attr name="isShowTitle" format="boolean" />    <!--是否显示中间标题 默认显示-->
+        <attr name="setLeftBackImage" format="reference|color" />  <!--设置左侧返回图片  默认为白色的-->
+        <attr name="setRightImage" format="reference|color" />   <!--设置右侧的放大镜图片-->
+        <attr name="isShowSearchIconText" format="boolean" /> <!--是否显示右侧的搜索按钮与图片-->
+        <attr name="setRightTitleBold" format="boolean" /> <!--右侧标题加粗-->
+        <attr name="isShowTitleBar" format="boolean" /> <!--是否显示状态栏 默认true-->
+        <attr name="isShowBottomView" format="boolean" /> <!--是否显示状态栏 默认true-->
+    </declare-styleable>
+
+
+    <declare-styleable name="ExpandTextView">
+        <attr name="descZoomRows" format="integer" />
+        <!--  完全显示的行数 实际为descZoomRows + 1行  -->
+        <attr name="descText" format="string" />
+        <!--  显示文本  -->
+        <attr name="descSize" format="float" />
+        <!--  显示文本的字体大小  -->
+        <attr name="descColor" format="reference|color" />
+        <!--  显示文本的颜色  -->
+        <attr name="expandTextOpen" format="string" />
+        <!--  设置展开文本  -->
+        <attr name="expandTextClose" format="string" />
+        <!--  设置收缩文本  -->
+        <attr name="expandTextOpenDrawable" format="reference" />
+        <!--  设置展开文本右边的图标  -->
+        <attr name="expandTextCloseDrawable" format="reference" />
+        <!--  设置收缩文本右边的图标  -->
+        <attr name="expandTextColor" format="reference|color" />
+        <!--  展开/收缩的文本颜色  -->
+        <attr name="expandTextSize" format="float" />
+        <!--  展开/收缩的文本大小  -->
+    </declare-styleable>
+
+
+    <declare-styleable name="SearchEditText">
+        <!--设置icon的高度 search-->
+        <attr name="seIconHeight" format="dimension" />
+        <!--设置icon的宽度-->
+        <attr name="seIconWidth" format="dimension" />
+        <!--设置icon的宽高-->
+        <attr name="seIconHeightWidth" format="dimension" />
+        <!--设置icon距离左侧的距离-->
+        <attr name="seIconLeftMargins" format="dimension" />
+        <!--设置icon右侧的距离-->
+        <attr name="seIconRightMargins" format="dimension" />
+        <!--设置icon的左右边距-->
+        <attr name="seIconLeftRightMargins" format="dimension" />
+        <!--设置搜索图标-->
+        <attr name="seSearchIcon" format="reference" />
+        <!--设置输入框的背景颜色-->
+        <attr name="seEditSolidColor" format="color" />
+        <!--这是输入框的边框颜色-->
+        <attr name="seEditStrokeColor" format="color" />
+        <!--设置输入框的高度-->
+        <attr name="seEditStrokeWidth" format="dimension" />
+        <!--输入框的圆角-->
+        <attr name="seEditRadius" format="dimension" />
+        <!--四个角的圆角弧度-->
+        <attr name="seTopLeftRadius" format="dimension" />
+        <attr name="seTopRightRadius" format="dimension" />
+        <attr name="seBottomLeftRadius" format="dimension" />
+        <attr name="seBottomRightRadius" format="dimension" />
+        <!--输入框的高度-->
+        <attr name="seEditHeight" format="dimension" />
+        <!--editText字体颜色和大小-->
+        <attr name="seEditTextHintString" format="string" />
+        <attr name="seEditTextSize" format="dimension" />
+        <attr name="seEditTextColor" format="color" />
+        <attr name="seEditTextHintColor" format="color" />
+        <!--字数限制-->
+        <attr name="seEditTextLength" format="integer" />
+        <!--软键盘右下角变成搜索框-->
+        <attr name="seEditImeOptions" format="enum">
+            <enum name="search" value="0" />
+        </attr>
+        <!--输入及时出结果-->
+        <!--输入监听,默认为true一般不用设置-->
+        <attr name="seEditInputMonitor" format="boolean" />
+        <!--设置EditText左右的内边距-->
+        <attr name="seEditLeftPadding" format="dimension" />
+        <attr name="seEditRightPadding" format="dimension" />
+
+        <!--搜索框内带叉号，用于清除数据,如果搜索图标在右侧则不显示-->
+        <attr name="seEditClearIcon" format="reference" />
+        <attr name="seEditClearIconSize" format="dimension" />
+        <!--是否显示删除图标-->
+        <attr name="seIsShowClearIcon" format="boolean" />
+
+        <!--搜索框外部 带文字，文字需要带背景颜色-->
+        <!--搜索文字的位置，左侧和右侧-->
+        <attr name="seSearchTextString" format="string" />
+        <!--搜索文字的大小-->
+        <attr name="seSearchTextSize" format="dimension" />
+        <!--搜索文字的颜色-->
+        <attr name="seSearchTextColor" format="color" />
+        <!--搜索文字的背景，支持渐变-->
+        <attr name="seSearchSolidColor" format="color" />
+        <attr name="seSearchStarColor" format="color" />
+        <attr name="seSearchEndColor" format="color" />
+        <!--搜索文字的背景圆角-->
+        <!--输入框的圆角-->
+        <attr name="seSearchRadius" format="dimension" />
+        <!--四个角的圆角弧度-->
+        <attr name="seSearchTopLeftRadius" format="dimension" />
+        <attr name="seSearchTopRightRadius" format="dimension" />
+        <attr name="seSearchBottomLeftRadius" format="dimension" />
+        <attr name="seSearchBottomRightRadius" format="dimension" />
+        <!--这是搜索文字的边框颜色-->
+        <attr name="seSearchStrokeColor" format="color" />
+        <!--设置搜索文字边框的高度-->
+        <attr name="seSearchStrokeWidth" format="dimension" />
+
+        <!--文本左右padding-->
+        <attr name="seSearchLeftPadding" format="dimension" />
+        <attr name="seSearchRightPadding" format="dimension" />
+        <attr name="seSearchLeftRightPadding" format="dimension" />
+        <!--文本左右margin-->
+        <attr name="seSearchLeftMargin" format="dimension" />
+        <attr name="seSearchRightMargin" format="dimension" />
+        <attr name="seSearchLeftRightMargin" format="dimension" />
+
+        <!--文本上下边距-->
+        <attr name="seSearchTopBotPadding" format="dimension" />
+
+
+        <!--左右返回按键的图标-->
+        <attr name="seBackIcon" format="reference" />
+        <!--左侧返回按键的左右间距-->
+        <attr name="seBackIconLeftRightPadding" format="dimension" />
+        <!--是否显示左侧返回按钮-->
+        <attr name="seBackIconIsShow" format="boolean" />
+
+        <!--显示那边的搜索-->
+        <attr name="seSearchGravity" format="enum">
+            <enum name="left_gravity" value="0" />
+            <enum name="right_gravity" value="1" />
+            <enum name="no_search" value="2" />
+        </attr>
+
+
+        <!--图标的类型-->
+        <attr name="seIconGravity" format="enum">
+            <!--图标在外左侧-->
+            <enum name="left_margin" value="0" />
+            <!--图标在外右侧-->
+            <enum name="right_margin" value="1" />
+            <!--图标在左内侧-->
+            <enum name="left_padding" value="2" />
+            <!--图标在右内侧-->
+            <enum name="right_padding" value="3" />
+            <!--图标据中-->
+            <enum name="icon_center" value="4" />
+            <!--不显示icon-->
+            <enum name="no_icon" value="5" />
+        </attr>
+        <!--文字的方向-->
+        <attr name="seTextGravity" format="enum">
+            <!--文字在左侧-->
+            <enum name="left_text" value="0" />
+            <!--文字在右侧-->
+            <enum name="right_text" value="1" />
+            <!--文字居中-->
+            <enum name="center_text" value="2" />
+        </attr>
+
+
+    </declare-styleable>
+
+
+    <declare-styleable name="BigInputEdittext">
+
+        <attr name="birEditTextString" format="string" />
+        <attr name="birEditHintString" format="string" />
+        <!--输入框的文字大小-->
+        <attr name="bieEditTextSize" format="dimension" />
+        <!--输入框的文字的颜色，和hint颜色-->
+        <attr name="bieEditTextColor" format="color" />
+        <attr name="bieEditHintColor" format="color" />
+        <!--输入框的最大和最小高度-->
+        <attr name="bieEditMaxLines" format="integer" />
+        <attr name="bieEditMinLines" format="integer" />
+        <!--设置边距-->
+        <attr name="bieEditTopPadding" format="dimension" />
+        <attr name="bieEditLeftPadding" format="dimension" />
+        <attr name="bieEditRightPadding" format="dimension" />
+        <attr name="bieEditBottomPadding" format="dimension" />
+        <!--设置左上右边的边距-->
+        <attr name="bieEditLTRBPadding" format="dimension" />
+        <!--设置输入框的背景颜色-->
+        <attr name="bieEditSolidColor" format="color" />
+        <!--这是输入框的边框颜色-->
+        <attr name="bieEditStrokeColor" format="color" />
+        <!--设置输入框的高度-->
+        <attr name="bieEditStrokeWidth" format="dimension" />
+        <!--输入框的圆角-->
+        <attr name="bieEditRadius" format="dimension" />
+
+
+        <!--文字操作-->
+        <!--文字的颜色 大小  数字-->
+        <attr name="bieNumTextSize" format="dimension" />
+        <attr name="bieNumTextColor" format="color" />
+        <!--设置最大的数字-->
+        <attr name="bieNumMax" format="integer" />
+        <!--设置文本的外边距-->
+        <!--设置边距-->
+        <attr name="bieNumTopMargin" format="dimension" />
+        <attr name="bieNumLeftMargin" format="dimension" />
+        <attr name="bieNumRightMargin" format="dimension" />
+        <attr name="bieNumBottomMargin" format="dimension" />
+        <attr name="bieNumMargin" format="dimension" />
+
+        <!--设置文字的顺序-->
+        <attr name="bieNumGravity" format="enum">
+            <!--   数字在右边，文本框不包含数字         -->
+            <enum name="right_margin" value="0" />
+            <!--   数字在底部，数字在文本框外        -->
+            <enum name="bottom_margin" value="1" />
+            <!--   数字在底部，数字在文本框内         -->
+            <enum name="bottom_padding" value="2" />
+            <enum name="no_num" value="3" />
+        </attr>
+        <!--软键盘右下角变成搜索框-->
+        <attr name="bieEditImeOptions" format="enum">
+            <enum name="search" value="0" />
+        </attr>
+        <!--设置文字显示的方式-->
+
+    </declare-styleable>
+    <declare-styleable name="CheckView">
+        <!--  选中图片      -->
+        <attr name="check_check_img" format="reference" />
+        <!--   未选中图片     -->
+        <attr name="check_uncCheck_img" format="reference" />
+        <!--   是否自动切换选中未选中 默认true    -->
+        <attr name="check_isAuto" format="boolean"/>
+        <!--    默认是否选中 默认false    -->
+        <attr name="check_isCheck" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="CustomTimeDeadTextView">
+        <!--  倒计时单位秒 默认60s       -->
+        <attr name="ctd_time" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="PasswordInputView">
+        <attr name="pivBorderColor" format="color" />
+        <attr name="pivBorderWidth" format="dimension" />
+        <attr name="pivBorderRadius" format="dimension" />
+        <attr name="defaultSplitLineWidth" format="dimension" />
+        <attr name="defaultContMargin" format="dimension" />
+        <attr name="pivPasswordColor" format="color" />
+        <attr name="pivPasswordWidth" format="dimension" />
+        <attr name="pivPasswordRadius" format="dimension" />
+        <attr name="pivPasswordLength" format="integer" />
+    </declare-styleable>
+
+
+    <declare-styleable name="GiftListView">
+        <!--   每页横向个数     -->
+        <attr name="giftLandSpaceNUm" format="integer" />
+
+        <!--    每页个数    -->
+        <attr name="giftPageNUm" format="integer" />
+
+    </declare-styleable>
+
+    <declare-styleable name="CustomGridView">
+        <attr name="cgv_height" format="reference|dimension" />
+        <attr name="cgv_img_marginBottom" format="reference|dimension" />
+        <attr name="cgv_paddingVertical" format="dimension" />
+        <attr name="cgv_paddingTop" format="dimension" />
+        <attr name="cgv_paddingBottom" format="dimension" />
+        <attr name="cgv_textColor" format="color|reference" />
+        <attr name="cgv_img_width" format="dimension|reference" />
+        <attr name="cgv_img_height" format="dimension|reference" />
+        <attr name="cgv_textSize" format="dimension|reference" />
+        <attr name="cgv_num" format="integer" />
+
+    </declare-styleable>
+
+
+    <declare-styleable name="TeenModePasswordView">
+        <attr name="password_setViewBackground" format="reference|color" />
+        <attr name="password_enableHideCode" format="boolean" />
+        <attr name="password_enableHideBoxWhenNotInput" format="boolean" />
+        <attr name="password_enableHideCodeSetText" format="string" />
+        <attr name="password_enableCursor" format="boolean" />
+        <attr name="password_enableHighLight" format="boolean" />
+        <attr name="password_enableSoftKeyboardAutoShow" format="boolean" />
+        <attr name="password_enableSoftKeyboardAutoClose" format="boolean" />
+        <attr name="password_enableLockTextView" format="boolean" />
+        <attr name="password_text_setColor" format="color" />
+        <attr name="password_text_setSize" format="integer" />
+        <attr name="password_text_setInputType" format="integer">
+            <enum name="Number" value="200" />
+            <enum name="Phone" value="201" />
+            <enum name="Text" value="202" />
+            <enum name="DateTime" value="203" />
+        </attr>
+        <attr name="password_text_setIsBold" format="boolean" />
+        <attr name="password_box_setNumber" format="integer" />
+        <attr name="password_box_setMargin" format="integer" />
+        <attr name="password_box_setSize" format="integer" />
+
+        <attr name="password_box_notInput_backgroundDrawable" format="reference|color" />
+        <attr name="password_box_locked_backgroundDrawable" format="reference|color" />
+        <attr name="password_box_highLight_backgroundDrawable" format="reference|color" />
+        <attr name="password_box_hasInput_backgroundDrawable" format="reference|color" />
+
+        <attr name="password_cursorHeight" format="integer" />
+        <attr name="password_cursorWidth" format="integer" />
+        <attr name="password_cursorFrequencyMillisecond" format="integer" />
+        <attr name="password_cursorBackgroundDrawable" format="reference|color" />
+        <attr name="password_cursorColor" format="reference|color" />
+    </declare-styleable>
+</resources>

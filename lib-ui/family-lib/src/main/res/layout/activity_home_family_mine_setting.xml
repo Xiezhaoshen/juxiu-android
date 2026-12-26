@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleText="设置" />
+
+        <RelativeLayout
+            android:id="@+id/rl_check"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_55">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_weight="1"
+                android:paddingLeft="16dp"
+                android:text="允许加入公会"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_16" />
+
+            <ImageView
+                android:id="@+id/iv_check"
+                android:layout_width="@dimen/dp_32"
+                android:layout_height="@dimen/dp_18"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="16dp"
+                android:src="@mipmap/icon_box_checked" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rl_family_rule"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_family_rule"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_weight="1"
+                android:paddingLeft="16dp"
+                android:text="公会规则"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_16" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_half"
+                android:layout_alignParentBottom="true"
+                android:layout_marginHorizontal="16dp"
+                android:background="@color/future_stroke" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rl_family_direct_rule"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_weight="1"
+                android:paddingLeft="16dp"
+                android:text="考拉公会主持政策"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_16" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_half"
+                android:layout_alignParentBottom="true"
+                android:layout_marginHorizontal="16dp"
+                android:background="@color/future_stroke" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rl_family_direct_rule2"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_weight="1"
+                android:paddingLeft="16dp"
+                android:text="主持规则！"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_16" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_half"
+                android:layout_alignParentBottom="true"
+                android:layout_marginHorizontal="16dp"
+                android:background="@color/future_stroke" />
+        </RelativeLayout>
+
+
+    </LinearLayout>
+</layout>

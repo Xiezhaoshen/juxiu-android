@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@mipmap/ic_share_bg"
+        android:orientation="vertical">
+
+        <com.benben.basecommon.widget.StatusBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/tbv_title_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setBgColor="@color/transparent"
+            app:setLeftBackImage="@mipmap/ic_back_white"
+            app:setTitleColor="@color/white"
+            app:setTitleSize="@dimen/font_size_18"
+            app:setTitleText="分享APP" />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_40"
+                android:src="@mipmap/ic_share_invitation" />
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/cl_code"
+                    android:layout_width="@dimen/dp_0"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:layout_marginTop="@dimen/dp_25">
+
+                    <com.allen.library.shape.ShapeLinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_36"
+                        android:layout_marginTop="@dimen/dp_34"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical"
+                        android:paddingBottom="@dimen/dp_44"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:shapeCornersRadius="@dimen/dp_12"
+                        app:shapeSolidColor="@color/white">
+
+                        <ImageView
+                            android:id="@+id/iv_image"
+                            android:layout_width="@dimen/dp_152"
+                            android:layout_height="@dimen/dp_152"
+                            android:layout_marginTop="@dimen/dp_73" />
+
+
+                    </com.allen.library.shape.ShapeLinearLayout>
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@+id/iv_user_avatar"
+                        android:layout_width="@dimen/dp_65"
+                        android:layout_height="@dimen/dp_65"
+                        android:scaleType="centerCrop"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:riv_border_color="@color/white"
+                        app:riv_border_width="2dp"
+                        app:riv_corner_radius="@dimen/dp_50"
+                        tools:src="@tools:sample/avatars" />
+
+                    <TextView
+                        android:id="@+id/tv_user_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_8"
+                        android:textColor="@color/future_text_primary"
+                        android:textSize="@dimen/font_size_12"
+                        app:layout_constraintEnd_toEndOf="@+id/iv_user_avatar"
+                        app:layout_constraintStart_toStartOf="@+id/iv_user_avatar"
+                        app:layout_constraintTop_toBottomOf="@+id/iv_user_avatar"
+                        tools:text="玲珑咖啡111111" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_17"
+                        android:src="@mipmap/ic_share_left"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_46"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginRight="-14dp"
+                            android:src="@mipmap/ic_share_right" />
+                    </RelativeLayout>
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_173"
+                        android:src="@mipmap/ic_share_center"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <com.allen.library.shape.ShapeLinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginHorizontal="@dimen/dp_36"
+                    app:layout_constraintTop_toTopOf="@id/cl_code"
+                    android:layout_marginTop="260dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:shapeCornersRadius="@dimen/dp_22"
+                    app:shapeSolidColor="@color/white">
+                    <com.allen.library.shape.ShapeTextView
+                        android:id="@+id/tv_share"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_40"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginHorizontal="@dimen/dp_52"
+                        android:layout_marginTop="@dimen/dp_24"
+                        android:layout_marginBottom="@dimen/dp_20"
+                        android:gravity="center"
+                        android:text="一键分享"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        app:shapeCornersRadius="@dimen/dp_20"
+                        app:shapeSolidColor="@color/main_color" />
+
+                    <com.allen.library.shape.ShapeTextView
+                        android:id="@+id/tv_save"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_40"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginHorizontal="@dimen/dp_52"
+                        android:layout_marginBottom="@dimen/dp_25"
+                        android:gravity="center"
+                        android:text="保存图片到相册"
+                        android:textColor="@color/future_text_primary"
+                        android:textSize="16sp"
+                        app:shapeCornersRadius="@dimen/dp_20"
+                        app:shapeSolidColor="@color/white"
+                        app:shapeStrokeColor="#DDDDDD"
+                        app:shapeStrokeWidth="@dimen/dp_1"/>
+
+                </com.allen.library.shape.ShapeLinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+        </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+    </layout>

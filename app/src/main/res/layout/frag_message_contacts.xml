@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/img_message_bg"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.benben.basecommon.widget.StatusBarView
+            android:id="@+id/top_status_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/ll_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_3"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="@dimen/dp_16"
+            app:layout_constraintTop_toBottomOf="@id/top_status_bar">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="@dimen/dp_80"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/tv_message"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:paddingTop="@dimen/dp_15"
+                    android:paddingBottom="@dimen/dp_5"
+                    android:text="消息"
+                    android:textColor="@color/color_1f1f1f"
+                    android:textSize="@dimen/dp_20"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/iv_message_line"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="-3dp"
+                    android:src="@mipmap/img_message_line"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_message"
+                    app:layout_constraintEnd_toEndOf="@id/tv_message"
+                    app:layout_constraintStart_toStartOf="@id/tv_message" />
+
+                <com.allen.library.shape.ShapeTextView
+                    android:id="@+id/tvMessageNum"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/dp_18"
+                    android:layout_marginLeft="@dimen/dp_8"
+                    android:layout_marginTop="@dimen/dp_6"
+                    android:layout_marginRight="@dimen/dp_6"
+                    android:gravity="center"
+                    android:paddingHorizontal="@dimen/dp_6"
+                    android:text="8"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_9"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/tv_message"
+                    app:shapeCornersRadius="@dimen/dp_200"
+                    app:shapeSolidColor="#F83B37"
+                    app:shapeStrokeColor="#ED5D31"
+                    app:shapeStrokeWidth="0dp" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="@dimen/dp_80"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/tv_look"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:paddingTop="@dimen/dp_15"
+                    android:paddingBottom="@dimen/dp_5"
+                    android:text="谁看过我"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="15sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/iv_look_line"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="-3dp"
+                    android:src="@mipmap/img_message_line"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_look"
+                    app:layout_constraintEnd_toEndOf="@id/tv_look"
+                    app:layout_constraintStart_toStartOf="@id/tv_look" />
+
+                <com.allen.library.shape.ShapeTextView
+                    android:id="@+id/tvLookNum"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/dp_18"
+                    android:layout_marginLeft="@dimen/dp_8"
+                    android:layout_marginTop="@dimen/dp_6"
+                    android:layout_marginRight="@dimen/dp_6"
+                    android:gravity="center"
+                    android:paddingHorizontal="@dimen/dp_6"
+                    android:text="8"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/sp_9"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/tv_look"
+                    app:shapeCornersRadius="@dimen/dp_200"
+                    app:shapeSolidColor="#F83B37"
+                    app:shapeStrokeColor="#ED5D31"
+                    app:shapeStrokeWidth="0dp" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/iv_message_clean"
+                android:layout_width="@dimen/dp_38"
+                android:layout_height="@dimen/dp_38"
+                android:layout_marginTop="@dimen/dp_5"
+                android:padding="@dimen/dp_10"
+                android:src="@mipmap/icon_message_clear" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/sp_16"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginRight="@dimen/dp_12"
+            android:background="@drawable/shape_stroke_203276fe_40radius"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/ll_title">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_16"
+                android:src="@mipmap/img_home_search" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_8"
+                android:paddingVertical="@dimen/dp_8"
+                android:text="请输入好友ID"
+                android:textColor="@color/space_text_secondary"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <androidx.viewpager.widget.ViewPager
+            android:id="@+id/view_pager"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/dp_12"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ll_search" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

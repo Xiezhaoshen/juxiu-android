@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/future_surface"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+    <com.benben.basecommon.widget.StatusBarView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/future_surface"/>
+    <include layout="@layout/layout_common_title_bar" />
+
+
+
+
+    <LinearLayout
+        android:layout_marginTop="70dp"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tv_one"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@drawable/shape_one_select"
+            android:gravity="center"
+            android:text="1"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+        <View
+            android:id="@+id/view"
+            android:background="#BFBFBF"
+            android:layout_width="60dp"
+            android:layout_height="2dp"/>
+        <TextView
+            android:id="@+id/tv_two"
+            android:text="2"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:background="@drawable/shape_one_deft"
+            android:layout_width="28dp"
+            android:layout_height="28dp"/>
+        <View
+            android:id="@+id/view1"
+            android:background="#BFBFBF"
+            android:layout_width="60dp"
+            android:layout_height="2dp"/>
+        <TextView
+            android:id="@+id/tv_three"
+            android:text="3"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:background="@drawable/shape_one_deft"
+            android:layout_width="28dp"
+            android:layout_height="28dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_state"
+        android:layout_marginTop="32dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/setting_change_payment_password"
+        android:textStyle="bold"
+        android:textColor="@color/text_title1"
+        android:textSize="@dimen/sp_18"
+        />
+
+    <TextView
+        android:id="@+id/tv_hint"
+        android:layout_marginTop="18dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="请输入支付密码 以验证身份"
+        android:textColor="@color/text_title1"
+        android:textSize="12sp"
+        />
+
+
+    <com.benben.basecommon.widget.PasswordView
+        android:id="@+id/et_text"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/space_44"
+        android:layout_marginLeft="35dp"
+        android:layout_marginTop="@dimen/dp_20"
+        android:layout_marginRight="35dp"
+        android:background="@android:color/transparent"
+        android:inputType="number"
+        app:borderColor="#333333"
+        app:cipherEnable="true"
+        app:mode="rect"
+        app:passwordLength="6" />
+
+    <TextView
+        android:layout_marginTop="@dimen/dp_16"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/pay_password_alarm"
+        android:textColor="@color/text_title2"
+        android:textSize="12sp"
+        />
+
+
+    <com.allen.library.shape.ShapeTextView
+        android:visibility="gone"
+        android:id="@+id/btn_next"
+        android:layout_marginTop="40dp"
+        android:text="@string/next"
+        tools:visibility="visible"
+        style="@style/main_button"
+        app:shapeCornersRadius="@dimen/main_radius"
+        app:shapeSolidColor="@color/main_color"/>
+</LinearLayout>
+</layout>

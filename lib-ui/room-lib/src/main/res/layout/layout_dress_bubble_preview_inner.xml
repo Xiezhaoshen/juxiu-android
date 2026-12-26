@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="android.widget.FrameLayout">
+
+    <!-- padding 计入测量，负 margin 伸入 padding，避免预览容器裁切四角 -->
+    <FrameLayout
+        android:id="@+id/fl_bubble_body"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:minWidth="@dimen/dp_120"
+        android:minHeight="@dimen/dp_40"
+        android:padding="@dimen/dp_12">
+
+        <TextView
+            android:id="@+id/tv_bubble_preview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:minWidth="@dimen/dp_120"
+            android:text="@string/dress_bubble_preview_sample"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_14" />
+
+        <ImageView
+            android:id="@+id/iv_bubble_lt"
+            android:layout_width="@dimen/dp_32"
+            android:layout_height="@dimen/dp_32"
+            android:layout_gravity="start|top"
+            android:layout_marginStart="@dimen/dp_m_12"
+            android:layout_marginTop="@dimen/dp_m_12"
+            android:scaleType="fitXY"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/iv_bubble_rt"
+            android:layout_width="@dimen/dp_32"
+            android:layout_height="@dimen/dp_32"
+            android:layout_gravity="end|top"
+            android:layout_marginEnd="@dimen/dp_m_12"
+            android:layout_marginTop="@dimen/dp_m_12"
+            android:scaleType="fitXY"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/iv_bubble_lb"
+            android:layout_width="@dimen/dp_32"
+            android:layout_height="@dimen/dp_32"
+            android:layout_gravity="start|bottom"
+            android:layout_marginStart="@dimen/dp_m_12"
+            android:layout_marginBottom="@dimen/dp_m_12"
+            android:scaleType="fitXY"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/iv_bubble_rb"
+            android:layout_width="@dimen/dp_32"
+            android:layout_height="@dimen/dp_32"
+            android:layout_gravity="end|bottom"
+            android:layout_marginEnd="@dimen/dp_m_12"
+            android:layout_marginBottom="@dimen/dp_m_12"
+            android:scaleType="fitXY"
+            android:visibility="gone" />
+    </FrameLayout>
+</merge>

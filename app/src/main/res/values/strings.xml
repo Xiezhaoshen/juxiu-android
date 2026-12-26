@@ -1,0 +1,32 @@
+<resources>
+    <string name="auth_back">返回</string>
+    <string name="auth_one_key_login">本机号码一键登录</string>
+    <string name="auth_other_phone_login">其他手机号登录</string>
+    <string name="auth_quick_login">快捷登录</string>
+    <string name="auth_privacy_before">已阅读并同意</string>
+    <string name="auth_privacy_user">《用户注册协议》</string>
+    <string name="auth_privacy_policy">《隐私政策》</string>
+    <string name="auth_agree_protocol_toast">请阅读并同意协议</string>
+    <string name="auth_agree_protocol_toast_social">请先阅读并同意相关协议</string>
+    <string name="auth_privacy_connect_and">与</string>
+    <string name="auth_privacy_connect_he">和</string>
+    <string name="rank_charm">魅力</string>
+    <string name="rank_contribution">贡献</string>
+    <string name="rank_wealth">财富</string>
+    <string name="rank_charm_value">魅力值</string>
+    <string name="rank_contribution_value">贡献值</string>
+    <string name="rank_wealth_value">财富值</string>
+    <string name="rank_week_countdown">%1$d天%2$d小时%3$d分钟%4$d秒</string>
+
+    <string name="dialog_agree_content1"><![CDATA[\u0009\u0009为了向您提供一键分享服务，我们的产品集成友盟+ U-Share SDK，将收集您的设备标识信息（如IMEI/android ID/IDFA等）和您需要分享的社交账户公开信息，以便完成一键分享服务\n\u0009\u0009我们的产品集成了极光推送SDK，应用运行期间需要收集您的设备唯一识别码（IMEI/android ID/IDFA、MAC、OAID 信息）以便于生成用户标识，并通过获取应用列表（安装列表）信息，便于服务商进行推送链路调节，相互促活被关闭的SDK推送进程。]]></string>
+    <array name="home_tab_title">
+        <item>娱乐</item>
+        <item>热门</item>
+<!--        <item>开黑</item>-->
+        <item>联系人</item>
+    </array>
+    <array name="search_title">
+        <item>房间</item>
+        <item>用户</item>
+    </array>
+</resources>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <com.benben.widget.ToolBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setBgColor="@color/color_FFFFFF"
+            app:setTitleColor="@color/future_text_primary"
+            app:setTitleSize="@dimen/sp_16"
+            app:setTitleText="@string/setting_modify_email" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:background="@color/future_surface"
+                android:paddingHorizontal="16dp">
+                <TextView
+                    style="@style/textTitle1_16"
+                    android:text="@string/new_email" />
+
+                <EditText
+                    android:id="@+id/edt_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/space_16"
+                    android:inputType="textEmailAddress"
+                    android:background="@null"
+                    android:maxLines="1"
+                    android:paddingLeft="@dimen/dp_8"
+                    style="@style/ediText_16"
+                    android:layout_marginLeft="@dimen/space_16"
+                    android:hint="@string/please_input_new_email"/>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:layout_marginHorizontal="16dp"
+                android:background="@color/view_line" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/future_surface"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:paddingHorizontal="16dp">
+
+                    <TextView
+                        style="@style/textTitle1_16"
+                        android:text="@string/email_verfication" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <EditText
+                            android:inputType="number"
+                            android:id="@+id/edt_modify_code"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:paddingLeft="@dimen/dp_8"
+                            style="@style/phone_code_style"
+                            android:textSize="@dimen/font_size_16"
+                            android:paddingVertical="16dp"
+                            android:hint="@string/please_enter_verification_code" />
+
+                        <com.benben.widget.CustomTimeDeadTextView
+                            android:id="@+id/tv_modify_code"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="#0089FF"
+                            android:textSize="@dimen/font_size_16" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_marginHorizontal="16dp"
+                    android:background="@color/view_line" />
+
+            </LinearLayout>
+
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/tv_modify_confirm"
+                style="@style/main_button"
+                android:layout_marginTop="@dimen/dp_40"
+                android:text="@string/completed"
+                android:textStyle="bold"
+                app:shapeSolidColor="@color/main_color"
+                app:shapeCornersRadius="@dimen/main_radius"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</layout>

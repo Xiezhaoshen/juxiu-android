@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="1dp" android:color="#fffc5f9c" />
+    <solid android:color="@color/future_surface" />
+    <corners
+        android:bottomLeftRadius="@dimen/dp_22"
+        android:bottomRightRadius="@dimen/dp_22"
+        android:topLeftRadius="@dimen/dp_22"
+        android:topRightRadius="@dimen/dp_22" />
+</shape>

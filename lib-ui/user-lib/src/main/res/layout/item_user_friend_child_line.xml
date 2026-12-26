@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_72"
+    android:layout_marginHorizontal="@dimen/dp_1"
+    android:layout_marginBottom="@dimen/dp_12">
+
+    <com.allen.library.shape.ShapeConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:shapeCornersRadius="@dimen/dp_12"
+        app:shapeGradientEndColor="@color/main_color_10"
+        app:shapeGradientStartColor="@color/white"
+        app:shapeStrokeColor="@color/color_E1E1FF"
+        app:shapeStrokeWidth="@dimen/dp_half" />
+
+    <com.allen.library.shape.ShapeTextView
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_24"
+        android:layout_marginTop="@dimen/dp_12"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/dp_10"
+        android:textColor="@color/white"
+        android:textSize="@dimen/sp_12"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeCornersRadius="@dimen/dp_20"
+        app:shapeSolidColor="@color/main_color"
+        tools:text="闺蜜" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/iv_header"
+        android:layout_width="@dimen/dp_48"
+        android:layout_height="@dimen/dp_48"
+        android:layout_marginStart="@dimen/dp_16"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ava_default"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_oval="true" />
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_12"
+        android:textColor="@color/future_text_primary"
+        android:textSize="@dimen/sp_14"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/iv_header"
+        app:layout_constraintTop_toTopOf="@id/iv_header"
+        tools:text="人生如梦" />
+
+    <ImageView
+        android:layout_width="@dimen/dp_14"
+        android:layout_height="@dimen/dp_14"
+        android:layout_marginStart="@dimen/dp_8"
+        app:layout_constraintBottom_toBottomOf="@id/tv_name"
+        app:layout_constraintStart_toEndOf="@id/tv_name"
+        app:layout_constraintTop_toTopOf="@id/tv_name"
+        tools:src="@mipmap/ic_sex_man" />
+
+    <TextView
+        android:id="@+id/tv_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_12"
+        android:layout_marginBottom="@dimen/dp_2"
+        android:textColor="@color/future_text_secondary"
+        android:textSize="@dimen/sp_12"
+        app:layout_constraintBottom_toBottomOf="@id/iv_header"
+        app:layout_constraintStart_toEndOf="@id/iv_header"
+        tools:text="到期时间：2024-09-09" />
+</androidx.constraintlayout.widget.ConstraintLayout>

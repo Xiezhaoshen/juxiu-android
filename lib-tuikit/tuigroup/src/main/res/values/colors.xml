@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="text_color_black">#000</color>
+    <!-- 积极钮色值 -->
+    <color name="btn_positive">#00a4ff</color>
+    <color name="btn_positive_hover">#006eff</color>
+
+    <!-- 消极按钮背景色值 -->
+    <color name="btn_negative">#ffffff</color>
+    <color name="btn_negative_hover">#cc3428</color>
+
+    <color name="group_btn_negative">#ffffff</color>
+
+
+    <color name="text_color_gray">#696969</color>
+    <color name="item_split_color">#cccccc</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="green">#70C160</color>
+    <color name="text_gray1">#777777</color>
+    <color name="black_font_color">#181818</color>
+
+    <color name="line">#DDDDDD</color>
+    <color name="dark_line">#AAAAAA</color>
+    <color name="dialog_line_bg">#c6c6c6</color>
+    <color name="font_blue">#066fff</color>
+
+    <color name="group_profile_member_name_text_color">#888888</color>
+
+    <!-- SPACE 主题色（tuikit 模块本地定义，避免跨模块依赖） -->
+    <color name="space_surface_raised">#F00B1813</color>
+    <color name="space_text_primary">#F6FCF9</color>
+    <color name="space_text_body">#E4F2EA</color>
+    <color name="space_text_secondary">#B8D4C6</color>
+    <color name="space_text_tertiary">#8AA89A</color>
+    <color name="space_accent">#5EE7AE</color>
+    <color name="space_surface">#8C12221A</color>
+    <color name="space_bg">#050B08</color></resources>

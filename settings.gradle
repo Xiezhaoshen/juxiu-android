@@ -1,0 +1,38 @@
+include ':app'
+rootProject.name='炬秀直播'
+
+
+
+include ':pro-basic:pro-common-lib'
+include ':pro-basic:pro-network-lib'
+include ':lib-ui:base-lib'
+include ':lib-ui:login-lib'
+include ':lib-ui:user-lib'
+include ':lib-ui:settings-lib'
+include ':lib-ui:wallet-lib'
+include ':ImagePreview'
+include ':lib-ui:dynamic-lib'
+include ':lib-ui:room-lib'
+include ':lib-swipemenulib'
+include ':lib-ui:family-lib'
+include ':picture-selector:picture-select-view'
+include ':lib-umeng'
+include ':widget'
+
+include ':aliOSS'
+include ':tencentCos'
+include ':aplipaysdk'
+
+
+include ':lib-tuikit:timcommon'
+include ':lib-tuikit:tuichat'
+include ':lib-tuikit:tuiconversation'
+include ':lib-tuikit:tuicore'
+include ':lib-tuikit:tuigroup'
+include ':lib-tuikit:tuicallkit'
+include ':lib-tuikit:tuicontact'
+include':lib-aars:player'
+include ':lib-aars:vap'
+include ':spannedgridlayoutmanager'
+include ':facewb-lib'
+include ':face-lib'

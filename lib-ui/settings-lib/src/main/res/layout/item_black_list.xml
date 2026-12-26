@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mcxtzhang.swipemenulib.SwipeMenuLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/swipemenulayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:swipeEnable="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/riv_header"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="@dimen/dp_16"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ava_default"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_oval="true" />
+
+        <TextView
+            android:id="@+id/tv_user_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_12"
+            android:layout_marginTop="@dimen/dp_6"
+            android:textColor="@color/color_898989"
+            android:textSize="@dimen/sp_12"
+            app:layout_constraintBottom_toBottomOf="@id/riv_header"
+            app:layout_constraintStart_toEndOf="@id/riv_header"
+            app:layout_constraintTop_toBottomOf="@id/tv_name"
+            tools:text="ID：88888888" />
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@id/tv_user_id"
+            app:layout_constraintStart_toEndOf="@id/riv_header"
+            app:layout_constraintTop_toTopOf="@id/riv_header"
+            tools:text="浅喜长风" />
+
+        <ImageView
+            android:id="@+id/iv_sex"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            app:layout_constraintBottom_toBottomOf="@id/tv_name"
+            app:layout_constraintStart_toEndOf="@id/tv_name"
+            app:layout_constraintTop_toTopOf="@id/tv_name"
+            tools:src="@mipmap/ic_sex_man" />
+        <!--        <LinearLayout-->
+        <!--            android:id="@+id/ll_sex"-->
+        <!--            android:layout_width="wrap_content"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:layout_marginStart="@dimen/dp_5"-->
+        <!--            android:background="@drawable/shape_sex_women"-->
+        <!--            android:gravity="center"-->
+        <!--            android:orientation="horizontal"-->
+        <!--            android:paddingHorizontal="@dimen/dp_6"-->
+        <!--            android:paddingVertical="@dimen/dp_2"-->
+        <!--            app:layout_constraintBottom_toBottomOf="@id/tv_name"-->
+        <!--            app:layout_constraintStart_toEndOf="@id/tv_name"-->
+        <!--            app:layout_constraintTop_toTopOf="@id/tv_name">-->
+
+        <!--            <ImageView-->
+        <!--                app:layout_constraintBottom_toBottomOf="@id/tv_name"-->
+        <!--                app:layout_constraintStart_toEndOf="@id/tv_name"-->
+        <!--                app:layout_constraintTop_toTopOf="@id/tv_name"-->
+        <!--                android:id="@+id/iv_sex"-->
+        <!--                android:layout_width="wrap_content"-->
+        <!--                android:layout_height="wrap_content"-->
+        <!--                android:src="@mipmap/icon_sex_man" />-->
+
+
+        <!--            <TextView-->
+        <!--                android:id="@+id/tv_age"-->
+        <!--                android:layout_width="wrap_content"-->
+        <!--                android:layout_height="wrap_content"-->
+        <!--                android:layout_marginLeft="@dimen/dp_3"-->
+        <!--                android:gravity="center"-->
+        <!--                tools:text="20"-->
+        <!--                android:textColor="@color/space_text_primary"-->
+        <!--                android:textSize="10sp"-->
+        <!--                app:layout_constraintBottom_toBottomOf="@id/iv_sex"-->
+        <!--                app:layout_constraintStart_toEndOf="@id/iv_sex"-->
+        <!--                app:layout_constraintTop_toTopOf="@id/iv_sex" />-->
+
+        <!--        </LinearLayout>-->
+
+
+        <TextView
+            android:id="@+id/tv_relieve"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_16"
+            android:background="@drawable/shape_f3_16radius"
+            android:drawableLeft="@mipmap/icon_relieve"
+            android:drawablePadding="@dimen/dp_4"
+            android:paddingHorizontal="@dimen/dp_9"
+            android:paddingVertical="@dimen/dp_8"
+            android:text="解除拉黑"
+            android:textColor="@color/future_text_primary"
+            android:textSize="12sp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_0.5"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:background="@color/future_stroke"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.allen.library.shape.ShapeTextView
+        android:id="@+id/tv_delete"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/dp_21"
+        android:text="移出"
+        android:textColor="@color/color_063A52"
+        android:textSize="@dimen/sp_14"
+        app:shapeCornersBottomLeftRadius="@dimen/dp_8"
+        app:shapeCornersTopLeftRadius="@dimen/dp_8"
+        app:shapeSolidColor="#FE544F" />
+</com.mcxtzhang.swipemenulib.SwipeMenuLayout>

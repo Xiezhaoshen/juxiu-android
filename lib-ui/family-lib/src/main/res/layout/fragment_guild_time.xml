@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_350"
+        android:orientation="horizontal">
+
+        <com.github.gzuliyujiang.wheelview.widget.WheelView
+            android:id="@+id/wheel_year"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:wheel_indicatorEnabled="false"
+            app:wheel_itemTextBoldSelected="true"
+            app:wheel_itemTextColor="@color/color_BFBFBF"
+            app:wheel_itemTextColorSelected="#333333"
+            app:wheel_itemTextSize="@dimen/sp_14"
+            app:wheel_itemTextSizeSelected="@dimen/sp_16"
+            app:wheel_visibleItemCount="7" />
+
+        <com.github.gzuliyujiang.wheelview.widget.WheelView
+            android:id="@+id/wheel_month"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:wheel_indicatorEnabled="false"
+            app:wheel_itemTextBoldSelected="true"
+            app:wheel_itemTextColor="@color/color_BFBFBF"
+            app:wheel_itemTextColorSelected="#333333"
+            app:wheel_itemTextSize="@dimen/sp_14"
+            app:wheel_itemTextSizeSelected="@dimen/sp_16"
+            app:wheel_visibleItemCount="7" />
+
+        <com.github.gzuliyujiang.wheelview.widget.WheelView
+            android:id="@+id/wheel_day"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:wheel_indicatorEnabled="false"
+            app:wheel_itemTextBoldSelected="true"
+            app:wheel_itemTextColor="@color/color_BFBFBF"
+            app:wheel_itemTextColorSelected="#333333"
+            app:wheel_itemTextSize="@dimen/sp_14"
+            app:wheel_itemTextSizeSelected="@dimen/sp_16"
+            app:wheel_visibleItemCount="7" />
+
+        <com.github.gzuliyujiang.wheelview.widget.WheelView
+            android:id="@+id/wheel_week"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:wheel_indicatorEnabled="false"
+            app:wheel_itemTextBoldSelected="true"
+            app:wheel_itemTextColor="@color/color_BFBFBF"
+            app:wheel_itemTextColorSelected="#333333"
+            app:wheel_itemTextSize="@dimen/sp_14"
+            app:wheel_itemTextSizeSelected="@dimen/sp_16"
+            app:wheel_visibleItemCount="7" />
+
+        <com.github.gzuliyujiang.wheelview.widget.WheelView
+            android:id="@+id/wheel_quarter"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:wheel_indicatorEnabled="false"
+            app:wheel_itemTextBoldSelected="true"
+            app:wheel_itemTextColor="@color/color_BFBFBF"
+            app:wheel_itemTextColorSelected="#333333"
+            app:wheel_itemTextSize="@dimen/sp_14"
+            app:wheel_itemTextSizeSelected="@dimen/sp_16"
+            app:wheel_visibleItemCount="7" />
+    </LinearLayout>
+</layout>

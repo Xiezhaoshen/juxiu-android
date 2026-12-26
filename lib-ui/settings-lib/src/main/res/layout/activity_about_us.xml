@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleText="@string/setting_about_us" />
+
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/iv_logo"
+            android:layout_width="@dimen/dp_86"
+            android:layout_height="@dimen/dp_86"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/dp_48"
+            android:src="@mipmap/ic_launcher"
+            app:riv_corner_radius="@dimen/dp_18" />
+
+
+        <TextView
+            android:id="@+id/tv_show_edition"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/dp_16"
+            android:textColor="@color/color_DBDBDB"
+            android:textSize="@dimen/sp_14"
+            tools:text="当前版本1.0" />
+
+        <TextView
+            android:id="@+id/tv_company_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/dp_14"
+            android:text="@string/about_us_company_name"
+            android:textColor="@color/color_DBDBDB"
+            android:textSize="@dimen/sp_14" />
+
+        <TextView
+            android:id="@+id/tv_app_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/dp_14"
+            android:textColor="@color/color_DBDBDB"
+            android:textSize="@dimen/sp_14"
+            tools:text="App名称：炬秀直播" />
+
+        <TextView
+            android:id="@+id/copy_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/dp_14"
+            android:text="@string/about_us_icp"
+            android:textColor="@color/color_0074E8"
+            android:textSize="@dimen/sp_14" />
+
+        <TextView
+            android:id="@+id/go_to_link_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/dp_6"
+            android:text="@string/about_us_beian_query"
+            android:textColor="@color/color_0074E8"
+            android:textColorLink="@color/color_0074E8"
+            android:textSize="@dimen/sp_14" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/tv_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/dp_32"
+            android:layout_marginBottom="@dimen/dp_36"
+            android:gravity="center_horizontal"
+            android:lineSpacingExtra="@dimen/dp_8"
+            android:textColor="@color/future_text_secondary"
+            android:textSize="@dimen/sp_14"
+            tools:text="copyright©2026 炬秀直播\nAll Rights Reserved" />
+
+    </LinearLayout>
+</layout>

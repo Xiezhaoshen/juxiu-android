@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_white_top12"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="@dimen/dp_16">
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingVertical="16dp"
+            android:text="设置关系底价"
+            android:textColor="@color/future_text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_marginTop="16dp"
+            android:src="@mipmap/icon_close_grey2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="拍拍关系"
+            android:textColor="@color/future_text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_title" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv"
+            app:spanCount="4"
+            tools:listitem="@layout/item_pat_relationship" />
+
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="有效期"
+            android:textColor="@color/future_text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/recyclerView" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_time"
+            app:spanCount="4"
+            tools:itemCount="4"
+            tools:listitem="@layout/item_pat_relationship" />
+
+        <TextView
+            android:id="@+id/tv_pat_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="竞拍时长"
+            android:textColor="@color/future_text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rv_time" />
+
+        <LinearLayout
+            android:id="@+id/ll_flow_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_12"
+            android:background="@drawable/shape_f8_6"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/dp_16"
+            android:paddingVertical="6dp"
+            android:visibility="visible"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_pat_time">
+
+            <EditText
+                android:id="@+id/ed_flow_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/transparent"
+                android:hint="请输入竞拍时长"
+                android:inputType="number"
+                android:maxLength="2"
+                android:singleLine="true"
+                android:textColor="@color/future_text_primary"
+                android:textColorHint="@color/future_text_secondary"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="0.5dp"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="@dimen/dp_12"
+                android:layout_marginVertical="@dimen/dp_3"
+                android:background="@color/future_text_primary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="分钟"
+                android:textColor="@color/future_text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_pat_gift_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ll_flow_time">
+
+            <TextView
+                android:id="@+id/tv_pat_price"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="竞拍底价"
+                android:textColor="@color/future_text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:gravity="bottom"
+                android:text="选择礼物"
+                android:textColor="@color/future_text_secondary"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/rv_time" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/fl_pat_gift"
+            android:layout_width="@dimen/dp_90"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_12"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ll_pat_gift_title">
+
+            <LinearLayout
+                android:id="@+id/ll_pat_gift"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/shape_stroke_main_12_10radius"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ll_pat_gift_title">
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/iv_image"
+                    android:layout_width="@dimen/dp_18"
+                    android:layout_height="@dimen/dp_18"
+                    android:src="@mipmap/ic_main_add" />
+
+                <TextView
+                    android:id="@+id/tv_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="添加礼物"
+                    android:textColor="@color/main_color"
+                    android:textSize="@dimen/sp_10" />
+
+            </LinearLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/cl_pat_gift"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="invisible">
+
+                <com.allen.library.shape.ShapeConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingHorizontal="@dimen/dp_6"
+                    android:paddingBottom="@dimen/dp_6"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:shapeCornersRadius="@dimen/dp_8"
+                    app:shapeSolidColor="@color/color_F8F8F8">
+
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@+id/iv_gift_image"
+                        android:layout_width="@dimen/dp_60"
+                        android:layout_height="@dimen/dp_60"
+                        android:layout_marginTop="@dimen/dp_6"
+                        android:scaleType="centerCrop"
+                        android:src="@mipmap/ic_default_wide"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+
+                    <TextView
+                        android:id="@+id/tv_gift_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_4"
+                        android:text="小心心"
+                        android:textColor="@color/future_text_primary"
+                        android:textSize="@dimen/sp_10"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="@id/iv_gift_image"
+                        app:layout_constraintStart_toStartOf="@id/iv_gift_image"
+                        app:layout_constraintTop_toBottomOf="@id/iv_gift_image" />
+
+                    <TextView
+                        android:id="@+id/tv_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_5"
+                        android:background="@drawable/shape_12_main_8radius"
+                        android:paddingHorizontal="@dimen/dp_12"
+                        android:textColor="@color/main_color"
+                        android:textSize="@dimen/sp_10"
+                        android:visibility="visible"
+                        app:layout_constraintEnd_toEndOf="@id/tv_gift_name"
+                        app:layout_constraintStart_toStartOf="@id/tv_gift_name"
+                        app:layout_constraintTop_toBottomOf="@id/tv_gift_name"
+                        tools:text="0/10" />
+
+                    <com.allen.library.shape.ShapeTextView
+                        android:id="@+id/tv_send"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_16"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:gravity="center"
+                        android:paddingHorizontal="@dimen/dp_12"
+                        android:text="赠送"
+                        android:textColor="@color/color_FFFFFF"
+                        android:textSize="@dimen/sp_10"
+                        android:visibility="gone"
+                        app:layout_constraintEnd_toEndOf="@id/tv_gift_name"
+                        app:layout_constraintStart_toStartOf="@id/tv_gift_name"
+                        app:layout_constraintTop_toBottomOf="@id/tv_gift_name"
+                        app:shapeCornersRadius="@dimen/dp_8"
+                        app:shapeSolidColor="@color/main_color" />
+
+                </com.allen.library.shape.ShapeConstraintLayout>
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </FrameLayout>
+
+
+        <TextView
+            android:id="@+id/tv_cancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_4"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/shape_ee_22"
+            android:gravity="center"
+            android:paddingVertical="@dimen/dp_12"
+            android:text="返回"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@id/tv_add_pat"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/fl_pat_gift" />
+
+        <TextView
+            android:id="@+id/tv_add_pat"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/shape_main_22radius"
+            android:gravity="center"
+            android:paddingVertical="@dimen/dp_12"
+            android:text="开始拍拍"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toBottomOf="@id/tv_cancel"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/tv_cancel"
+            app:layout_constraintTop_toTopOf="@id/tv_cancel" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

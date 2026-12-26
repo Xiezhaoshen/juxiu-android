@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+
+    <com.allen.library.shape.ShapeConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:shapeCornersTopLeftRadius="@dimen/dp_8"
+        app:shapeCornersTopRightRadius="@dimen/dp_8"
+        app:shapeSolidColor="@color/color_FFFFFF">
+
+
+        <ImageView
+            android:id="@+id/iv_bg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@mipmap/ic_user_leader_bg"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/iv_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/dp_16"
+            android:paddingVertical="@dimen/dp_20"
+            android:src="@mipmap/ic_back_white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/dp_16"
+            android:text="守护榜"
+            android:textColor="@color/future_text_primary"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <ImageView
+            android:id="@+id/iv_tips"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/dp_16"
+            android:src="@mipmap/ic_tips"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout
+            android:id="@+id/refreshLayout"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/iv_back">
+
+            <com.scwang.smartrefresh.layout.header.ClassicsHeader
+                android:layout_width="match_parent"
+                app:srlAccentColor="@color/white"
+                android:layout_height="wrap_content" />
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/rl_top1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_8"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:visibility="visible">
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@+id/img_top1"
+                        android:layout_width="@dimen/dp_81"
+                        android:layout_height="@dimen/dp_81"
+                        android:layout_marginTop="@dimen/dp_19"
+                        android:adjustViewBounds="true"
+                        android:scaleType="centerCrop"
+                        android:src="@color/color_C2C2C2"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:riv_border_color="#FFF4B7"
+                        app:riv_border_width="@dimen/dp_2"
+                        app:riv_oval="true" />
+
+                    <ImageView
+                        android:layout_width="@dimen/dp_35"
+                        android:layout_height="@dimen/dp_34"
+                        android:background="@mipmap/ic_top_1"
+                        app:layout_constraintEnd_toEndOf="@id/img_top1"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/tv_name1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:text="虚位以待"
+                        android:textColor="@color/future_text_primary"
+                        android:textSize="@dimen/sp_16"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/img_top1"
+                        tools:text="李*明" />
+
+                    <TextView
+                        android:id="@+id/tv_lv1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dp_3"
+                        android:layout_marginTop="@dimen/dp_4"
+                        android:layout_marginBottom="@dimen/dp_2"
+                        android:background="@drawable/bg_round_7_e0a745"
+                        android:paddingStart="@dimen/dp_21"
+                        android:paddingEnd="@dimen/dp_6"
+                        android:text="1"
+                        android:textColor="#C67F08"
+                        android:textSize="@dimen/sp_11"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="@id/ll_rose1"
+                        app:layout_constraintStart_toStartOf="@id/ll_rose1"
+                        app:layout_constraintTop_toTopOf="@id/ll_rose1" />
+
+
+                    <LinearLayout
+                        android:id="@+id/ll_rose1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:visibility="invisible"
+                        app:layout_constraintEnd_toEndOf="@id/tv_name1"
+                        app:layout_constraintStart_toStartOf="@id/tv_name1"
+                        app:layout_constraintTop_toBottomOf="@id/tv_name1">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:src="@mipmap/icon_rose" />
+
+                        <TextView
+                            android:id="@+id/tv_rose_1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="@dimen/sp_12" />
+                    </LinearLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/rl_top2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_34"
+                    android:layout_marginEnd="@dimen/dp_25"
+                    android:layout_toStartOf="@id/rl_top1"
+                    app:layout_constraintEnd_toStartOf="@id/rl_top1"
+                    app:layout_constraintTop_toTopOf="@id/rl_top1"
+                    tools:visibility="visible">
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@+id/img_top2"
+                        android:layout_width="@dimen/dp_81"
+                        android:layout_height="@dimen/dp_81"
+                        android:layout_marginTop="@dimen/dp_16"
+                        android:adjustViewBounds="true"
+                        android:scaleType="centerCrop"
+                        android:src="@color/color_C2C2C2"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:riv_border_color="#CBE9FF"
+                        app:riv_border_width="@dimen/dp_2"
+                        app:riv_oval="true" />
+
+
+                    <ImageView
+                        android:layout_width="@dimen/dp_33"
+                        android:layout_height="@dimen/dp_30"
+                        android:background="@mipmap/ic_top_2"
+                        app:layout_constraintEnd_toEndOf="@id/img_top2"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/tv_name2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:text="虚位以待"
+                        android:textColor="@color/future_text_primary"
+                        android:textSize="@dimen/sp_16"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/img_top2"
+                        tools:text="李*明" />
+
+
+                    <TextView
+                        android:id="@+id/tv_lv2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dp_3"
+                        android:layout_marginTop="@dimen/dp_4"
+                        android:layout_marginBottom="@dimen/dp_2"
+                        android:background="@drawable/bg_round_7_e0a745"
+                        android:paddingStart="@dimen/dp_21"
+                        android:paddingEnd="@dimen/dp_6"
+                        android:text="1"
+                        android:textColor="#C67F08"
+                        android:textSize="@dimen/sp_11"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="@id/ll_rose2"
+                        app:layout_constraintStart_toStartOf="@id/ll_rose2"
+                        app:layout_constraintTop_toTopOf="@id/ll_rose2" />
+
+                    <LinearLayout
+                        android:id="@+id/ll_rose2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="invisible"
+                        app:layout_constraintEnd_toEndOf="@id/tv_name2"
+                        app:layout_constraintStart_toStartOf="@id/tv_name2"
+                        app:layout_constraintTop_toBottomOf="@id/tv_name2">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:src="@mipmap/icon_rose" />
+
+                        <TextView
+                            android:id="@+id/tv_rose_2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="@dimen/sp_12" />
+
+                    </LinearLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/rl_top3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginStart="@dimen/dp_25"
+                    android:layout_marginTop="@dimen/dp_34"
+                    android:layout_toEndOf="@id/rl_top1"
+                    app:layout_constraintStart_toEndOf="@id/rl_top1"
+                    app:layout_constraintTop_toTopOf="@id/rl_top1"
+                    tools:visibility="visible">
+
+                    <ImageView
+                        android:id="@+id/iv_head_pendant"
+                        android:layout_width="@dimen/dp_81"
+                        android:layout_height="@dimen/dp_81"
+                        android:layout_marginTop="@dimen/dp_13"
+                        android:src="@mipmap/icon_head_pendant"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@+id/img_top3"
+                        android:layout_width="@dimen/dp_79"
+                        android:layout_height="@dimen/dp_79"
+                        android:adjustViewBounds="true"
+                        android:scaleType="centerCrop"
+                        android:src="@color/color_C2C2C2"
+                        app:layout_constraintBottom_toBottomOf="@id/iv_head_pendant"
+                        app:layout_constraintEnd_toEndOf="@id/iv_head_pendant"
+                        app:layout_constraintStart_toStartOf="@id/iv_head_pendant"
+                        app:layout_constraintTop_toTopOf="@id/iv_head_pendant"
+                        app:riv_oval="true" />
+
+
+                    <ImageView
+                        android:layout_width="@dimen/dp_33"
+                        android:layout_height="@dimen/dp_28"
+                        android:background="@mipmap/ic_top_3"
+                        app:layout_constraintEnd_toEndOf="@id/img_top3"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+
+                    <TextView
+                        android:id="@+id/tv_name3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:text="虚位以待"
+                        android:textColor="@color/future_text_primary"
+                        android:textSize="@dimen/sp_16"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/img_top3"
+                        tools:text="李*明" />
+
+                    <TextView
+                        android:id="@+id/tv_lv3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dp_3"
+                        android:layout_marginTop="@dimen/dp_4"
+                        android:layout_marginBottom="@dimen/dp_2"
+                        android:background="@drawable/bg_round_7_e0a745"
+                        android:paddingStart="@dimen/dp_21"
+                        android:paddingEnd="@dimen/dp_6"
+                        android:text="1"
+                        android:textColor="#C67F08"
+                        android:textSize="@dimen/sp_11"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="@id/ll_rose3"
+                        app:layout_constraintStart_toStartOf="@id/ll_rose3"
+                        app:layout_constraintTop_toTopOf="@id/ll_rose3" />
+
+
+                    <LinearLayout
+                        android:id="@+id/ll_rose3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:visibility="invisible"
+                        app:layout_constraintEnd_toEndOf="@id/tv_name3"
+                        app:layout_constraintStart_toStartOf="@id/tv_name3"
+                        app:layout_constraintTop_toBottomOf="@id/tv_name3">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:adjustViewBounds="true"
+                            android:src="@mipmap/icon_rose" />
+
+                        <TextView
+                            android:id="@+id/tv_rose_3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="@dimen/sp_12" />
+                    </LinearLayout>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/rl_top2"
+                    tools:itemCount="5"
+                    tools:listitem="@layout/item_user_leader" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <com.scwang.smartrefresh.layout.footer.ClassicsFooter
+                android:layout_width="match_parent"
+                app:srlAccentColor="@color/white"
+                android:layout_height="wrap_content" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.allen.library.shape.ShapeConstraintLayout>
+</layout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  签约按钮文字颜色。
+  按钮禁用态背景是 space_surface(#8C12221A, 深色半透明)，原来文字仍是 #06120C 近黑色，
+  深字配深底几乎看不见，倒计时"我要签约(7s)"就像消失了。
+  这里按状态区分：启用态用深色配浅绿渐变底，禁用态用浅色配深色底。
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="#06120C" android:state_enabled="true" />
+    <item android:color="#B8D4C6" android:state_enabled="false" />
+</selector>

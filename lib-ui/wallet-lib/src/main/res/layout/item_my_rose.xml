@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="data"
+            type="com.benben.bean.RechargeMenuBean" />
+    </data>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:id="@+id/llItem"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@+id/iv_image"
+                app:riv_oval="true"
+                android:layout_width="@dimen/dp_48"
+                app:imageUrl="@{data.img}"
+                android:layout_height="@dimen/dp_48"
+                android:layout_marginVertical="@dimen/dp_16"
+                android:layout_marginLeft="@dimen/dp_16"
+                android:scaleType="centerCrop" />
+
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_10"
+                android:src="@mipmap/icon_rose" />
+
+            <TextView
+                android:id="@+id/tv_rose_money"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/space_0.5"
+                android:layout_weight="1"
+                android:text='@{data.price??""}'
+                android:textColor="@color/future_text_primary"
+                android:textSize="14sp"
+                tools:text="75" />
+
+            <TextView
+                android:id="@+id/tv_recharge_money"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/dp_8"
+                android:text='@{data.money??""}'
+                android:textColor="@color/future_text_primary"
+                android:textSize="14sp"
+                tools:text="¥ 50.00" />
+
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:id="@+id/ivChose"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/dp_16"
+                android:background="@mipmap/ic_check_no" />
+
+
+        </LinearLayout>
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_0.5"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:background="@color/future_stroke" />
+
+
+    </LinearLayout>
+</layout>

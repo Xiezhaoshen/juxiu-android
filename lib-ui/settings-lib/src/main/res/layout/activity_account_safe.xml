@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleText="@string/setting_account_and_security" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/rl_modify_pwd"
+                style="@style/CustomMineTextViewNoBold"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="@string/setting_change_login_password"
+                 />
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/rl_modify_pay_pwd"
+                style="@style/CustomMineTextViewNoBold"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:paddingHorizontal="@dimen/dp_16"
+                android:visibility="gone"
+                app:ctv_left="@string/setting_change_withdraw_payment_password"
+
+                 />
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/rl_modify_phone"
+                style="@style/CustomMineTextViewNoBold"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="@string/setting_modify_binding_mobile_phone_number"
+                
+
+                />
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/rl_modify_email"
+                style="@style/CustomMineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:paddingHorizontal="@dimen/dp_16"
+                android:visibility="gone"
+                app:ctv_left="@string/setting_modify_binding_mobile_email"
+                 />
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/rl_wx"
+                style="@style/CustomMineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55"
+                android:layout_marginTop="@dimen/dp_10"
+                android:paddingHorizontal="@dimen/dp_16"
+                android:visibility="gone"
+                app:ctv_left="@string/wx_binding"
+                
+
+                app:ctv_right="@string/no_binding" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+</layout>

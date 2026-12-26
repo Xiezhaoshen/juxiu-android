@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="authenticationBean"
+            type="com.benben.frame.user.bean.AuthenticationBean" />
+
+        <variable
+            name="enabled"
+            type="java.lang.Boolean" />
+        <variable
+            name="defaultImage"
+            type="int" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/future_surface">
+
+        <com.benben.widget.ToolBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleSize="@dimen/sp_18"
+            app:setTitleText="实名认证" />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/dp_16"
+                android:paddingEnd="@dimen/dp_16"
+                android:paddingBottom="@dimen/dp_16">
+
+
+
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/img_ral_cert_success"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_44"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="已实名"
+                    android:textColor="#ff000000"
+                    android:textSize="16sp"
+                    android:gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_20"
+                    />
+
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_marginHorizontal="@dimen/dp_50"
+                    android:layout_marginTop="@dimen/dp_80"
+                    >
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        >
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="真实姓名"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            />
+
+
+                        <TextView
+                            android:id="@+id/tv_name"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            tools:text="蔡菜菜"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="right"
+                            />
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="@dimen/dp_16"
+                        >
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="手机号码"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            />
+
+
+                        <TextView
+                            android:id="@+id/tv_phone"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            tools:text="蔡菜菜"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="right"
+                            />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="@dimen/dp_16"
+                        >
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="身份证号码"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            />
+
+
+                        <TextView
+                            android:id="@+id/tv_id_card"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            tools:text="蔡菜菜"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="right"
+                            />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+
+    </LinearLayout>
+</layout>

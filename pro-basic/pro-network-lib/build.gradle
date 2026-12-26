@@ -1,0 +1,79 @@
+apply plugin: 'com.android.library'
+android {
+
+    namespace 'com.benben.network'
+    compileSdkVersion rootProject.ext.android.compileSdkVersion
+    buildToolsVersion rootProject.ext.android.buildToolsVersion
+
+
+    defaultConfig {
+        minSdkVersion rootProject.ext.android.minSdkVersion
+        targetSdkVersion rootProject.ext.android.targetSdkVersion
+
+        buildConfigField("String", "TOKEN_KEY", '"' + tokenKey + '"')
+
+        buildConfigField("String", "HOST", '"' + host + '"')
+        buildConfigField("String", "HOST_TEST", '"' + host_test + '"')
+        buildConfigField("String", "PHONE_LOGIN_ONE_KEY", '"' + phoneLoginOneKey + '"')
+        buildConfigField("String", "PATH", '"' + host_path + '"')
+        buildConfigField("String", "HTTP_CODE_KEY", '"' + rootProject.ext.httpConfig.httpErrorCode + '"')
+        buildConfigField("String", "HTTP_MSG_KEY", '"' + rootProject.ext.httpConfig.httpErrorMsg + '"')
+        buildConfigField("String", "HTTP_CODE_SUCCESS", '"' + rootProject.ext.httpConfig.httpSuccessCode+'"' )
+        buildConfigField("String", "HTTP_CODE_EXPIRE",  '"' +rootProject.ext.httpConfig.httpExpireCode+'"' )
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = [AROUTER_MODULE_NAME: project.getName()]
+            }
+        }
+    }
+
+
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    dataBinding {
+        enabled true
+    }
+}
+
+dependencies {
+
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+
+    implementation('androidx.appcompat:appcompat:1.6.1')
+    //网络框架
+    //网络请求
+    api 'com.yanzhenjie.nohttp:nohttp:1.1.11'
+    api 'com.yanzhenjie.nohttp:okhttp:1.1.11'
+    api project(path: ':pro-basic:pro-common-lib')
+
+
+    api 'com.squareup.retrofit2:retrofit:2.9.0'
+    //Retrofit的依赖包
+    api 'io.reactivex.rxjava2:rxjava:2.2.16'
+    //RxJava的依赖包
+    api 'io.reactivex.rxjava2:rxandroid:2.1.1'
+    //RxAndroid的依赖包
+    api 'com.jakewharton.retrofit:retrofit2-rxjava2-adapter:1.0.0'
+    //Retrofit 支持RxJava的支持库
+    api 'com.jakewharton.rxrelay2:rxrelay:2.0.0'
+    //引入J神的rxrelay2，用于RxBug出现异常仍然可以处理
+    api 'com.squareup.retrofit2:converter-gson:2.9.0'
+    //自动将服务器返回的数据以及我们传给一个JavaBean 实体,转换成json
+    api 'com.squareup.retrofit2:adapter-rxjava2:2.9.0'
+    /*RxJava网络请求 生命周期管理*/
+    api 'com.uber.autodispose:autodispose-android-archcomponents:1.4.0'
+    api 'com.uber.autodispose:autodispose-android-archcomponents-ktx:1.2.0'
+}
+
+
+
+

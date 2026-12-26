@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/shape_white_top12">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="倒计时"
+                android:textColor="@color/future_text_primary"
+                android:textSize="18sp"
+                android:gravity="center_horizontal"
+                android:layout_centerVertical="true"
+                android:layout_centerInParent="true"
+                android:textStyle="bold"
+
+                />
+            <ImageView
+                android:id="@+id/iv_close"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/ic_back_white"
+                android:padding="@dimen/dp_16"
+                android:layout_marginTop="@dimen/dp_8"/>
+        </RelativeLayout>
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_0.5"
+            android:background="@color/future_stroke"/>
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_0.5"
+            android:background="@color/future_stroke"/>
+
+
+        <com.github.gzuliyujiang.wheelview.widget.WheelView
+            android:id="@+id/province"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_154"
+            app:wheel_visibleItemCount="3"
+            app:wheel_itemTextColor="@color/future_text_secondary"
+            app:wheel_indicatorEnabled="false"
+            app:wheel_itemTextColorSelected="@color/main_color"
+            app:wheel_itemTextBoldSelected="true"
+            app:wheel_itemTextSize="@dimen/sp_14"
+            app:wheel_itemTextSizeSelected="@dimen/sp_16"
+            />
+
+    </LinearLayout>
+</layout>

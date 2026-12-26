@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:elevation="0dp"
+        app:cardCornerRadius="8dp"
+        app:cardBackgroundColor="@color/color_1B1B1B"
+        app:cardElevation="4dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingRight="@dimen/dp_16">
+
+
+            <!-- 头像 -->
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@+id/ivAnchorAvatar"
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:layout_marginTop="@dimen/dp_16"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:riv_border_color="#F2453F"
+                app:riv_border_width="@dimen/dp_1"
+                app:riv_oval="true"
+                tools:src="@tools:sample/avatars"
+                android:layout_marginStart="@dimen/dp_16"/>
+
+            <!-- 直播状态标签 -->
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/tvLiveStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_18"
+                android:layout_marginTop="-10dp"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/dp_6"
+                android:text="语聊中"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_10"
+                app:layout_constraintEnd_toEndOf="@+id/ivAnchorAvatar"
+                app:layout_constraintStart_toStartOf="@+id/ivAnchorAvatar"
+                app:layout_constraintTop_toBottomOf="@id/ivAnchorAvatar"
+                app:shapeCornersRadius="@dimen/dp_12"
+                app:shapeGradientEndColor="#B961F1"
+                app:shapeGradientStartColor="#242CC4"
+                android:visibility="gone"/>
+
+            <!-- 主播名称 -->
+            <TextView
+                android:id="@+id/tvAnchorName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_14"
+                android:textStyle="bold"
+                app:layout_constraintStart_toEndOf="@id/ivAnchorAvatar"
+                app:layout_constraintTop_toTopOf="@id/ivAnchorAvatar"
+                tools:text="人生如梦" />
+            <ImageView
+                android:id="@+id/iv_sex"
+                android:layout_width="@dimen/dp_16"
+                android:layout_height="@dimen/dp_16"
+                android:layout_marginStart="@dimen/dp_8"
+                app:layout_constraintBottom_toBottomOf="@id/tvAnchorName"
+                app:layout_constraintStart_toEndOf="@id/tvAnchorName"
+                app:layout_constraintTop_toTopOf="@id/tvAnchorName"
+                tools:src="@mipmap/ic_sex_woman" />
+
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/tv_family_owner"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_16"
+                android:paddingHorizontal="@dimen/dp_9"
+                android:text="会长"
+                android:textColor="@color/color_063A52"
+                android:textSize="11sp"
+                app:layout_constraintBottom_toBottomOf="@id/tvAnchorName"
+                app:layout_constraintStart_toEndOf="@id/iv_sex"
+                app:layout_constraintTop_toTopOf="@id/tvAnchorName"
+                app:shapeCornersRadius="28dp"
+                android:visibility="gone"
+                tools:visibility="visible"
+                android:layout_marginLeft="@dimen/dp_8"/>
+            <!-- 发星币按钮 -->
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/btnSendCoins"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_23"
+                android:layout_marginTop="@dimen/dp_5"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:text="发星币"
+                android:textColor="#B961F1"
+                android:textSize="@dimen/sp_12"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/ivAnchorAvatar"
+                app:shapeCornersRadius="@dimen/dp_12"
+                app:shapeGradientEndColor="#33B961F1"
+                app:shapeGradientStartColor="#33B961F1"
+                android:visibility="gone"/>
+
+
+            <ImageView
+                android:id="@+id/iv_more"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/img_dynamic_more"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:paddingVertical="@dimen/dp_3"
+                app:layout_constraintTop_toTopOf="@id/ivAnchorAvatar"/>
+
+            <!-- ID信息容器 -->
+            <com.benben.widget.UserDetailsLabelView
+                android:id="@+id/user_details_label_view"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginEnd="@dimen/dp_20"
+                app:layout_constraintBottom_toBottomOf="@id/ivAnchorAvatar"
+                app:layout_constraintEnd_toStartOf="@id/iv_more"
+                app:layout_constraintStart_toStartOf="@id/tvAnchorName"
+                app:layout_constraintTop_toBottomOf="@id/tvAnchorName"
+                android:layout_marginTop="@dimen/dp_6"/>
+
+            <!-- 统计信息：固定两行两列，避免不同字数造成错位 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_16"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="@dimen/dp_16"
+                android:layout_marginBottom="@dimen/sp_12"
+                android:background="@drawable/shape_363636_8radius"
+                android:orientation="vertical"
+                android:paddingVertical="@dimen/dp_16"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ivAnchorAvatar">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_gold_num"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_12"
+                            android:textStyle="bold"
+                            tools:text="10265星币" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="本月流水"
+                            android:textColor="@color/color_FFFFFF_70"
+                            android:textSize="@dimen/sp_11" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_time_num"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_12"
+                            android:textStyle="bold"
+                            tools:text="73分钟" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="本月开播时长"
+                            android:textColor="@color/color_FFFFFF_70"
+                            android:textSize="@dimen/sp_11" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dp_18"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_all_gold_num"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_12"
+                            android:textStyle="bold"
+                            tools:text="78989星钻" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="累计收益"
+                            android:textColor="@color/color_FFFFFF_70"
+                            android:textSize="@dimen/sp_11" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_withdraw_gold"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_12"
+                            android:textStyle="bold"
+                            tools:text="10265星钻" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="累计提现"
+                            android:textColor="@color/color_FFFFFF_70"
+                            android:textSize="@dimen/sp_11" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+</RelativeLayout>

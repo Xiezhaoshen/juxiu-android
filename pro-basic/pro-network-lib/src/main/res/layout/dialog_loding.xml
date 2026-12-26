@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:gravity="center"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="vertical"
+    android:padding="@dimen/dp_10">
+
+    <com.allen.library.shape.ShapeLinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="@dimen/dp_10"
+        app:shapeCornersRadius="@dimen/dp_10"
+        app:shapeSolidColor="@color/color_pop_default_bg">
+
+        <com.benben.network.noHttp.LoadingView
+            android:id="@+id/iv_loading"
+            android:layout_width="@dimen/space_36"
+            android:layout_height="@dimen/space_36"
+            android:background="@drawable/icon_loading_animation"
+            android:visibility="visible" />
+
+        <TextView
+            android:id="@+id/tv_loading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/dp_10"
+            android:text="数据加载中...."
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="@dimen/font_size_12"
+            android:visibility="visible" />
+    </com.allen.library.shape.ShapeLinearLayout>
+
+
+</LinearLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="about_us_company_name">公司名称：海南玄驹科技有限公司</string>
+    <string name="about_us_app_name">App名称：%1$s</string>
+    <string name="about_us_icp">APP备案编号：琼ICP备2026008768号-4A</string>
+    <string name="about_us_beian_query">查询链接：https://beian.miit.gov.cn/</string>
+    <string name="about_us_beian_url">https://beian.miit.gov.cn/</string>
+    <string name="about_us_copyright">copyright©%1$s %2$s\nAll Rights Reserved</string>
+</resources>

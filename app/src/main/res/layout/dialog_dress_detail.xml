@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.allen.library.shape.ShapeConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="@dimen/dp_16"
+        app:shapeCornersTopLeftRadius="20dp"
+        app:shapeCornersTopRightRadius="20dp"
+        app:shapeSolidColor="@color/color_1B1B1B">
+
+        <TextView
+            android:id="@+id/tv_share_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="赠送好友"
+            android:textColor="@color/color_212121"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold"
+            android:visibility="invisible"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/dp_15"
+            android:src="@mipmap/icon_pop_close2"
+            app:layout_constraintBottom_toBottomOf="@id/tv_share_title"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tv_share_title" />
+
+        <RelativeLayout
+            android:id="@+id/rl_share_user"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_15"
+            android:layout_marginTop="@dimen/dp_13"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_share_title"
+            tools:visibility="visible">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:text="赠送给："
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_12" />
+
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@+id/iv_share_avatar"
+                android:layout_width="@dimen/dp_28"
+                android:layout_height="@dimen/dp_28"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/dp_8"
+                android:layout_toStartOf="@id/tv_share_name"
+                android:scaleType="centerCrop"
+                android:src="@mipmap/ava_default"
+                app:riv_border_color="@color/main_color"
+                app:riv_border_width="@dimen/dp_1"
+                app:riv_oval="true" />
+
+            <TextView
+                android:id="@+id/tv_share_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:text="测试用户"
+                android:textColor="@color/future_text_secondary"
+                android:textSize="@dimen/sp_12" />
+        </RelativeLayout>
+
+        <ImageView
+            android:id="@+id/iv_gift_cover"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_138"
+            android:layout_marginHorizontal="@dimen/dp_15"
+            android:layout_marginTop="@dimen/dp_12"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rl_share_user" />
+
+        <com.benben.widget.effect.EffectSingView
+            android:id="@+id/iv_gift"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_138"
+            android:layout_marginHorizontal="@dimen/dp_15"
+            android:layout_marginTop="@dimen/dp_12"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rl_share_user" />
+
+        <com.benben.room.widget.DressBubblePreviewView
+            android:id="@+id/bubble_preview"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_138"
+            android:layout_marginHorizontal="@dimen/dp_15"
+            android:layout_marginTop="@dimen/dp_12"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rl_share_user"
+            tools:visibility="visible" />
+
+        <androidx.constraintlayout.widget.Barrier
+            android:id="@+id/barrier_dress_preview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:barrierDirection="bottom"
+            app:constraint_referenced_ids="iv_gift_cover,iv_gift,bubble_preview" />
+
+        <TextView
+            android:id="@+id/tv_gift_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_16"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/barrier_dress_preview"
+            tools:text="神秘人" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginTop="@dimen/dp_12"
+            android:layout_marginBottom="@dimen/dp_14"
+            android:overScrollMode="never"
+            app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_gift_name"
+            app:spanCount="3"
+            tools:listitem="@layout/item_pay_dress" />
+
+        <TextView
+            android:id="@+id/tv_pay_tips"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_12"
+            android:text="购买的装扮可在「我的装扮」中查看"
+            android:textColor="@color/future_text_secondary"
+            android:textSize="@dimen/font_size_10"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/recyclerView"
+            tools:visibility="visible" />
+
+        <LinearLayout
+            android:id="@+id/ll_pay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_24"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_pay_tips">
+
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/tv_share_dress"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp_44"
+                android:layout_marginEnd="@dimen/dp_16"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:paddingVertical="@dimen/dp_11"
+                android:text="赠送好友"
+                android:textColor="@color/color_063A52"
+                android:textSize="@dimen/sp_16"
+                android:textStyle="bold"
+                app:shapeCornersRadius="@dimen/dp_22"
+                app:shapeSolidColor="@color/color_FFF689"
+                app:shapeStrokeWidth="@dimen/dp_half" />
+
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/tv_dress_pay"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp_44"
+                android:layout_weight="3"
+                android:gravity="center"
+                android:paddingVertical="@dimen/dp_11"
+                android:text="立即购买"
+                android:textColor="@color/color_063A52"
+                android:textSize="@dimen/sp_16"
+                android:textStyle="bold"
+                app:shapeCornersRadius="@dimen/dp_22"
+                app:shapeGradientEndColor="@color/main_end_color"
+                app:shapeGradientStartColor="@color/main_color"
+                app:shapeSolidColor="@color/color_FFFFFF" />
+
+        </LinearLayout>
+    </com.allen.library.shape.ShapeConstraintLayout>
+</layout>

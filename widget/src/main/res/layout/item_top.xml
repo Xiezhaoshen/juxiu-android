@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/cl"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+<TextView
+    android:id="@+id/content"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/space_0"
+    tools:text="@string/app_name"
+    app:layout_constraintHeight_default="wrap"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintBottom_toBottomOf="parent"/>
+    <ImageView
+        android:id="@+id/v_line"
+        android:layout_width="@dimen/space_0"
+        android:layout_height="@dimen/space_2"
+        android:background="@color/future_surface"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+    <TextView
+        android:id="@+id/tv_number"
+        android:layout_width="@dimen/dp_7"
+        android:layout_height="@dimen/dp_7"
+        android:visibility="gone"
+        tools:visibility="visible"
+        android:background="@drawable/shape_red_dian"
+        app:layout_constraintTop_toTopOf="@id/content"
+        app:layout_constraintEnd_toEndOf="@id/content"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

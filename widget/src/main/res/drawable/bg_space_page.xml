@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    深空星轨 · 页面底（二级页用）
+    纯深空黑 + 星点纹理
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 1. 底色：纯深空黑 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/space_bg" />
+        </shape>
+    </item>
+
+    <!-- 2. 星点纹理 -->
+    <item>
+        <bitmap
+            android:gravity="fill"
+            android:src="@drawable/bg_space_stars" />
+    </item>
+
+</layer-list>

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/future_surface">
+
+        <com.benben.basecommon.widget.StatusBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/future_surface"/>
+
+
+
+        <!-- 顶部标题栏 -->
+        <RelativeLayout
+            android:id="@+id/header_layout"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@color/future_surface">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackground"
+                android:src="@mipmap/ic_back_white"/>
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="地区"
+                android:textSize="18sp"
+                android:textColor="@color/future_text_primary"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/btn_add"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:padding="12dp"
+                android:text="+ 新增"
+                android:textColor="#FF4081"
+                android:textSize="@dimen/sp_16"/>
+        </RelativeLayout>
+
+        <!-- 搜索框 -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            android:paddingRight="15dp">
+
+
+            <LinearLayout
+                android:id="@+id/ll_search"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_fa_18radius"
+                android:gravity="center_vertical"
+                android:layout_marginHorizontal="@dimen/dp_15"
+                android:layout_centerVertical="true"
+                android:layout_toLeftOf="@+id/tv_cancel">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/img_home_search"
+                    android:layout_marginLeft="@dimen/dp_16"/>
+
+
+                <EditText
+                    android:id="@+id/et_search"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="搜索"
+                    android:textColorHint="#ff999999"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="14sp"
+                    android:paddingVertical="@dimen/dp_8"
+                    android:layout_marginLeft="@dimen/dp_8"
+                    android:background="@color/transparent"
+                    android:imeOptions="actionSearch"
+                    android:singleLine="true"
+                    />
+
+
+                <ImageView
+                    android:id="@+id/iv_clear"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:src="@mipmap/img_search_clear"
+                    android:paddingHorizontal="@dimen/dp_12"
+                    android:visibility="gone"
+                    />
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/tv_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="取消"
+                android:textColor="@color/future_text_primary"
+                android:textSize="16sp"
+                android:layout_alignParentEnd="true"
+                android:paddingHorizontal="@dimen/dp_15"
+                android:gravity="center_vertical"
+
+                />
+        </RelativeLayout>
+
+        <!-- 医院列表 -->
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout
+            android:id="@+id/srl_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.scwang.smartrefresh.layout.header.ClassicsHeader
+                android:layout_width="match_parent"
+                app:srlAccentColor="@color/white"
+                android:layout_height="wrap_content"/>
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="@dimen/dp_16"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    tools:listitem="@layout/item_region"/>
+
+                <include
+                    android:id="@+id/noData"
+                    layout="@layout/layout_information_view_no_data"
+                    android:visibility="gone" />
+            </RelativeLayout>
+
+            <com.scwang.smartrefresh.layout.footer.ClassicsFooter
+                android:layout_width="match_parent"
+                app:srlAccentColor="@color/white"
+                android:layout_height="wrap_content"/>
+
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+
+
+    </LinearLayout>
+</layout>

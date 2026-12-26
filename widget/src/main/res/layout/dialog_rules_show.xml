@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black_40">
+<LinearLayout
+    android:id="@+id/ll"
+    android:layout_width="@dimen/dp_0"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:minHeight="@dimen/dp_183"
+    android:maxHeight="@dimen/dp_326"
+    android:layout_marginHorizontal="@dimen/dp_42"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintBottom_toBottomOf="parent"
+    android:background="@drawable/shape_dialog_8radius">
+    <TextView
+        android:id="@+id/titles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/dp_20"
+        android:textSize="@dimen/font_size_18"
+        android:textColor="@color/dialog_title"
+        android:text="提示"/>
+
+    <TextView
+        android:id="@+id/tv_contents"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0"
+        android:layout_marginHorizontal="@dimen/dp_12"
+        android:layout_marginTop="@dimen/dp_16"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:layout_weight="1"
+        android:textColor="@color/dialog_content"
+        tools:text="这里是举报的详细规则介绍，具体内容由后台编辑
+        上传举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则介绍举报的详细规则"
+        android:textSize="@dimen/font_size_14" />
+</LinearLayout>
+    <ImageView
+        android:id="@+id/iv_closes"
+        android:layout_width="@dimen/dp_28"
+        android:layout_height="@dimen/dp_28"
+        android:src="@mipmap/ic_dialog_close_c"
+        android:layout_margin="@dimen/dp_16"
+        app:layout_constraintTop_toBottomOf="@id/ll"
+        app:layout_constraintEnd_toEndOf="@id/ll"
+        app:layout_constraintStart_toStartOf="@id/ll"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

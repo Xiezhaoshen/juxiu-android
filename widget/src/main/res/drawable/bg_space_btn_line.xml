@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 次按钮：描边 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/space_surface" />
+    <stroke
+        android:width="0.5dp"
+        android:color="@color/space_accent_30" />
+    <corners android:radius="23dp" />
+</shape>

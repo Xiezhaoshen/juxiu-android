@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/future_surface"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setBarColor="@color/white"
+            app:setBgColor="@color/white"
+            app:setTitleText="账号绑定" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/future_surface"
+            android:orientation="vertical">
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/tv_ali"
+                style="@style/CustomMineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_68"
+                android:background="@color/future_surface"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="绑定支付宝"
+                app:ctv_left_color="@color/future_text_primary"
+                app:ctv_left_icon="@mipmap/ic_alipay"
+                app:ctv_left_is_bold="false"
+                app:ctv_next_icon="@mipmap/ic_right_gray"
+                app:ctv_right="@string/no_binding"
+                app:ctv_right_color="@color/future_text_secondary"/>
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/tv_wx"
+                style="@style/CustomMineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_68"
+                android:background="@color/future_surface"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="绑定微信"
+                app:ctv_left_color="@color/future_text_primary"
+                app:ctv_left_icon="@mipmap/ic_wx"
+                app:ctv_left_is_bold="false"
+                app:ctv_next_icon="@mipmap/ic_right_gray"
+                app:ctv_right="@string/no_binding"
+                app:ctv_right_color="@color/future_text_secondary"/>
+
+
+
+            <com.benben.widget.CustomMineTextView
+                android:id="@+id/tv_bank"
+                style="@style/CustomMineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_68"
+                android:background="@color/future_surface"
+                android:paddingHorizontal="@dimen/dp_16"
+                app:ctv_left="@string/bank_card"
+                app:ctv_left_color="@color/future_text_primary"
+                app:ctv_left_icon="@mipmap/ic_bank"
+                app:ctv_left_is_bold="false"
+                app:ctv_next_icon="@mipmap/ic_right_gray"
+                app:ctv_right="@string/no_binding"
+                app:ctv_right_color="@color/future_text_secondary"/>
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+</layout>

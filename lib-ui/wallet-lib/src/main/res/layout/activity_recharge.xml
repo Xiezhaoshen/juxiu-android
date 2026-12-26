@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_space_page">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:setTitleSize="@dimen/font_size_18"
+            app:setTitleText="星币充值" />
+
+        <TextView
+            android:id="@+id/tv_charge_tips"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/color_FFBF6D_50"
+            android:ellipsize="marquee"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:gravity="center"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:paddingVertical="2dp"
+            android:scrollHorizontally="true"
+            android:singleLine="true"
+            android:text="@string/change_tips"
+            android:textColor="@color/color_CF2121"
+            android:textSize="10sp"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bar" />
+
+        <LinearLayout
+            android:id="@+id/ll_rose_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_15"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingVertical="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_charge_tips">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@mipmap/ic_gold" />
+
+            <TextView
+                android:id="@+id/tvBalance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:textColor="@color/space_text_primary"
+                android:textSize="14sp"
+                tools:text="星币余额：2000" />
+
+        </LinearLayout>
+
+        <!--        <com.allen.library.shape.ShapeLinearLayout-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:layout_marginTop="@dimen/dp_16"-->
+        <!--            android:orientation="vertical"-->
+        <!--            android:paddingHorizontal="@dimen/dp_15"-->
+        <!--            android:paddingVertical="@dimen/dp_20"-->
+        <!--            app:layout_constraintEnd_toEndOf="parent"-->
+        <!--            app:layout_constraintStart_toStartOf="parent"-->
+        <!--            app:layout_constraintTop_toBottomOf="@id/ll_rose_info"-->
+        <!--            app:shapeCornersTopLeftRadius="@dimen/dp_16"-->
+        <!--            app:shapeCornersTopRightRadius="@dimen/dp_16"-->
+        <!--            app:shapeSolidColor="@color/color_FFFFFF">-->
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="0dp"
+            android:layout_height="300dp"
+            android:layout_marginHorizontal="16dp"
+            app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ll_rose_info"
+            app:spanCount="3"
+            tools:itemCount="9"
+            tools:listitem="@layout/item_exchange_rose" />
+        <!--        </com.allen.library.shape.ShapeLinearLayout>-->
+        <LinearLayout
+            android:id="@+id/ll_exchange_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/color_1B1B1B"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingBottom="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/recyclerView">
+
+            <com.benben.widget.RegionNumberEditText
+                android:id="@+id/et_exchange_amount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:hint="自定输入星币"
+                android:inputType="number"
+                android:paddingVertical="16dp"
+                android:textColor="@color/space_text_secondary"
+                android:textColorHint="@color/color_FFFFFF_30"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv_exchange_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/space_text_primary"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:text="星币 ="
+                    android:textColor="@color/color_FFFFFF_50"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tv_exchange_money"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:text="0"
+                    android:textColor="@color/space_text_primary"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="元"
+                    android:textColor="@color/color_FFFFFF_50"
+                    android:textSize="16sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_agree"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="@dimen/dp_16"
+            android:paddingHorizontal="@dimen/dp_46"
+            app:layout_constraintBottom_toTopOf="@id/tv_exchange">
+
+            <ImageView
+                android:id="@+id/iv_agree"
+                android:layout_width="@dimen/dp_16"
+                android:layout_height="@dimen/dp_16"
+                android:src="@mipmap/ic_check_no" />
+
+            <TextView
+                android:id="@+id/tv_agree"
+                style="@style/textTitle2_12"
+                android:layout_marginStart="@dimen/dp_8"
+                android:gravity="center"
+                android:text="同意《充值服务协议》，充值星币仅限社交APP使用遇到充值问题？在线客服>"
+                android:textColor="@color/space_text_secondary" />
+
+        </LinearLayout>
+
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/tv_exchange"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginBottom="@dimen/dp_24"
+            android:gravity="center"
+            android:text="立即充值"
+            android:textColor="@color/color_063A52"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:shapeCornersRadius="@dimen/dp_22"
+            app:shapeGradientEndColor="@color/main_end_color"
+            app:shapeGradientStartColor="@color/space_accent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

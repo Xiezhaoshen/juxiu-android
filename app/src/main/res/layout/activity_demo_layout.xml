@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/future_surface"
+        android:orientation="vertical">
+
+
+        <com.benben.basecommon.widget.StatusBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/but_get"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_48"
+            android:background="#FF0"
+            android:text="请求GET接口" />
+
+        <com.benben.widget.edittext.SearchEditText
+            android:id="@+id/edDemo"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_60" />
+
+        <com.benben.widget.edittext.SearchEditText
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_60"
+            app:seEditLeftPadding="@dimen/dp_12"
+            app:seIconGravity="left_margin" />
+
+        <com.benben.widget.edittext.SearchEditText
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_60"
+            app:seEditLeftPadding="@dimen/dp_12"
+            app:seIconGravity="right_margin"
+            app:seIsShowClearIcon="true"
+            app:seSearchGravity="left_gravity"
+            app:seSearchLeftRightPadding="@dimen/dp_12"
+            app:seSearchRadius="@dimen/dp_30"
+            app:seSearchStrokeColor="#F00"
+            app:seSearchStrokeWidth="@dimen/dp_2"
+            app:seSearchTextString="@string/next"
+            app:seSearchTopBotPadding="@dimen/dp_4" />
+
+        <com.benben.widget.edittext.SearchEditText
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            app:seEditHeight="@dimen/dp_34"
+            app:seEditLeftPadding="@dimen/dp_12"
+            app:seEditSolidColor="@color/color_EEEEEE"
+            app:seEditTextSize="@dimen/sp_16"
+            app:seIconGravity="left_margin"
+            app:seIconRightMargins="@dimen/dp_12"
+            app:seSearchGravity="no_search" />
+
+
+        <com.benben.widget.edittext.BigInputEdittext
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_12"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginEnd="@dimen/dp_12"
+            app:birEditHintString="问题描述的越详细，有助于我们更快的解决问题" />
+
+
+        <com.benben.widget.edittext.BigInputEdittext
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_12"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginEnd="@dimen/dp_12"
+            app:bieNumGravity="bottom_margin"
+            app:birEditHintString="问题描述的越详细，有助于我们更快的解决问题" />
+
+
+        <com.benben.widget.edittext.BigInputEdittext
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_12"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginEnd="@dimen/dp_12"
+            app:bieEditMinLines="1"
+            app:bieEditRadius="@dimen/dp_12"
+            app:bieEditSolidColor="#F9F9F9"
+            app:bieEditStrokeWidth="0dp"
+            app:bieNumGravity="right_margin"
+            app:birEditHintString="问题描述的越详细，有助于我们更快的解决问题" />
+
+    </LinearLayout>
+</layout>

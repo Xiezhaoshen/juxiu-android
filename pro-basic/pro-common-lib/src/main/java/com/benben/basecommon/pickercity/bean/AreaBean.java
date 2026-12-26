@@ -1,0 +1,31 @@
+package com.benben.basecommon.pickercity.bean;
+
+import com.contrarywind.interfaces.IPickerViewData;
+
+import java.io.Serializable;
+
+/**
+ * @Author : Ben
+ * @Time : On 2021/8/18 11:18
+ * @Description : ProvinceBean
+ */
+@Deprecated
+public class AreaBean implements Serializable, IPickerViewData {
+    public String id;
+    public String pid;
+    public String shortname;
+    public String name;
+    public String merger_name;
+    public int level;
+    public String pinyin;
+    public String code;
+    public String zip_code;
+    public String first;
+    public String lng;
+    public String lat;
+
+    @Override
+    public String getPickerViewText() {
+        return name;
+    }
+}

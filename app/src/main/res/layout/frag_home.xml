@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/future_surface">
+
+        <ImageView
+            android:layout_width="@dimen/dp_0"
+            android:layout_height="@dimen/dp_191"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_home_bg"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.benben.basecommon.widget.StatusBarView
+            android:id="@+id/bar"
+            android:layout_width="@dimen/dp_0"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@+id/tv_location"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_15"
+            android:layout_marginTop="@dimen/dp_12"
+            android:drawableLeft="@mipmap/img_location"
+            android:drawablePadding="@dimen/dp_4"
+            android:ellipsize="end"
+            android:maxEms="5"
+            android:singleLine="true"
+            android:text="获取定位"
+            android:textColor="@color/space_text_primary"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bar" />
+
+
+        <LinearLayout
+            android:id="@+id/ll_search"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:layout_marginRight="@dimen/dp_15"
+            android:background="@drawable/shape_white_18radius"
+            android:gravity="center_vertical"
+            app:layout_constraintBottom_toBottomOf="@id/tv_location"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/tv_location"
+            app:layout_constraintTop_toTopOf="@id/tv_location">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_16"
+                android:src="@mipmap/img_home_search" />
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_8"
+                android:paddingVertical="@dimen/dp_8"
+                android:text="请输入关键字搜索"
+                android:textColor="@color/space_text_secondary"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <androidx.coordinatorlayout.widget.CoordinatorLayout
+            android:id="@+id/coordinator"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/dp_15"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ll_search">
+
+            <com.google.android.material.appbar.AppBarLayout
+                android:id="@+id/abl_top"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/transparent"
+                android:fadingEdge="none"
+                android:orientation="vertical"
+                android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+                app:elevation="0px">
+
+                <com.benben.widget.XCollapsingToolbarLayout
+                    app:contentScrim="@android:color/transparent"
+                    app:statusBarScrim="@android:color/transparent"
+                    android:id="@+id/ctl_home_bar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:descendantFocusability="beforeDescendants"
+                    app:layout_scrollFlags="scroll|exitUntilCollapsed|snap">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="@dimen/dp_15"
+                                android:layout_marginRight="@dimen/dp_6"
+                                android:layout_weight="1">
+
+                                <ImageView
+                                    android:id="@+id/iv_video_match"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@mipmap/img_video_match"
+                                    app:layout_constraintStart_toStartOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                                <com.makeramen.roundedimageview.RoundedImageView
+                                    android:id="@+id/iv_video_women"
+                                    android:layout_width="@dimen/dp_30"
+                                    android:layout_height="@dimen/dp_30"
+                                    android:layout_marginRight="@dimen/dp_17"
+                                    android:src="@mipmap/img_video_match_women"
+                                    app:layout_constraintBottom_toBottomOf="@id/iv_video_match"
+                                    app:layout_constraintEnd_toEndOf="@id/iv_video_match"
+                                    app:layout_constraintTop_toTopOf="@id/iv_video_match"
+                                    app:riv_oval="true" />
+
+                                <com.makeramen.roundedimageview.RoundedImageView
+                                    android:id="@+id/iv_video_man"
+                                    android:layout_width="@dimen/dp_30"
+                                    android:layout_height="@dimen/dp_30"
+                                    android:src="@mipmap/img_video_man"
+                                    app:layout_constraintBottom_toBottomOf="@id/iv_video_women"
+                                    app:layout_constraintEnd_toStartOf="@id/iv_video_women"
+                                    app:layout_constraintStart_toStartOf="@id/iv_video_women"
+                                    app:layout_constraintTop_toTopOf="@id/iv_video_women"
+                                    app:riv_oval="true" />
+
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="@dimen/dp_6"
+                                android:layout_marginRight="@dimen/dp_15"
+                                android:layout_weight="1">
+
+                                <ImageView
+                                    android:id="@+id/iv_voice_match"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@mipmap/img_voice_match"
+                                    app:layout_constraintEnd_toEndOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+                                <com.makeramen.roundedimageview.RoundedImageView
+                                    android:id="@+id/iv_voice_women"
+                                    android:layout_width="@dimen/dp_30"
+                                    android:layout_height="@dimen/dp_30"
+                                    android:layout_marginRight="@dimen/dp_17"
+                                    android:src="@mipmap/img_video_match_women"
+                                    app:layout_constraintBottom_toBottomOf="@id/iv_voice_match"
+                                    app:layout_constraintEnd_toEndOf="@id/iv_voice_match"
+                                    app:layout_constraintTop_toTopOf="@id/iv_voice_match"
+                                    app:riv_oval="true" />
+
+                                <com.makeramen.roundedimageview.RoundedImageView
+                                    android:id="@+id/iv_voice_man"
+                                    android:layout_width="@dimen/dp_30"
+                                    android:layout_height="@dimen/dp_30"
+                                    android:src="@mipmap/img_video_man"
+                                    app:layout_constraintBottom_toBottomOf="@id/iv_voice_women"
+                                    app:layout_constraintEnd_toStartOf="@id/iv_voice_women"
+                                    app:layout_constraintStart_toStartOf="@id/iv_voice_women"
+                                    app:layout_constraintTop_toTopOf="@id/iv_voice_women"
+                                    app:riv_oval="true" />
+
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/dp_15"
+                            android:layout_marginTop="@dimen/dp_11"
+                            android:layout_marginBottom="@dimen/dp_12"
+                            android:background="@drawable/shape_317895_6radius"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:paddingHorizontal="@dimen/dp_10">
+
+
+                            <ImageView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:src="@mipmap/img_home_notice" />
+
+
+                            <TextView
+                                android:id="@+id/tv_message_content"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="10dp"
+                                android:ellipsize="end"
+                                android:paddingVertical="@dimen/dp_10"
+                                android:singleLine="true"
+                                android:text="暂无公告"
+                                android:textColor="@color/space_text_primary"
+                                android:textSize="14sp"
+                                android:visibility="gone" />
+
+                            <ViewFlipper
+                                android:id="@+id/vf_notice_scroll"
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp" />
+
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                </com.benben.widget.XCollapsingToolbarLayout>
+
+
+            </com.google.android.material.appbar.AppBarLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="@dimen/dp_12"
+                android:background="@color/future_surface"
+                app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+
+                <androidx.viewpager.widget.ViewPager
+                    android:id="@+id/view_pager"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:overScrollMode="never" />
+
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                    <ImageView
+                        android:id="@+id/iv_recommend_linee"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="-3dp"
+                        android:src="@mipmap/img_home_line"
+                        app:layout_constraintBottom_toBottomOf="@id/tv_recommend"
+                        app:layout_constraintEnd_toEndOf="@id/tv_recommend"
+                        app:layout_constraintStart_toStartOf="@id/tv_recommend" />
+
+                    <TextView
+                        android:id="@+id/tv_recommend"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_13"
+                        android:layout_marginBottom="@dimen/dp_5"
+                        android:paddingHorizontal="@dimen/dp_15"
+                        android:text="热门"
+                        android:textColor="@color/future_text_primary"
+                        android:textSize="18sp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+
+                    <ImageView
+                        android:id="@+id/iv_city_line"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="-3dp"
+                        android:src="@mipmap/img_home_line"
+                        android:visibility="gone"
+                        app:layout_constraintBottom_toBottomOf="@id/tv_same_city"
+                        app:layout_constraintEnd_toEndOf="@id/tv_same_city"
+                        app:layout_constraintStart_toStartOf="@id/tv_same_city" />
+
+
+                    <TextView
+                        android:id="@+id/tv_same_city"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_13"
+                        android:layout_marginBottom="@dimen/dp_5"
+                        android:paddingHorizontal="@dimen/dp_15"
+                        android:text="同城"
+                        android:textColor="#666"
+                        android:textSize="18sp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/tv_recommend"
+                        app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            </RelativeLayout>
+
+
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

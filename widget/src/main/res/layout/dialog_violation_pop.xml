@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    >
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/dp_20"
+        android:paddingTop="@dimen/dp_24"
+        android:paddingBottom="@dimen/dp_24"
+        android:background="@drawable/shape_white_12radius">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:id="@+id/tvTitle"
+            android:layout_height="wrap_content"
+            android:text="文案后台进行上传文案后台进行上传文案后台进行上传文案后台进行上传文案后台进行上传文案后台进行上传"
+            android:textColor="@color/future_text_primary"
+            android:textSize="@dimen/sp_14"
+            />
+
+
+    </LinearLayout>
+</layout>

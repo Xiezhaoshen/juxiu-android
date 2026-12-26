@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.benben.dome.settings">
+
+    <application>
+        <activity
+            android:name=".SetPassWordTeenActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CertInfoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BlackListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".CertListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".TeenModeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".SettingActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".AboutUsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".AccountSafeActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".FeedBackActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ModifyPhoneActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".MobileVerificationActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ModifyPasswordActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".FeedbackRecordActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ChangePasswordActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".OldPasswordActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ClearAccountActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".SubmitAccountActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ClearAccountEndActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".HelpActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Report2Activity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".HelpDetailActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ReportActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".permission.PermissionManagerActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".MessageNotificationActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ClearAccountReasonActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ModifyPayPwdActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ModifyEmailActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".PrivacySettingActivity"
+            android:screenOrientation="portrait" />
+    </application>
+
+</manifest>

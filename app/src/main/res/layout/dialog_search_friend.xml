@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.allen.library.shape.ShapeConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/dp_16"
+        app:shapeCornersTopLeftRadius="20dp"
+        app:shapeCornersTopRightRadius="20dp"
+        app:shapeSolidColor="@color/color_1B1B1B">
+
+        <TextView
+            android:id="@+id/tv_share_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="赠送好友"
+            android:textColor="@color/color_212121"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold"
+            android:visibility="invisible"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/dp_15"
+            android:src="@mipmap/icon_pop_close"
+            app:layout_constraintBottom_toBottomOf="@id/tv_share_title"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tv_share_title" />
+
+        <com.benben.widget.edittext.SearchEditText
+            android:id="@+id/search"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_36"
+            android:layout_marginHorizontal="@dimen/dp_15"
+            android:layout_marginTop="@dimen/dp_16"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_share_title"
+            app:seBackIconIsShow="false"
+            app:seEditImeOptions="search"
+            app:seEditRadius="25dp"
+            app:seEditSolidColor="@color/color_363636"
+            app:seEditTextColor="@color/white"
+            app:seEditTextHintColor="@color/color_FFFFFF_70"
+            app:seEditTextHintString="输入好友ID"
+            app:seEditTextSize="@dimen/sp_16"
+            app:seSearchGravity="no_search" />
+
+        <com.scwang.smart.refresh.layout.SmartRefreshLayout
+            android:id="@+id/refreshLayout"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_500"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/search">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/item_dress_give" />
+        </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+    </com.allen.library.shape.ShapeConstraintLayout>
+</layout>

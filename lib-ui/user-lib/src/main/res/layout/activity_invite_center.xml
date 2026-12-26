@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_space_page">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/appbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent">
+
+            <!-- 1. Toolbar：固定在顶部 -->
+            <com.benben.widget.ToolBarView
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:isShowRightText="true"
+                app:layout_scrollFlags="noScroll"
+                app:setRightSize="14sp"
+                app:setRightText="说明"
+                app:setRightTextColor="@color/space_accent"
+                app:setTitleText="推广中心" />
+
+            <!-- 2. 用户信息 + 推广数据卡片：可滚出 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_scrollFlags="scroll|enterAlways">
+
+                <!-- 用户信息 -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp">
+
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@+id/iv_avatar"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_centerVertical="true"
+                        android:scaleType="centerCrop"
+                        android:src="@mipmap/ava_default"
+                        app:riv_oval="true" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="12dp"
+                        android:layout_toEndOf="@id/iv_avatar"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_nickname"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/space_text_primary"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            tools:text="蔡菜菜蔡菜菜蔡菜菜蔡菜菜" />
+
+                        <TextView
+                            android:id="@+id/tv_user_id"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:drawableEnd="@mipmap/ic_main_copy"
+                            android:drawablePadding="8dp"
+                            android:textColor="@color/space_text_secondary"
+                            android:textSize="12sp"
+                            tools:text="邀请码:127895263" />
+
+                    </LinearLayout>
+
+                    <com.allen.library.shape.ShapeTextView
+                        android:id="@+id/tv_invite_friend"
+                        android:layout_width="wrap_content"
+                        android:layout_height="28dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:gravity="center"
+                        android:paddingHorizontal="12dp"
+                        android:text="邀请好友"
+                        android:textColor="@color/space_accent"
+                        android:textSize="12sp"
+                        app:shapeCornersBottomLeftRadius="14dp"
+                        app:shapeCornersTopLeftRadius="14dp"
+                        app:shapeSolidColor="@color/space_accent_10" />
+
+                </RelativeLayout>
+
+                <!-- 推广数据卡片 -->
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/bg_space_card">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <LinearLayout
+                            android:id="@+id/ll_total_income"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="余额(星钻)"
+                                android:textColor="@color/space_text_body"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/tv_total_income"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:text="0"
+                                android:textColor="@color/space_text_body"
+                                android:textSize="32sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp"
+                            android:orientation="horizontal">
+
+                            <LinearLayout
+                                android:id="@+id/ll_today_income"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="今日收入(星钻)"
+                                    android:textColor="@color/space_text_body"
+                                    android:textSize="12sp" />
+
+                                <TextView
+                                    android:id="@+id/tv_today_income"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="8dp"
+                                    android:text="0"
+                                    android:textColor="@color/space_text_body"
+                                    android:textSize="20sp"
+                                    android:textStyle="bold" />
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/ll_today_invite"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="今日邀请(人)"
+                                    android:textColor="@color/space_text_body"
+                                    android:textSize="12sp" />
+
+                                <TextView
+                                    android:id="@+id/tv_today_invite"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="8dp"
+                                    android:text="0"
+                                    android:textColor="@color/space_text_body"
+                                    android:textSize="20sp"
+                                    android:textStyle="bold" />
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/ll_total_invite"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="累计邀请(人)"
+                                    android:textColor="@color/space_text_body"
+                                    android:textSize="12sp" />
+
+                                <TextView
+                                    android:id="@+id/tv_total_invite"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="8dp"
+                                    android:text="0"
+                                    android:textColor="@color/space_text_body"
+                                    android:textSize="20sp"
+                                    android:textStyle="bold" />
+
+                            </LinearLayout>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="end"
+                        android:layout_marginTop="24dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/tv_change"
+                            android:layout_width="70dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="12dp"
+                            android:background="@drawable/shape_ffffff_14"
+                            android:gravity="center"
+                            android:paddingVertical="6dp"
+                            android:text="兑换星币"
+                            android:textColor="@color/space_text_body"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/tv_exchange"
+                            android:layout_width="70dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="16dp"
+                            android:background="@drawable/shape_ffffff_14"
+                            android:gravity="center"
+                            android:paddingVertical="6dp"
+                            android:text="提现"
+                            android:textColor="@color/space_text_body"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- 3. MagicIndicator：卡片滚出后吸附在 toolbar 底部 -->
+            <net.lucode.hackware.magicindicator.MagicIndicator
+                android:id="@+id/magicindicator"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_46"
+                android:background="@color/page_bg"
+                android:overScrollMode="never"
+
+                android:paddingHorizontal="@dimen/dp_6" />
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <!-- 4. ViewPager：通过 behavior 关联 AppBarLayout，Fragment 内 SmartRefreshLayout 可正常刷新/加载 -->
+        <androidx.viewpager.widget.ViewPager
+            android:id="@+id/view_pager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

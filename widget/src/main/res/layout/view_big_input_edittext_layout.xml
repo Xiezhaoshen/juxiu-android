@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/llEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@+id/tvRightTextNum"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <EditText
+            android:id="@+id/etBigInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:gravity="left|top"
+            android:maxLines="8"
+            android:minLines="4"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingTop="@dimen/dp_12"
+            android:paddingEnd="@dimen/dp_12"
+            android:paddingBottom="@dimen/dp_12"
+            android:textColor="@color/future_text_primary"
+            android:textSize="@dimen/space_12"
+            tools:text="输入框" />
+
+        <TextView
+            android:id="@+id/tvTextNumBotPadding"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="right"
+            android:text="1/500"
+            app:layout_constraintBottom_toBottomOf="@+id/llEditText"
+            app:layout_constraintRight_toRightOf="@+id/llEditText" />
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/tvTextNumBotMargin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_12"
+        android:text="1/500"
+        app:layout_constraintRight_toRightOf="@+id/llEditText"
+        app:layout_constraintTop_toBottomOf="@+id/llEditText" />
+
+
+    <TextView
+        android:id="@+id/tvRightTextNum"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1/500"
+        app:layout_constraintBottom_toBottomOf="@+id/llEditText"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/llEditText" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

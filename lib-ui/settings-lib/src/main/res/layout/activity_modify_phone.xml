@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/future_surface">
+
+        <com.benben.widget.ToolBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setBgColor="@color/color_FFFFFF"
+            app:setTitleColor="@color/future_text_primary"
+            app:setTitleSize="@dimen/sp_16"
+            app:setTitleText="绑定新手机" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/future_surface"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/dp_28">
+
+                <TextView
+                    style="@style/textTitle1_16"
+                    android:drawableLeft="@mipmap/icon_phone"/>
+
+                <com.benben.frame.base.edittext.PhoneEditText
+                    android:id="@+id/edt_modify_new_phone"
+                    style="@style/ediText_16"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:hint="@string/please_input_new_password"
+                    android:inputType="phone"
+                    android:maxLength="11"
+                    android:paddingVertical="@dimen/dp_20"
+                    android:layout_marginLeft="@dimen/dp_12"/>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:layout_marginHorizontal="16dp"
+                android:background="@color/view_line" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/future_surface"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="@dimen/dp_28">
+
+                    <TextView
+                        style="@style/textTitle1_16"
+                        android:drawableLeft="@mipmap/icon_get_code" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp_12">
+
+                        <EditText
+                            android:id="@+id/edt_modify_code"
+                            style="@style/phone_code_style"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="@string/please_enter_verification_code"
+                            android:inputType="number"
+                            android:paddingVertical="@dimen/dp_20"
+                            android:textSize="@dimen/font_size_16" />
+
+                        <com.benben.widget.CustomTimeDeadTextView
+                            android:id="@+id/tv_modify_code"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="#0089FF"
+                            android:textSize="@dimen/font_size_16" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_marginHorizontal="16dp"
+                    android:background="@color/view_line" />
+
+            </LinearLayout>
+
+
+
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/tv_modify_confirm"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_44"
+                android:layout_marginHorizontal="@dimen/dp_28"
+                android:layout_marginBottom="@dimen/dp_24"
+                android:gravity="center"
+                android:text="完 成"
+                android:textColor="@color/color_FFFFFF"
+                android:textSize="@dimen/sp_14"
+                app:shapeCornersRadius="@dimen/main_radius"
+                app:shapeGradientEndColor="@color/main_color"
+                app:shapeGradientStartColor="@color/main_color"
+                android:layout_marginTop="@dimen/dp_44"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</layout>

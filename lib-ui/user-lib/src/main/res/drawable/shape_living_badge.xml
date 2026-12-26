@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 资料页头像上的「直播中」标识底：浅绿胶囊 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/space_accent" />
+    <corners android:radius="@dimen/dp_10" />
+</shape>

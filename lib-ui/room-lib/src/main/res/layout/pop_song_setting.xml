@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.allen.library.shape.ShapeLinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    app:shapeCornersTopLeftRadius="@dimen/dp_8"
+    app:shapeCornersTopRightRadius="@dimen/dp_8"
+    app:shapeSolidColor="@color/color_FFFFFF">
+
+    <TextView
+        android:id="@+id/tv_replace_gift"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableStart="@mipmap/icon_replace_gift"
+        android:drawablePadding="@dimen/dp_2"
+        android:paddingVertical="@dimen/dp_16"
+        android:text="礼物更换"
+        android:textColor="@color/space_text_primary"
+        android:textSize="@dimen/sp_16"
+        android:visibility="gone" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0_5"
+        android:background="@color/future_stroke" />
+
+    <TextView
+        android:id="@+id/tv_reset_cut"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableStart="@mipmap/icon_reset_cut"
+        android:drawablePadding="@dimen/dp_2"
+        android:paddingVertical="@dimen/dp_16"
+        android:text="重置插队"
+        android:textColor="@color/space_text_primary"
+        android:textSize="@dimen/sp_16" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_0_5"
+        android:background="@color/future_stroke" />
+
+    <TextView
+        android:id="@+id/tv_wheat_setting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableStart="@mipmap/icon_wheat_setting"
+        android:drawablePadding="@dimen/dp_2"
+        android:gravity="center"
+        android:paddingVertical="@dimen/dp_16"
+        android:text="麦序设置"
+        android:textColor="@color/space_text_primary"
+        android:textSize="@dimen/sp_16"
+        android:visibility="gone" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_10"
+        android:background="@color/future_surface" />
+
+    <TextView
+        android:id="@+id/tv_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:padding="@dimen/dp_16"
+        android:text="取消"
+        android:textColor="@color/space_text_secondary"
+        android:textSize="16sp" />
+
+</com.allen.library.shape.ShapeLinearLayout>

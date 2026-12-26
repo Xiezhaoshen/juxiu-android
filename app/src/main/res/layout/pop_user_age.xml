@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/shape_white_top12">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="取消"
+                android:textColor="@color/space_text_body"
+                android:textSize="16sp"
+                android:padding="@dimen/dp_16"
+                />
+
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="10dp"
+                android:layout_weight="1"/>
+
+
+            <TextView
+                android:id="@+id/tv_confirm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="确定"
+                android:textColor="@color/main_color"
+                android:textSize="16sp"
+                android:padding="@dimen/dp_16"
+                />
+
+        </LinearLayout>
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_0.5"
+            android:background="@color/future_stroke"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+
+            <com.github.gzuliyujiang.wheelview.widget.WheelView
+                android:id="@+id/age1"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="@dimen/dp_214"
+                app:wheel_visibleItemCount="5"
+                app:wheel_itemTextColor="@color/color_BFBFBF"
+                app:wheel_indicatorEnabled="false"
+                app:wheel_itemTextColorSelected="#333333"
+                app:wheel_itemTextBoldSelected="true"
+                app:wheel_itemTextSize="@dimen/sp_14"
+                app:wheel_itemTextSizeSelected="@dimen/sp_16"
+                />
+
+            <com.github.gzuliyujiang.wheelview.widget.WheelView
+                android:id="@+id/age2"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="@dimen/dp_214"
+                app:wheel_visibleItemCount="5"
+                app:wheel_itemTextColor="@color/color_BFBFBF"
+                app:wheel_indicatorEnabled="false"
+                app:wheel_itemTextColorSelected="#333333"
+                app:wheel_itemTextBoldSelected="true"
+                app:wheel_itemTextSize="@dimen/sp_14"
+                app:wheel_itemTextSizeSelected="@dimen/sp_16"
+                />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</layout>

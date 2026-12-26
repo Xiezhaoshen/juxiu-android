@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mcxtzhang.swipemenulib.SwipeMenuLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/swipemenulayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:swipeEnable="false">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="20dp"
+        android:paddingBottom="12dp">
+
+        <com.benben.widget.CheckView
+            android:id="@+id/checkbox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingVertical="16dp"
+            android:paddingEnd="@dimen/dp_16"
+            android:visibility="invisible"
+            app:check_isAuto="false"
+            app:layout_constraintBottom_toBottomOf="@id/iv_music_cover"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/iv_music_cover"
+            tools:visibility="visible" />
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/iv_music_cover"
+            android:layout_width="@dimen/dp_52"
+            android:layout_height="@dimen/dp_52"
+            android:layout_marginTop="@dimen/dp_13"
+            android:src="@mipmap/ic_music_cover"
+            app:layout_constraintStart_toEndOf="@id/checkbox"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_oval="true" />
+
+        <ImageView
+            android:id="@+id/iv_music_play_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/ic_music_play_status"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/iv_music_cover"
+            app:layout_constraintEnd_toEndOf="@id/iv_music_cover"
+            tools:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_music_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_10"
+            android:layout_marginTop="@dimen/dp_3"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="@drawable/selector_main_white_text_color"
+            android:textSize="@dimen/sp_14"
+            app:layout_constraintEnd_toStartOf="@id/iv_delete_music"
+            app:layout_constraintStart_toEndOf="@id/iv_music_cover"
+            app:layout_constraintTop_toTopOf="@id/iv_music_cover"
+            tools:text="你是我的眼" />
+
+        <ImageView
+            android:id="@+id/iv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_9"
+            android:src="@mipmap/ic_music_time"
+            app:layout_constraintStart_toStartOf="@id/tv_music_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_music_name" />
+
+        <TextView
+            android:id="@+id/tv_music_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_3"
+            android:text="00:00"
+            android:textColor="@color/future_text_secondary"
+            android:textSize="@dimen/sp_14"
+            app:layout_constraintBottom_toBottomOf="@id/iv"
+            app:layout_constraintStart_toEndOf="@id/iv"
+            app:layout_constraintTop_toTopOf="@id/iv" />
+
+
+        <ImageView
+            android:id="@+id/iv_delete_music"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/dp_10"
+            android:src="@mipmap/ic_delete_music"
+            app:layout_constraintBottom_toBottomOf="@id/tv_add_music"
+            app:layout_constraintEnd_toStartOf="@id/tv_add_music"
+            app:layout_constraintTop_toTopOf="@id/tv_add_music" />
+
+        <TextView
+            android:id="@+id/tv_add_music"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/dp_20"
+            android:background="@drawable/shape_stroke_main_25radius"
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/dp_19"
+            android:paddingVertical="@dimen/dp_6"
+            android:text="添加"
+            android:textColor="@color/main_color"
+            android:textSize="@dimen/sp_12"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:background="@color/color_CF2121"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/dp_16"
+        android:text="删除"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="@dimen/sp_14"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</com.mcxtzhang.swipemenulib.SwipeMenuLayout>

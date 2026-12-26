@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/iv_avatar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ic_wheat_default"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_border_width="0.5dp"
+        app:riv_oval="true" />
+
+    <TextView
+        android:id="@+id/tv_remove_invite"
+        android:layout_width="@dimen/dp_18"
+        android:layout_height="@dimen/dp_18"
+        android:background="@drawable/shape_cf2121_10"
+        android:gravity="center"
+        android:text="×"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="@dimen/sp_12"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="@id/iv_avatar"
+        app:layout_constraintTop_toTopOf="@id/iv_avatar"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/tv_fang_tips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_pk_fang"
+        android:gravity="center"
+        android:minWidth="@dimen/dp_12"
+        android:minHeight="@dimen/dp_12"
+        android:text="房"
+        android:textColor="@color/color_063A52"
+        android:textSize="@dimen/sp_8"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="@id/iv_avatar"
+        app:layout_constraintTop_toTopOf="@id/iv_avatar"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/tv_pk_contingent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="-4dp"
+        android:paddingHorizontal="@dimen/dp_5"
+        android:paddingVertical="0.5dp"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="@dimen/sp_10"
+        app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+        app:layout_constraintEnd_toEndOf="@id/iv_avatar"
+        app:layout_constraintStart_toStartOf="@id/iv_avatar"
+        tools:background="@drawable/shape_cf2121_10"
+        tools:text="红队" />
+
+    <ImageView
+        android:id="@+id/iv_contingent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/dp_6"
+        android:src="@mipmap/ic_exchange_blue"
+        app:layout_constraintEnd_toEndOf="@id/iv_avatar"
+        app:layout_constraintStart_toStartOf="@id/iv_avatar"
+        app:layout_constraintTop_toBottomOf="@id/tv_pk_contingent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

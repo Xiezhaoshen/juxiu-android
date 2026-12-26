@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="color_F5F6FA">#F5F6FA</color>
+    <color name="color_C4C4C4">#C4C4C4</color>
+    <color name="color_6C6A7F">#6C6A7F</color>
+    <color name="color_212121">#212121</color>
+    <color name="color_FFE271">#FFE271</color>
+    <color name="color_C3C3C3">#C3C3C3</color>
+    <color name="color_281742">#281742</color>
+    <color name="color_C6742F">#C6742F</color>
+    <color name="color_FCC700">#FCC700</color>
+    <color name="color_983FF5">#983FF5</color>
+    <color name="color_5764FF">#5764FF</color>
+    <color name="color_ff808080">#ff808080</color>
+</resources>

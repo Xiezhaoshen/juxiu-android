@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/dp_12">
+
+    <ImageView
+        android:id="@+id/iv_title"
+        android:layout_width="@dimen/dp_20"
+        android:layout_height="@dimen/dp_20"
+        android:layout_marginVertical="@dimen/dp_16"
+        android:src="@mipmap/ic_setting_invitation" />
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/dp_8"
+        android:layout_toRightOf="@id/iv_title"
+        android:textColor="@color/color_252324"
+        android:textSize="@dimen/sp_14"
+        tools:text="邀请赚钱" />
+
+    <ImageView
+        android:id="@+id/iv"
+        android:layout_width="@dimen/dp_9"
+        android:layout_height="@dimen/dp_16"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:src="@mipmap/ic_right_gray" />
+
+    <View
+        android:id="@+id/view_line"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_half"
+        android:layout_below="@id/iv_title"
+        android:background="@color/future_stroke" />
+</RelativeLayout>

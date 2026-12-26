@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white50_8radius"
+    android:paddingHorizontal="@dimen/dp_6"
+    android:paddingTop="8dp"
+    android:paddingBottom="4dp">
+
+    <TextView
+        android:id="@+id/tv_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="拍卖关系"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_auction_setting"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:paddingHorizontal="8dp"
+        android:text="设置"
+        android:textColor="@color/color_FFBF6D"
+        android:textSize="10sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/tv_1"
+        app:layout_constraintStart_toEndOf="@id/tv_1"
+        app:layout_constraintTop_toTopOf="@id/tv_1" />
+
+    <TextView
+        android:id="@+id/tv_rela_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_fff0bb_stroke_10"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:minWidth="44dp"
+        android:minHeight="18dp"
+        android:paddingHorizontal="10dp"
+        android:text="——"
+        android:textColor="@color/color_F4DA7E"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/tv_rela_time"
+        app:layout_constraintEnd_toEndOf="@id/tv_1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_1" />
+
+    <TextView
+        android:id="@+id/tv_rela_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="周期：-天"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="10sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/tv_rela_name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_rela_name" />
+
+    <ImageView
+        android:id="@+id/iv_gift_cover"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_1" />
+
+    <TextView
+        android:id="@+id/tv_gift_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="@id/iv_gift_cover"
+        app:layout_constraintStart_toStartOf="@id/iv_gift_cover"
+        app:layout_constraintTop_toBottomOf="@id/iv_gift_cover"
+        tools:text="礼物名称x1" />
+
+    <LinearLayout
+        android:id="@+id/ll_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/tv_gift_name"
+        app:layout_constraintStart_toStartOf="@id/tv_gift_name"
+        app:layout_constraintTop_toBottomOf="@id/tv_gift_name">
+
+        <TextView
+            android:id="@+id/tv1"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:background="@drawable/shape_main_47_2radius"
+            android:gravity="center"
+            android:text="0"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="11sp"
+            tools:text="2" />
+
+        <TextView
+            android:id="@+id/tv2"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:layout_marginStart="2dp"
+            android:background="@drawable/shape_main_47_2radius"
+            android:gravity="center"
+            android:text="0"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="11sp"
+            tools:text="0" />
+
+        <TextView
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:gravity="center"
+            android:text=":"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/tv3"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:background="@drawable/shape_main_47_2radius"
+            android:gravity="center"
+            android:text="0"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="11sp"
+            tools:text="1" />
+
+        <TextView
+            android:id="@+id/tv4"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:layout_marginStart="2dp"
+            android:background="@drawable/shape_main_47_2radius"
+            android:gravity="center"
+            android:text="0"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="11sp"
+            tools:text="1" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_more_user"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="20dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/ll_time"
+        app:layout_constraintTop_toTopOf="@id/tv_1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_user_pat"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_weight="3"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:itemCount="2"
+            tools:listitem="@layout/item_pat_user_room" />
+        <!--        <LinearLayout-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:gravity="center_vertical"-->
+        <!--            android:orientation="horizontal">-->
+
+        <!--            <com.makeramen.roundedimageview.RoundedImageView-->
+        <!--                android:id="@+id/iv_avatar_1"-->
+        <!--                android:layout_width="24dp"-->
+        <!--                android:layout_height="24dp"-->
+        <!--                android:scaleType="centerCrop"-->
+        <!--                app:riv_oval="true" />-->
+
+        <!--            <TextView-->
+        <!--                android:id="@+id/tv_gift_value_1"-->
+        <!--                android:layout_width="match_parent"-->
+        <!--                android:layout_height="match_parent"-->
+        <!--                android:layout_marginStart="@dimen/dp_4"-->
+        <!--                android:gravity="center_vertical"-->
+        <!--                android:textColor="@color/color_FFFFFF"-->
+        <!--                android:textSize="10sp" />-->
+        <!--        </LinearLayout>-->
+
+        <!--        <LinearLayout-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:layout_marginTop="8dp"-->
+        <!--            android:gravity="center_vertical"-->
+        <!--            android:orientation="horizontal">-->
+
+        <!--            <com.makeramen.roundedimageview.RoundedImageView-->
+        <!--                android:id="@+id/iv_avatar_2"-->
+        <!--                android:layout_width="24dp"-->
+        <!--                android:layout_height="24dp"-->
+        <!--                android:scaleType="centerCrop"-->
+        <!--                app:riv_oval="true" />-->
+
+        <!--            <TextView-->
+        <!--                android:id="@+id/tv_gift_value_2"-->
+        <!--                android:layout_width="match_parent"-->
+        <!--                android:layout_height="match_parent"-->
+        <!--                android:layout_marginStart="@dimen/dp_4"-->
+        <!--                android:gravity="center_vertical"-->
+        <!--                android:textColor="@color/color_FFFFFF"-->
+        <!--                android:textSize="10sp" />-->
+        <!--        </LinearLayout>-->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="查看更多"
+            android:textColor="@color/color_FFBF6D"
+            android:textSize="10sp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

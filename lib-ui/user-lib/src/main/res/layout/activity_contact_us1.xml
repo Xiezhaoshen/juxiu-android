@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        >
+        <com.benben.basecommon.widget.StatusBarView
+            android:id="@+id/top_status_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <include
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            layout="@layout/layout_common_title_bar"
+            android:layout_below="@id/top_status_bar"/>
+
+
+        <ImageView
+            android:id="@+id/iv_top"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/img_contact_us_bg"
+            android:scaleType="centerCrop"
+            android:layout_below="@+id/title"/>
+
+
+
+        <LinearLayout
+            android:id="@+id/ll_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/iv_top"
+            android:orientation="vertical"
+            android:layout_marginTop="-20dp"
+            android:background="@drawable/shape_white_8radius"
+            android:layout_marginHorizontal="@dimen/dp_16">
+
+            <TextView
+                android:id="@+id/tv_web"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="官网：www.ceshi.com"
+                android:textColor="@color/future_text_primary"
+                android:textSize="14sp"
+                android:layout_marginTop="@dimen/dp_16"
+                android:layout_marginLeft="@dimen/dp_12"
+                />
+
+            <TextView
+                android:id="@+id/tv_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="公司邮箱：12134567879@qq.com"
+                android:textColor="@color/future_text_primary"
+                android:textSize="14sp"
+                android:layout_marginTop="@dimen/dp_12"
+                android:layout_marginLeft="@dimen/dp_12"
+                />
+
+            <TextView
+                android:id="@+id/tv_address"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="公司地址：河南省郑州市二七区大学路华城国际中心"
+                android:textColor="@color/future_text_primary"
+                android:textSize="14sp"
+                android:layout_marginTop="@dimen/dp_12"
+                android:layout_marginLeft="@dimen/dp_12"
+                android:layout_marginBottom="@dimen/dp_16"
+                />
+        </LinearLayout>
+
+
+
+        <RelativeLayout
+            android:id="@+id/rl_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/ll_info"
+            android:background="@drawable/shape_white_8radius"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_12">
+
+
+            <TextView
+                android:id="@+id/tv_phone_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="平台电话"
+                android:textColor="@color/space_text_primary"
+                android:textSize="14sp"
+                android:layout_marginTop="@dimen/dp_12"
+                android:layout_marginLeft="@dimen/dp_12"
+                />
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="工作时间 9:00-18:00"
+                android:textColor="@color/space_text_secondary"
+                android:textSize="12sp"
+                android:layout_toRightOf="@id/tv_phone_text"
+                android:layout_marginTop="@dimen/dp_13"
+                android:layout_marginLeft="@dimen/dp_7"
+                />
+
+
+            <TextView
+                android:id="@+id/tv_phone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="400-1222-1220"
+                android:textColor="@color/space_text_primary"
+                android:textSize="16sp"
+                android:layout_below="@id/tv_phone_text"
+                android:layout_marginLeft="@dimen/dp_12"
+                android:layout_marginTop="@dimen/dp_9"
+                android:layout_marginBottom="@dimen/dp_12"
+                />
+
+
+            <TextView
+                android:id="@+id/tv_copy_phone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="复制"
+                android:textColor="@color/space_accent"
+                android:textSize="12sp"
+                android:layout_toRightOf="@id/tv_phone"
+                android:layout_alignBaseline="@id/tv_phone"
+                android:paddingHorizontal="@dimen/dp_9"
+                android:paddingVertical="@dimen/dp_3"
+                />
+
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/icon_phone_custom"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="@dimen/dp_26"/>
+
+        </RelativeLayout>
+
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/rl_phone"
+            android:background="@drawable/shape_white_8radius"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_12"
+            >
+
+
+            <TextView
+                android:id="@+id/tv_wx_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="平台微信"
+                android:textColor="@color/space_text_primary"
+                android:textSize="14sp"
+                android:layout_marginTop="@dimen/dp_12"
+                android:layout_marginLeft="@dimen/dp_12"
+                />
+
+
+            <TextView
+                android:id="@+id/tv_wx"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="400-1222-1220"
+                android:textColor="@color/space_text_primary"
+                android:textSize="16sp"
+                android:layout_below="@id/tv_wx_text"
+                android:layout_marginLeft="@dimen/dp_12"
+                android:layout_marginTop="@dimen/dp_9"
+                android:layout_marginBottom="@dimen/dp_12"
+                />
+
+
+            <TextView
+                android:id="@+id/tv_copy_wx"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="复制"
+                android:textColor="@color/space_accent"
+                android:textSize="12sp"
+                android:layout_toRightOf="@id/tv_wx"
+                android:layout_alignBaseline="@id/tv_wx"
+                android:paddingHorizontal="@dimen/dp_9"
+                android:paddingVertical="@dimen/dp_3"
+                />
+
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/icon_wx_custom"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="@dimen/dp_26"/>
+
+        </RelativeLayout>
+    </LinearLayout>
+
+
+
+
+</layout>

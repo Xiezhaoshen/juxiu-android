@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/shape_white_top12">
+
+
+        <TextView
+            android:id="@+id/tv_audio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="语音通话（追心币/分钟）"
+            android:textColor="@color/future_text_primary"
+            android:textSize="14sp"
+            android:gravity="center_horizontal"
+            android:paddingVertical="@dimen/space_15"
+            />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_1"
+            android:background="@color/future_surface"/>
+
+        <TextView
+            android:id="@+id/tv_video"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="语音通话（追心币/分钟）"
+            android:textColor="@color/future_text_primary"
+            android:textSize="14sp"
+            android:gravity="center_horizontal"
+            android:paddingVertical="@dimen/space_15"
+            />
+
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_10"
+            android:background="@color/future_surface"/>
+
+        <TextView
+            android:id="@+id/tv_cancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="取消"
+            android:textColor="@color/future_text_primary"
+            android:textSize="16sp"
+            android:gravity="center_horizontal"
+            android:paddingVertical="@dimen/space_15"
+            />
+    </LinearLayout>
+
+</layout>

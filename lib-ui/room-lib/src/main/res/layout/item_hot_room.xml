@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="data"
+            type="com.benben.room.bean.HomeLivePeopleBean" />
+
+        <import type="android.view.View"></import>
+    </data>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="@dimen/dp_117"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/dp_3"
+        android:layout_marginBottom="@dimen/dp_7">
+
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/iv_cover"
+            android:layout_width="@dimen/dp_117"
+            android:layout_height="@dimen/dp_113"
+            android:scaleType="centerCrop"
+            tools:src="@mipmap/img_test"
+            app:imageUrl="@{ data.image}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_corner_radius="@dimen/dp_12" />
+
+
+
+
+        <TextView
+            android:id="@+id/tv_pk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_00_12radius"
+            android:drawableLeft="@mipmap/icon_pk"
+            android:drawablePadding="@dimen/dp_4"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="@dimen/dp_8"
+            android:paddingVertical="@dimen/dp_4"
+            android:text='@{data.directTypeName??""}'
+            tools:text="PK中"
+            android:textColor="@color/space_text_primary"
+            android:textSize="11sp"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_9"
+            android:layout_marginBottom="@dimen/dp_12"
+            android:singleLine="true"
+            android:textColor="#fff6f7f9"
+            android:textSize="13sp"
+            android:text='@{data.userName??""}'
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="小叮当" />
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

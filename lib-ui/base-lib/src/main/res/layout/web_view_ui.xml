@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+    </data>
+
+    <!-- 根布局必须给深色背景，否则 Activity 启动瞬间透出白色 windowBackground -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/space_bg"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- 容器也给深色，兜住 WebView 创建前的空白期 -->
+        <FrameLayout
+            android:id="@+id/fb_wb"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/space_bg" />
+    </LinearLayout>
+
+</layout>
+

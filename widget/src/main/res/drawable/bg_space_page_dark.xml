@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    深空黑纯色底（无静态星点）
+    用于叠加动态星空的页面：四大主页面用 StarfieldView 实时绘制星星，
+    底色保持纯净，避免静态星 + 动态星重复叠加导致过密
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/space_bg" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.benben.frame.wallet">
+
+    <application>
+        <activity
+            android:name=".activity.InvitationEarningsAllActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.InvitationEarningsBymeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.WhoInviteMeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.InvitationEarningsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.WithdrawDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.InviteFriendsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.EarningsDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.WithdrawRecordsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.ExchangeRoseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".binding.BindingBankPayActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".binding.BindingAccActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".binding.BindingAliPayActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".binding.BindingWxPayActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.UserWalletActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.UserWalletDetailActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.WithdrawActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.WithdrawDetailActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.SubmitReviewActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.RechargeActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.VIPCenterActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.OrderPayActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.PayResultActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".binding.BankListNameActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".binding.BankListActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.ExchangeSuccessActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.SigningActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.SigningInfoActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.InviteFriendNewActivity"
+            android:screenOrientation="portrait" />
+    </application>
+
+</manifest>

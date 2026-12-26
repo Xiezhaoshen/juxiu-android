@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/future_surface" />
+    <corners
+        android:bottomLeftRadius="@dimen/dp_12"
+        android:bottomRightRadius="@dimen/dp_12"
+        android:topLeftRadius="@dimen/dp_42"
+        android:topRightRadius="@dimen/dp_12" />
+</shape>

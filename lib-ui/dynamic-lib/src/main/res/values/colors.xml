@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="color_F5F6FA">#F5F6FA</color>
+    <color name="color_C4C4C4">@color/space_text_tertiary</color>
+    <color name="color_6C6A7F">#6C6A7F</color>
+    <color name="color_FF4192">#FF4192</color>
+    <color name="color_FF9AC5">#FF9AC5</color>
+    <!-- 选择地点列表是白底卡片，文字必须用深色，不能沿用深色主题的浅色 -->
+    <color name="loc_addr_primary">#06120C</color>
+    <color name="loc_addr_secondary">#6E7C76</color>
+</resources>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/dp_16"
+    android:paddingBottom="16dp">
+
+    <ImageView
+        android:id="@+id/iv_ranking"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_16"
+        app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_avatar"
+        tools:src="@mipmap/img_ranking_top1" />
+
+    <TextView
+        android:id="@+id/tv_ranking"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:textColor="@color/color_B5B5B5"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/iv_ranking"
+        app:layout_constraintEnd_toEndOf="@id/iv_ranking"
+        app:layout_constraintStart_toStartOf="@id/iv_ranking"
+        app:layout_constraintTop_toTopOf="@id/iv_ranking"
+        tools:text="3"
+        tools:visibility="visible" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/iv_avatar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="@dimen/dp_10"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ava_default"
+        app:layout_constraintStart_toEndOf="@id/iv_ranking"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_oval="true" />
+
+    <TextView
+        android:id="@+id/tv_nick_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_10"
+        android:ellipsize="end"
+        android:maxEms="12"
+        android:singleLine="true"
+        android:textColor="@color/white"
+        android:textSize="@dimen/sp_14"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/iv_avatar"
+        app:layout_constraintTop_toTopOf="@id/iv_avatar"
+        tools:text="云胡不喜" />
+
+    <ImageView
+        android:id="@+id/iv_sex"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_6"
+        app:layout_constraintBottom_toBottomOf="@id/tv_nick_name"
+        app:layout_constraintStart_toEndOf="@id/tv_nick_name"
+        app:layout_constraintTop_toTopOf="@id/tv_nick_name"
+        tools:src="@mipmap/ic_sex_woman" />
+
+    <TextView
+        android:id="@+id/tv_king"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_6"
+        android:background="@drawable/shape_74ddd6_main_4"
+        android:paddingHorizontal="@dimen/dp_6"
+        android:textColor="@color/main_color"
+        android:textSize="@dimen/sp_12"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/tv_nick_name"
+        app:layout_constraintStart_toEndOf="@id/iv_sex"
+        app:layout_constraintTop_toTopOf="@id/tv_nick_name" />
+
+    <com.benben.widget.UserDetailsLabelView
+        android:id="@+id/user_details_label_view"
+        android:layout_width="0dp"
+        android:layout_height="20dp"
+        android:layout_marginEnd="@dimen/dp_20"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/tv_nick_name"
+        app:layout_constraintTop_toBottomOf="@id/tv_nick_name" />
+
+
+    <TextView
+        android:id="@+id/tv_ranking_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/dp_16"
+        android:textColor="@color/color_FFFFFF_80"
+        android:textSize="@dimen/sp_11"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/tv_nick_name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_nick_name"
+        tools:text="612662" />
+</androidx.constraintlayout.widget.ConstraintLayout>

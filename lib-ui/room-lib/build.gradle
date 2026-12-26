@@ -1,0 +1,81 @@
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+android {
+    namespace 'com.benben.room'
+
+    compileSdkVersion rootProject.ext.android.compileSdkVersion
+    buildToolsVersion rootProject.ext.android.buildToolsVersion
+
+
+    defaultConfig {
+        minSdkVersion rootProject.ext.android.minSdkVersion
+        targetSdkVersion rootProject.ext.android.targetSdkVersion
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                //注解处理器需要的模块名，作为路径映射的前缀
+                arguments = [AROUTER_MODULE_NAME: project.getName()]
+            }
+        }
+
+        manifestPlaceholders = [qqappid: "5465156153235415"]
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    dataBinding {
+        enabled true
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.5.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation project(path: ':lib-ui:base-lib')
+    implementation 'androidx.activity:activity:1.9.3'
+    implementation 'androidx.annotation:annotation:1.9.1'
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.8.7'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7'
+    implementation 'androidx.core:core-ktx:1.10.1'
+
+    //注解处理器，会将注解编译成Java类
+    annotationProcessor 'com.alibaba:arouter-compiler:1.5.2'
+
+    implementation project(path: ':lib-tuikit:tuichat')
+
+
+    implementation project(path: ':lib-tuikit:tuicontact')
+
+    implementation 'com.github.mmin18:realtimeblurview:1.2.1'
+
+    implementation project(':lib-tuikit:timcommon')
+    implementation project(':lib-tuikit:tuicallkit')
+
+    implementation project(path: ':lib-umeng')
+
+    implementation 'com.alibaba:fastjson:1.2.55'
+
+    implementation 'com.github.CarGuo.RickText:textUtilsLib:v2.1.5'
+
+    implementation project(':widget')
+}
+
+
+
+

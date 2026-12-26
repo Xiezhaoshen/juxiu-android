@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+    <com.allen.library.shape.ShapeConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="@dimen/dp_20"
+        app:shapeCornersTopLeftRadius="@dimen/dp_16"
+        app:shapeCornersTopRightRadius="@dimen/dp_16"
+        app:shapeSolidColor="@color/color_F8F8F8">
+
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/dp_16"
+            android:paddingTop="@dimen/dp_23"
+            android:paddingBottom="@dimen/dp_16"
+            android:src="@mipmap/ic_back_white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/dp_20"
+            android:paddingBottom="@dimen/dp_16"
+            android:text="重置插队"
+            android:textColor="@color/color_212121"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingVertical="@dimen/dp_16"
+            android:text="低价设置（星币）"
+            android:textColor="@color/future_text_primary"
+            android:textSize="@dimen/sp_16"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_title" />
+
+        <com.allen.library.shape.ShapeLinearLayout
+            android:id="@+id/ll_input"
+            android:layout_width="@dimen/dp_217"
+            android:layout_height="@dimen/dp_50"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/dp_20"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv1"
+            app:shapeCornersRadius="@dimen/dp_12"
+            app:shapeSolidColor="@color/color_FFFFFF">
+
+            <EditText
+                android:id="@+id/ed_amount"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@null"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:inputType="number"
+                android:singleLine="true"
+                android:text="100"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/dp_18"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/ic_blue_edit" />
+        </com.allen.library.shape.ShapeLinearLayout>
+
+        <TextView
+            android:id="@+id/tv_tips"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_12"
+            android:text="当前插队价格：0星币"
+            android:textColor="@color/future_text_secondary"
+            android:textSize="@dimen/sp_12"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ll_input" />
+
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/tv_submit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_40"
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/dp_84"
+            android:text="确定"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="@dimen/sp_16"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_tips"
+            app:shapeCornersRadius="@dimen/dp_22"
+            app:shapeGradientEndColor="@color/color_FC622A"
+            app:shapeGradientStartColor="@color/color_FC355F" />
+    </com.allen.library.shape.ShapeConstraintLayout>
+</layout>

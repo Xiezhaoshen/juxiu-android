@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/bg_space_page">
+
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/ToolBarView"
+            app:isShowRightText="true"
+            app:setTitleText="举报"
+            />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/space_surface"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/space_surface"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_feedTitle"
+                    style="@style/textTitle1_16"
+                    android:paddingLeft="16dp"
+                    android:paddingTop="16dp"
+                    android:textStyle="bold"
+                    android:text="举报内容" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="13dp"
+                    android:layout_marginTop="7dp"
+                    android:layout_marginRight="13dp">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rlv_type"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:nestedScrollingEnabled="false" />
+                </RelativeLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/space_10"
+                    android:layout_marginTop="@dimen/space_10"
+                    android:background="@color/space_surface" />
+
+                <TextView
+                    android:id="@+id/tv_content"
+                    style="@style/textTitle1_16"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="16dp"
+                    android:textStyle="bold"
+                    android:text="举报内容" />
+
+                <EditText
+                    android:id="@+id/edt_content"
+                    style="@style/ediText_14"
+                    android:layout_width="match_parent"
+                    android:layout_height="83dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="@dimen/dp_4"
+                    android:layout_marginRight="16dp"
+                    android:gravity="top"
+                    android:hint="请输入"
+                    android:maxLength="100"
+                    android:padding="12dp"
+                    android:background="@drawable/shape_f8_17"/>
+
+                <TextView
+                    style="@style/textTitle1_16"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="16dp"
+                    android:textStyle="bold"
+                    android:text="举报图片/视频" />
+
+
+                <com.benben.widget.selectimageview.CustomSelectImageView
+                    android:id="@+id/iv_select"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginRight="12dp"
+                    app:csiv_add_src="@mipmap/ic_selecotr_add"
+                    app:csiv_del_src="@mipmap/ic_video_delete"
+                    app:csiv_max_num="6"
+                    app:csiv_max_video="1"
+                    app:csiv_type="all" />
+
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="16dp"
+                    android:text="我们将优先处理有截图的数据哦~"
+                    android:textColor="#B0AEBF"
+                    android:textSize="@dimen/font_size_12" />
+
+
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/tv_submit"
+            style="@style/main_button"
+            android:layout_marginTop="@dimen/dp_23"
+            android:text="提交"
+            android:textStyle="bold"
+            android:layout_marginBottom="@dimen/dp_32"
+            app:shapeSolidColor="@color/space_accent"
+            app:shapeCornersRadius="@dimen/main_radius"/>
+
+    </LinearLayout>
+</layout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/ed_search"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_32"
+            style="@style/ediText_14"
+            android:hint="请输入ID和昵称"
+            android:paddingHorizontal="@dimen/dp_16"
+            android:drawableLeft="@mipmap/ic_search_gray"
+            android:textColorHint="@color/space_text_secondary"
+            android:drawablePadding="@dimen/dp_8"
+            android:background="@drawable/shape_f8_17" />
+    </LinearLayout>
+</layout>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/dp_10"
+    android:paddingBottom="@dimen/dp_2">
+
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/riv_header"
+        android:layout_width="@dimen/dp_28"
+        android:layout_height="@dimen/dp_28"
+        android:layout_marginHorizontal="@dimen/dp_6"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ava_default"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_border_color="@color/main_color"
+        app:riv_oval="true" />
+
+    <ImageView
+        android:id="@+id/iv_select"
+        android:visibility="gone"
+        tools:visibility="visible"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:src="@mipmap/ic_gift_select"
+        app:layout_constraintBottom_toBottomOf="@id/riv_header"
+        app:layout_constraintEnd_toEndOf="@id/riv_header" />
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_2"
+        android:gravity="center_horizontal"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/riv_header"
+        tools:text="啦啦" />
+</androidx.constraintlayout.widget.ConstraintLayout>

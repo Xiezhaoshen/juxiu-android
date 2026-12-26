@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.allen.library.shape.ShapeConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/dp_12"
+    android:paddingVertical="@dimen/dp_6">
+
+    <TextView
+        android:id="@+id/tv_publish"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_4C619A"
+        android:textSize="@dimen/sp_14"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="发布者" />
+
+    <TextView
+        android:id="@+id/tv_reply_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="  回复  "
+        android:textColor="@color/white"
+        android:textSize="@dimen/sp_14"
+        app:layout_constraintBottom_toBottomOf="@id/tv_publish"
+        app:layout_constraintStart_toEndOf="@id/tv_publish"
+        app:layout_constraintTop_toTopOf="@id/tv_publish" />
+
+    <TextView
+        android:id="@+id/tv_reply"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_4C619A"
+        android:textSize="@dimen/sp_14"
+        app:layout_constraintBottom_toBottomOf="@id/tv_reply_text"
+        app:layout_constraintStart_toEndOf="@id/tv_reply_text"
+        tools:text="白云苍狗" />
+
+
+    <TextView
+        android:id="@+id/tv_reply_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_6"
+        android:textColor="@color/white"
+        android:textSize="@dimen/sp_14"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_reply"
+        app:layout_constraintTop_toTopOf="@id/tv_publish"
+        tools:text="去有风的地方。" />
+    <TextView
+        android:id="@+id/tv_second_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_4"
+        android:textColor="@color/color_FFFFFF_50"
+        android:textSize="@dimen/sp_10"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_reply_content"
+        tools:text="2026-12-04 13:47:00" />
+
+</com.allen.library.shape.ShapeConstraintLayout>

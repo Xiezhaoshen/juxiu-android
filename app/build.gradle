@@ -1,0 +1,135 @@
+import java.text.SimpleDateFormat
+
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+android {
+    namespace 'com.phyl.app'
+    ndkVersion "23.0.7344513"
+
+
+    aaptOptions.cruncherEnabled = false
+    aaptOptions.useNewCruncher = false
+
+
+    signingConfigs {
+        relealse {
+            keyAlias 'hzylf'
+            keyPassword '123456'
+            storePassword '123456'
+            storeFile file("$rootDir/hzyl.jks")
+        }
+
+    }
+    namespace 'com.phyl.app'
+    compileSdk rootProject.ext.android.compileSdkVersion
+
+    defaultConfig {
+        applicationId "com.phyl.app"
+        minSdkVersion rootProject.ext.android.minSdkVersion
+        targetSdkVersion rootProject.ext.android.targetSdkVersion
+        versionCode rootProject.ext.android.versionCode
+        versionName rootProject.ext.android.versionName
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                //注解处理器需要的模块名，作为路径映射的前缀
+                arguments = [AROUTER_MODULE_NAME: project.getName()]
+            }
+
+
+        }
+        buildConfigField("String", "BUGGLYID", '"' + bugglyID + '"')
+        manifestPlaceholders = [qqappid          : "5465156153235415",
+                                BUGGLYID         : bugglyID,
+                                WX_APPID         : wxAppID,
+                                WX_SECRET        : wxAppSecret,
+                                BUGLY_APP_VERSION: rootProject.ext.android.versionName]
+
+
+        multiDexEnabled true
+    }
+    buildTypes {
+        release {
+            resValue "string", "app_name", rootProject.ext.appName
+            minifyEnabled false
+            signingConfig signingConfigs.relealse
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            resValue "string", "app_name", rootProject.ext.appName
+            signingConfig signingConfigs.relealse
+        }
+    }
+    dataBinding {
+        enabled true
+    }
+    //自定义打包时apk名称
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            def fileName = "${variant.versionName}_${applicationId}_${variant.buildType.name}.apk"
+            def outFile = output.outputFile
+            if (outFile != null && outFile.name.endsWith('.apk')) {
+                outputFileName = fileName // output.outputFile 改为 outputFileName
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    useLibrary 'org.apache.http.legacy'
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar', '*.aar'], dir: 'libs')
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.5.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.activity:activity:1.8.0'
+    implementation 'com.umeng.umsdk:share-wx:7.3.5'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.0'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+
+
+    implementation project(path: ':lib-umeng')
+    implementation project(':lib-ui:login-lib')
+    implementation project(':lib-ui:user-lib')
+    implementation project(':lib-ui:settings-lib')
+    implementation project(':lib-ui:wallet-lib')
+    implementation project(':lib-ui:dynamic-lib')
+    implementation project(':lib-ui:room-lib')
+    implementation project(':lib-ui:base-lib')
+    implementation project(':lib-ui:family-lib')
+
+    //注解处理器，会将注解编译成Java类
+    annotationProcessor 'com.alibaba:arouter-compiler:1.5.2'
+
+    //bugly
+    implementation 'com.tencent.bugly:crashreport:latest.release'
+    //其中latest.release指代最新Bugly SDK版本号，也可以指定明确的版本号，例如2.1.9
+    implementation 'com.tencent.bugly:nativecrashreport:latest.release'
+    //其中latest.release指代最新Bugly NDK版本号，也可以指定明确的版本号，例如3.0
+
+
+    implementation project(path: ':lib-tuikit:tuichat')
+    implementation project(path: ':lib-tuikit:tuiconversation')
+    implementation project(path: ':lib-tuikit:tuicallkit')
+    implementation project(path: ':lib-tuikit:timcommon')
+    implementation project(path: ':lib-tuikit:tuicontact')
+
+    implementation 'com.android.support:multidex:1.0.3'
+
+
+    implementation 'com.alibaba:fastjson:1.2.55'
+    implementation 'com.tencent.liteav:LiteAVSDK_TRTC:12.6.0.17772'
+
+    implementation(platform("org.jetbrains.kotlin:kotlin-bom:1.8.0"))
+
+
+//
+//    implementation 'com.amap.api:location:6.4.7'
+    implementation 'com.amap.api:location:6.4.2'
+}

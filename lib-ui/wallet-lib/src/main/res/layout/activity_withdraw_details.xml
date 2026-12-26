@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/future_surface"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:isShowRightIcon="true"
+            app:setTitleText="消费明细"/>
+
+        <com.flyco.tablayout.SlidingTabLayout
+            android:id="@+id/tab"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_47"
+            android:background="@drawable/shape_white_top16"
+            app:tl_indicator_color="@color/main_color"
+            app:tl_indicator_gravity="BOTTOM"
+            app:tl_indicator_height="@dimen/dp_4"
+            app:tl_indicator_style="NORMAL"
+            app:tl_indicator_width="@dimen/dp_25"
+            app:tl_tab_padding="@dimen/dp_20"
+            app:tl_textBold="SELECT"
+            app:tl_tab_space_equal="true"
+            app:tl_textSelectColor="@color/main_color"
+            app:tl_textUnselectColor="@color/future_text_primary"
+            app:tl_textsize="@dimen/font_size_16" />
+
+        <LinearLayout
+            android:id="@+id/ll_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@color/future_surface">
+
+            <TextView
+                android:id="@+id/tv_time"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="2024-09-09"
+                android:textColor="@color/space_text_secondary"
+                android:textSize="12sp"
+                android:gravity="right"
+                android:paddingVertical="@dimen/dp_8"
+                />
+
+            <ImageView
+                android:id="@+id/iv_expand"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/icon_expand"
+                android:layout_marginRight="@dimen/dp_16"
+                android:layout_marginLeft="@dimen/dp_8"/>
+        </LinearLayout>
+
+
+        <androidx.viewpager.widget.ViewPager
+            android:id="@+id/vp_content"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/future_surface" />
+
+
+
+    </LinearLayout>
+</layout>

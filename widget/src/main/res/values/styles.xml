@@ -1,0 +1,375 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--pop弹出隐藏动画-->
+    <style name="popwindow_anim_style">
+        <item name="android:windowEnterAnimation">@anim/push_bottom_in</item>
+        <item name="android:windowExitAnimation">@anim/push_bottom_out</item>
+    </style>
+
+    <!--pop弹出隐藏动画-->
+    <style name="popwindow_anim_right_style">
+        <item name="android:windowEnterAnimation">@anim/right_in</item>
+        <item name="android:windowExitAnimation">@anim/right_out</item>
+    </style>
+    <!--pop弹出隐藏动画-->
+    <style name="popwindow_anim_left_style">
+        <item name="android:windowEnterAnimation">@anim/left_in</item>
+        <item name="android:windowExitAnimation">@anim/left_out</item>
+    </style>
+    <!--pop弹出隐藏动画-->
+    <style name="popwindow_anim_top_style">
+        <item name="android:windowEnterAnimation">@anim/top_in</item>
+        <item name="android:windowExitAnimation">@anim/top_out</item>
+    </style>
+    <!--pop弹出隐藏动画-->
+    <style name="popwindow_anim_center_style">
+        <item name="android:windowEnterAnimation">@anim/dialog_cnter_anim</item>
+        <item name="android:windowExitAnimation">@anim/dialog_center_out</item>
+    </style>
+
+    <style name="Dialog_Bottom" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/frame_anim_dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/frame_anim_dialog_exit</item>
+    </style>
+
+    <style name="Dialog" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+    </style>
+
+
+    <style name="Dialog_pop" parent="android:style/Theme.Dialog">
+        <item name="android:background">#00000000</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
+
+    <style name="BottomDialog" parent="@style/Base.V7.Theme.AppCompat.Light.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="BottomDialog.Animation" parent="Animation.AppCompat.Dialog">
+        <item name="android:windowEnterAnimation">@anim/translate_dialog_in</item>
+        <item name="android:windowExitAnimation">@anim/translate_dialog_out</item>
+    </style>
+
+    <style name="banner">
+        <item name="banner_indicator_space">@dimen/dp_9</item>
+        <item name="normal_drawable">@mipmap/banner_no</item>
+        <item name="selected_drawable">@drawable/banner_selector</item>
+        <item name="banner_orientation">horizontal</item>
+        <item name="banner_radius">@dimen/dp_8</item>
+        <item name="banner_indicator_gravity">center</item>
+    </style>
+
+    <!-- ******************************************************************************************   -->
+    <!--    应用基础配置-->
+    <style name="setting_style">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/dp_55</item>
+        <item name="sLeftTextColor">@color/text_title1</item>
+        <item name="sLeftTextSize">@dimen/sp_16</item>
+        <item name="sDividerLineColor">@color/view_line</item>
+        <item name="sDividerLineType">bottom</item>
+        <item name="sDividerLineHeight">@dimen/dp_0_5</item>
+        <item name="sRightIconRes">@mipmap/ic_right_gray</item>
+        <item name="sRightIconWidth">@dimen/dp_8</item>
+        <item name="sRightTvDrawableHeight">@dimen/dp_13</item>
+        <item name="sLeftViewMarginLeft">@dimen/dp_16</item>
+        <item name="sRightIconMarginRight">@dimen/dp_16</item>
+        <item name="sBottomDividerLineMarginLeft">@dimen/dp_16</item>
+        <item name="sShapeSolidColor">@color/white</item>
+    </style>
+
+
+    <!--    一级标题-->
+    <style name="textTitle1_16">
+        <item name="android:textColor">@color/text_title1</item>
+        <item name="android:textSize">@dimen/sp_16</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="textTitle1_14">
+        <item name="android:textColor">@color/text_title1</item>
+        <item name="android:textSize">@dimen/sp_14</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="textTitle1_12">
+        <item name="android:textColor">@color/text_title1</item>
+        <item name="android:textSize">@dimen/sp_12</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="textTitle1_10">
+        <item name="android:textColor">@color/text_title1</item>
+        <item name="android:textSize">@dimen/sp_10</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <!--    二级标题-->
+    <style name="textTitle2_16">
+        <item name="android:textColor">@color/text_title2</item>
+        <item name="android:textSize">@dimen/sp_16</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="textTitle2_14">
+        <item name="android:textColor">@color/text_title2</item>
+        <item name="android:textSize">@dimen/sp_14</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="textTitle2_12">
+        <item name="android:textColor">@color/text_title2</item>
+        <item name="android:textSize">@dimen/sp_12</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="textTitle2_10">
+        <item name="android:textColor">@color/text_title2</item>
+        <item name="android:textSize">@dimen/sp_10</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <!--    编辑框-->
+    <style name="ediText_14">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/color_FFFFFF_80</item>
+        <item name="android:textSize">@dimen/sp_14</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@null</item>
+    </style>
+
+    <style name="ediText_16">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/color_FFFFFF_80</item>
+        <item name="android:textSize">@dimen/sp_16</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@null</item>
+    </style>
+
+    <!--    密码输入框-->
+    <style name="ediText_password">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/color_FFFFFF_80</item>
+        <item name="android:textSize">@dimen/sp_16</item>
+        <item name="android:background">@null</item>
+        <item name="android:maxLength">12</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:inputType">textPassword</item>
+        <item name="android:paddingVertical" tools:ignore="NewApi">@dimen/dp_16</item>
+        <item name="android:digits">1234567890qazxswedcrfvtgbyhnujmikolpQAZXSWEDCRFVTGBYHNUJMIKOLP
+        </item>
+    </style>
+    <!--    ToolBarView-->
+    <style name="ToolBarView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="setBgColor">@color/future_surface</item>
+        <item name="setBarColor">@color/future_surface</item>
+        <item name="setTitleColor">@color/future_text_primary</item>
+        <item name="setLeftTextColor">@color/future_text_primary</item>
+        <item name="setRightTextColor">@color/main_color</item>
+        <item name="setTitleSize">@dimen/sp_18</item>
+        <item name="setLeftBackImage">@mipmap/ic_back_white</item>
+    </style>
+
+    <!-- customMineText   -->
+    <style name="CustomMineTextView">
+        <item name="ctv_left_is_bold">true</item>
+        <item name="ctv_next_icon">@mipmap/ic_right_gray</item>
+        <item name="ctv_left_color">@color/text_title1</item>
+        <item name="ctv_left_textSize">@dimen/sp_16</item>
+        <item name="ctv_right_hint_color">@color/future_text_tertiary</item>
+        <item name="ctv_right_color">@color/future_text_secondary</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="CustomMineTextViewNoBold">
+        <item name="ctv_left_is_bold">false</item>
+        <item name="ctv_next_icon">@mipmap/ic_right_gray</item>
+        <item name="ctv_left_color">@color/color_DBDBDB</item>
+        <item name="ctv_left_textSize">@dimen/sp_16</item>
+        <item name="ctv_right_hint_color">@color/color_999999</item>
+        <item name="ctv_right_color">@color/color_DBDBDB</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="CustomMineTextView_gray">
+        <item name="ctv_left_is_bold">false</item>
+        <item name="ctv_next_icon">@mipmap/ic_right_gray</item>
+        <item name="ctv_left_color">@color/color_DBDBDB</item>
+        <item name="ctv_left_textSize">@dimen/sp_16</item>
+        <item name="ctv_right_hint_color">@color/color_999999</item>
+        <item name="ctv_right_color">@color/color_898989</item>
+        <item name="ctv_right_is_bold">false</item>
+        <item name="android:background">@color/color_0F0F11</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="ctv_show_line">true</item>
+    </style>
+
+    <style name="main_button">
+        <item name="android:background">@drawable/shape_main_25radius</item>
+        <item name="android:textColor">@color/color_063A52</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginHorizontal">@dimen/dp_28</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="bar_center_title">
+        <item name="android:textColor">@color/text_title1</item>
+        <item name="android:textSize">@dimen/sp_18</item>
+        <item name="android:layout_width">@dimen/space_0</item>
+        <item name="android:layout_height">@dimen/space_0</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="bar_right_title">
+        <item name="android:textColor">@color/text_title1</item>
+        <item name="android:textSize">@dimen/sp_16</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:gravity">center</item>
+    </style>
+    <!--标题栏配置-->
+    <style name="bar_style">
+        <item name="setBarColor">@color/future_surface</item>
+        <item name="setBgColor">@color/future_surface</item>
+        <item name="setTitleColor">@color/future_text_primary</item>
+        <item name="setTitleSize">18sp</item>
+        <item name="setLeftBackImage">@mipmap/ic_back_white</item>
+    </style>
+
+    <!--标题栏配置左右文字-->
+    <style name="bar_string_style">
+        <item name="setBgColor">@color/future_surface</item>
+        <item name="setTitleColor">@color/future_text_primary</item>
+        <item name="setTitleSize">@dimen/sp_16</item>
+        <item name="setBarColor">@color/future_surface</item>
+        <item name="setLeftSize">@dimen/sp_16</item>
+        <item name="setRightSize">@dimen/sp_16</item>
+        <item name="setLeftText">@string/cancel</item>
+        <item name="setLeftTextColor">@color/future_text_primary</item>
+        <item name="setRightTextColor">@color/main_color</item>
+        <item name="isShowLeft">false</item>
+        <item name="isShowLeftText">true</item>
+        <item name="isShowRightIcon">false</item>
+        <item name="isShowRightText">true</item>
+
+    </style>
+
+    <style name="NormalDialogStyle" parent="@android:style/Theme.Dialog" tools:ignore="ResourceName">
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowFrame">@null</item><!--边框-->
+        <item name="android:windowIsFloating">true</item><!--是否浮现在activity之上-->
+        <item name="android:windowNoTitle">true</item><!--无标题-->
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@color/transparent</item><!--背景透明-->
+        <item name="android:background">@color/transparent</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+    </style>
+
+    <!-- 底部向上弹框 -->
+    <style name="BottomAnimDialogStyle" parent="@android:style/Theme.Dialog" tools:ignore="ResourceName">
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowFrame">@null</item><!--边框-->
+        <item name="android:windowIsFloating">true</item><!--是否浮现在activity之上-->
+        <item name="android:windowNoTitle">true</item><!--无标题-->
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@color/transparent</item><!--背景透明-->
+        <item name="android:background">@color/transparent</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:windowAnimationStyle">@style/ActionSheetDialogAnimation</item><!--动画-->
+    </style>
+
+    <style name="ActionSheetDialogAnimation" parent="@android:style/Animation.Dialog" tools:ignore="ResourceName">
+        <item name="android:windowEnterAnimation">@anim/bottom_anim_dialog_in</item>
+        <item name="android:windowExitAnimation">@anim/bottom_anim_dialog_out</item>
+    </style>
+
+    <!-- 自定义仿IOS的ActionSheet底部Dialog的样式 ，有模糊效果 -->
+    <style name="ActionSheetDialogStyle" parent="@android:style/Theme.Dialog">
+        <!-- 背景透明 -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <!-- 浮于Activity之上 -->
+        <item name="android:windowIsFloating">true</item>
+        <!-- 边框 -->
+        <item name="android:windowFrame">@null</item>
+        <!-- Dialog以外的区域模糊效果 -->
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <!-- 无标题 -->
+        <item name="android:windowNoTitle">true</item>
+        <!-- 半透明 -->
+        <item name="android:windowIsTranslucent">true</item>
+        <!-- Dialog进入及退出动画 -->
+        <item name="android:windowAnimationStyle">@style/ActionSheetDialogAnimation</item>
+    </style>
+    <!-- ******************************************************************************************   -->
+    <style name="NoRippleTabLayout" parent="Widget.MaterialComponents.TabLayout">
+        <item name="tabIndicatorHeight">0dp</item>
+        <item name="tabRippleColor">@null</item>
+        <item name="android:background">@color/transparent</item>
+        <item name="tabMode">scrollable</item>
+        <item name="tabInlineLabel">true</item>
+        <item name="tabPaddingStart">0dp</item>
+        <item name="tabPaddingEnd">0dp</item>
+        <item name="tabContentStart">0dp</item>
+        <item name="tabMinWidth">0dp</item>
+        <item name="tabGravity">fill</item>
+    </style>
+    <!--大按钮统一样式-->
+    <style name="main_bt_style">
+        <item name="android:background">@drawable/shape_main_25radius</item>
+        <item name="android:textColor">@color/color_063A52</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginHorizontal">@dimen/dp_28</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="room_flow_text">
+        <item name="android:textColor">@color/main_color</item>
+        <item name="android:textSize">@dimen/sp_16</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="room_flow_text_sub">
+        <item name="android:textColor">@color/color_999999</item>
+        <item name="android:textSize">@dimen/sp_11</item>
+        <item name="android:layout_marginTop">@dimen/dp_8</item>
+    </style>
+
+    <style name="room_close_info_text">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/sp_16</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

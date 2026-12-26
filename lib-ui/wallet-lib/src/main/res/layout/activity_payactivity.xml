@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleText="立即支付" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingVertical="@dimen/dp_28">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/tv_money_unit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="￥"
+                    android:textColor="#FF6F6F"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvMoney"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FF6F6F"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    tools:text="125.36" />
+            </LinearLayout>
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_12"
+                android:text="费用"
+                android:textColor="@color/future_text_secondary"
+                android:textSize="@dimen/font_size_16"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/ll_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_14"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                tools:visibility="visible">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/pay_the_remaining_time"
+                    android:textColor="@color/color_E0E0E0"
+                    android:textSize="@dimen/font_size_14" />
+
+                <com.benben.widget.countdown.AuctionCountDownLL
+                    android:id="@+id/time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="选择支付方式"
+                android:textColor="@color/white"
+                android:textSize="@dimen/font_size_14" />
+
+
+            <com.allen.library.SuperTextView
+                android:id="@+id/stv_select_wx"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="14dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/view_line"
+                app:sDividerLineType="none"
+                app:sLeftIconHeight="32dp"
+                app:sLeftIconMarginLeft="@dimen/dp_16"
+                app:sLeftIconRes="@mipmap/ic_wx"
+                app:sLeftIconWidth="32dp"
+                app:sLeftTextColor="@color/white"
+                app:sLeftTextSize="16sp"
+                app:sLeftTextString="微信支付"
+                app:sLeftViewMarginLeft="@dimen/dp_12"
+                app:sRightIconHeight="@dimen/dp_18"
+                app:sRightIconMarginRight="@dimen/dp_16"
+                app:sRightIconRes="@mipmap/ic_check"
+                app:sRightIconWidth="@dimen/dp_18" />
+
+            <com.allen.library.SuperTextView
+                android:id="@+id/stv_select_zfb"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="14dp"
+                android:visibility="visible"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/stv_select_wx"
+                app:sDividerLineType="none"
+                app:sLeftIconHeight="32dp"
+                app:sLeftIconMarginLeft="@dimen/dp_16"
+                app:sLeftIconRes="@mipmap/ic_alipay"
+                app:sLeftIconWidth="32dp"
+                app:sLeftTextColor="@color/white"
+                app:sLeftTextSize="16sp"
+                app:sLeftTextString="支付宝支付"
+                app:sLeftViewMarginLeft="@dimen/dp_12"
+                app:sRightIconHeight="@dimen/dp_18"
+                app:sRightIconMarginRight="@dimen/dp_16"
+                app:sRightIconRes="@mipmap/ic_check_no"
+                app:sRightIconWidth="@dimen/dp_18" />
+
+
+        </LinearLayout>
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_0"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/tv_recharge"
+            style="@style/main_bt_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/dp_20"
+            android:text="@string/buy_now" />
+    </LinearLayout>
+</layout>

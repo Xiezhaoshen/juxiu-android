@@ -1,0 +1,52 @@
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+android {
+    namespace 'com.benben.widget'
+    compileSdk rootProject.ext.android.compileSdkVersion
+
+    defaultConfig {
+        minSdkVersion rootProject.ext.android.minSdkVersion
+        targetSdkVersion rootProject.ext.android.targetSdkVersion
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = [AROUTER_MODULE_NAME: project.getName()]
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+    dataBinding {
+        enabled true
+    }
+}
+
+dependencies {
+    api project(path: ':picture-selector:picture-select-view')
+    api project(':spannedgridlayoutmanager')
+
+    testImplementation 'junit:junit:4.+'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.2'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+    api 'com.github.donkingliang:LabelsView:1.6.1'
+    api 'com.github.mcxtzhang:SwipeDelMenuLayout:V1.2.1'
+    // 剔除 BitmapUtil 的 vap；左对齐实现见 com.tencent.qgame.animplayer.util.BitmapUtil
+    api project(':lib-aars:vap')
+    api 'com.github.pinguo-zhouwei:MZBannerView:v2.0.2'
+    api "com.github.yyued:SVGAPlayer-Android:2.6.1"
+    //自动适配布局
+    api 'me.jessyan:autosize:1.2.1'
+}

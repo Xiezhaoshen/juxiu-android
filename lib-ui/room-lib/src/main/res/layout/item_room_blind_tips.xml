@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingTop="10dp">
+
+    <TextView
+        android:id="@+id/tv1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_stork_918e9c_10"
+        android:paddingHorizontal="7dp"
+        android:paddingVertical="3dp"
+        android:text="1.自我介绍"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="10sp" />
+
+    <View
+        android:layout_width="8dp"
+        android:layout_height="@dimen/dp_1"
+        android:layout_marginHorizontal="4dp"
+        android:background="@color/color_918E9C" />
+
+    <TextView
+        android:id="@+id/tv2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_stork_918e9c_10"
+        android:paddingHorizontal="7dp"
+        android:paddingVertical="3dp"
+        android:text="2.甜蜜互动"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="10sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="8dp"
+        android:layout_height="@dimen/dp_1"
+        android:layout_marginHorizontal="4dp"
+        android:background="@color/color_918E9C" />
+
+    <TextView
+        android:id="@+id/tv3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_stork_918e9c_10"
+        android:paddingHorizontal="7dp"
+        android:paddingVertical="3dp"
+        android:text="3.牵手告白"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="10sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="8dp"
+        android:layout_height="@dimen/dp_1"
+        android:layout_marginHorizontal="4dp"
+        android:background="@color/color_918E9C"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_stork_918e9c_10"
+        android:paddingHorizontal="7dp"
+        android:paddingVertical="3dp"
+        android:text="4.开启互选"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="10sp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</LinearLayout>

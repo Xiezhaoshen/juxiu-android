@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">炬秀直播</string>
+
+    <string name="no_data"></string>
+    <string name="sure">确定</string>
+    <string name="please_input_reason">请输入原因</string>
+    <string name="clear">清除</string>
+    <string name="alarm">提示</string>
+    <string name="selecor_pickture_alarm">用于选取内容发布，上传/更换头像和个人主页背景，意见反馈上传图片等功能</string>
+    <string name="selector_camera_alarm">用于拍摄内容发布，拍摄图片更换头像和个人主页背景，拍摄图片上传意见反馈等功能</string>
+    <string name="selector_location_alarm">用于城市选择定位当前城市，拍摄图片更换头像和个人主页背景，拍摄图片上传意见反馈等功能</string>
+    <string name="title_storage_alarm">存储权限使用说明</string>
+    <string name="title_Location_alarm">位置权限使用说明</string>
+    <string name="title_camera_alarm">相机权限使用说明</string>
+    <string name="accredit">授权</string>
+    <string name="refuse">拒绝</string>
+    <string name="please_setting_chek">请设置选中图片</string>
+    <string name="please_setting_unChek">请设置未选中图片</string>
+    <string name="get_code">获取验证码</string>
+    <string name="cancel">取消</string>
+    <string name="new_version_update">新版本更新</string>
+    <string name="new_version_content">·修复已知问题\\n·更好使用体验</string>
+    <string name="later_talk">以后再说</string>
+    <string name="now_update">现在更新</string>
+    <string name="year">年</string>
+    <string name="month">月</string>
+    <string name="day">日</string>
+    <string name="change_language">切换语言</string>
+    <string name="language_china">中文简体</string>
+    <string name="language_english">English</string>
+    <string name="gift_combo_send_to">Sent to </string>
+</resources>

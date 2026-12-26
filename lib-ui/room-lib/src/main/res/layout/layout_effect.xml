@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 高度由 enter_view / top_banner_view 固定槽决定，勿写死 200dp 顶到屏幕上方 -->
+    <com.benben.widget.effect.EffectView
+        android:id="@+id/effect_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+    <!-- send_big_gift：有 directId 时显示；偏右但不贴边，避开右侧翅膀装饰 -->
+    <TextView
+        android:id="@+id/tv_go_room"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|center_vertical"
+        android:layout_marginEnd="@dimen/dp_60"
+        android:background="@drawable/shape_ffbf6d_main_radius"
+        android:clickable="true"
+        android:focusable="true"
+        android:paddingStart="@dimen/dp_8"
+        android:paddingTop="@dimen/dp_4"
+        android:paddingEnd="@dimen/dp_8"
+        android:paddingBottom="@dimen/dp_4"
+        android:text="@string/room_go_watch"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="@dimen/sp_11"
+        android:visibility="gone"
+        tools:visibility="visible" />
+</FrameLayout>

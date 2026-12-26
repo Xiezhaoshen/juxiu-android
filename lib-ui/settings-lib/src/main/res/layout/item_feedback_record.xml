@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:paddingLeft="@dimen/space_16"
+    android:paddingTop="@dimen/space_12">
+
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/iv_head"
+        android:layout_width="@dimen/space_36"
+        android:layout_height="@dimen/space_36"
+        android:src="@mipmap/ic_logo"
+        android:scaleType="centerCrop"
+        app:riv_oval="true"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_connet"
+        style="@style/textTitle1_14"
+        android:layout_width="@dimen/space_0"
+        android:layout_marginLeft="@dimen/space_8"
+        android:layout_marginRight="@dimen/space_16"
+        android:text="感觉个人信息保护的不到位。商家利益重要，顾客也需要安全感。"
+        app:layout_constraintLeft_toRightOf="@+id/iv_head"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.benben.widget.pictureshow.CustomShowPicketerView
+        android:id="@+id/ngv_view"
+        android:layout_width="@dimen/space_0"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_12"
+        android:layout_marginRight="@dimen/space_16"
+        android:overScrollMode="never"
+        android:scaleType="centerCrop"
+        app:layout_constraintLeft_toLeftOf="@+id/tv_connet"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_connet"
+        app:sapcing="6.5dp" />
+
+    <TextView
+        android:id="@+id/tv_phone"
+        style="@style/textTitle2_12"
+        android:layout_marginTop="@dimen/space_12"
+        android:text="联系方式：18654683658"
+        android:visibility="gone"
+        tools:visibility="visible"
+        app:layout_constraintLeft_toLeftOf="@+id/tv_connet"
+        app:layout_constraintTop_toBottomOf="@+id/ngv_view" />
+
+    <TextView
+        android:id="@+id/tv_type"
+        style="@style/textTitle2_12"
+        android:layout_marginTop="@dimen/space_16"
+        android:text="反馈类型：测试类型"
+        app:layout_constraintLeft_toLeftOf="@+id/tv_connet"
+        app:layout_constraintTop_toBottomOf="@+id/tv_phone" />
+
+    <TextView
+        android:id="@+id/tv_time"
+        style="@style/textTitle2_12"
+        android:layout_marginTop="@dimen/space_8"
+        android:text="反馈时间：2020-11-23"
+        app:layout_constraintLeft_toLeftOf="@+id/tv_connet"
+        app:layout_constraintTop_toBottomOf="@+id/tv_type" />
+
+    <LinearLayout
+        android:id="@+id/ll_reply"
+        android:layout_width="@dimen/space_0"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_16"
+        android:layout_marginRight="@dimen/space_16"
+        android:background="@drawable/feedback_select_no_type_5dp"
+        android:orientation="horizontal"
+        android:paddingVertical="@dimen/space_12"
+        android:paddingLeft="@dimen/space_8"
+        android:paddingRight="@dimen/space_11"
+        app:layout_constraintLeft_toLeftOf="@+id/tv_connet"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_time">
+
+        <TextView
+            android:id="@+id/tv_platform"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="平台回复："
+            android:textColor="#0089FF"
+            android:textSize="@dimen/font_size_14" />
+
+        <TextView
+            android:id="@+id/tv_reply_connet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="您的反馈已收到，我们会尽快处理"
+            android:textColor="@color/text_title1"
+            android:textSize="@dimen/font_size_14" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="@dimen/space_0"
+        android:layout_height="@dimen/space_0.5"
+        android:layout_marginLeft="@dimen/space_16"
+        android:layout_marginTop="@dimen/space_16"
+        android:layout_marginBottom="@dimen/space_4"
+        android:background="@color/view_line"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ll_reply" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

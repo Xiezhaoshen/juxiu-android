@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/shape_white_12radius"
+        android:layout_marginHorizontal="@dimen/dp_52">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="自定义数量"
+            android:textColor="@color/future_text_primary"
+            android:textSize="18sp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="@dimen/dp_20"
+            />
+
+
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="请输入数量"
+            android:textColorHint="#ff999999"
+            android:textColor="@color/future_text_primary"
+            android:textSize="16sp"
+            android:paddingVertical="@dimen/dp_11"
+            android:paddingHorizontal="@dimen/dp_12"
+            android:background="@drawable/shape_f8_8radius"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_16"
+            />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_1"
+            android:background="@color/future_stroke"
+            android:layout_marginTop="@dimen/dp_16"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="取消"
+                android:textColor="@color/space_text_secondary"
+                android:textSize="16sp"
+                android:gravity="center_horizontal"
+                android:paddingVertical="@dimen/dp_12"
+                />
+
+            <View
+                android:layout_width="@dimen/dp_1"
+                android:layout_height="match_parent"
+                android:background="@color/future_stroke"
+                />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="确认"
+                android:textColor="#fffc622a"
+                android:textSize="16sp"
+                android:gravity="center_horizontal"
+                android:paddingVertical="@dimen/dp_12"
+
+                />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</layout>

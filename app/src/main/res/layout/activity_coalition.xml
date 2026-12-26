@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+   >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        >
+        <com.benben.basecommon.widget.StatusBarView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+        <include layout="@layout/layout_common_title_bar"/>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#f8f8fa">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:layout_marginHorizontal="@dimen/dp_12">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/shape_white_8radius">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="项目标题"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_title"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入标题"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="end"
+                            android:singleLine="true"
+                            android:background="@color/transparent"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="学校"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_school"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入学校"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="end"
+                            android:singleLine="true"
+                            android:background="@color/transparent"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="姓名"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_name"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入姓名"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="end"
+                            android:singleLine="true"
+                            android:background="@color/transparent"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="联系方式"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_phone"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入手机号"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="end"
+                            android:singleLine="true"
+                            android:background="@color/transparent"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="身份证号"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_id_card"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入身份证号"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="end"
+                            android:singleLine="true"
+                            android:background="@color/transparent"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+                </LinearLayout>
+
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="@dimen/dp_12"
+                    android:background="@drawable/shape_white_8radius">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="创业项目内容"
+                        android:textColor="@color/space_text_primary"
+                        android:textSize="16sp"
+                        android:layout_marginVertical="@dimen/dp_16"
+                        android:layout_marginLeft="12dp"
+                        android:textStyle="bold"
+                        />
+
+                    <View style="@style/view_line" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="创业内容"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_content_venture"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="end"
+                            android:singleLine="true"
+                            android:background="@color/transparent"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="进展情况"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_progress"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="end"
+                            android:singleLine="true"
+                            android:background="@color/transparent"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:text="相关资质/创业实证"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+
+                        
+                        <ImageView
+                            android:id="@+id/iv_aptitude"
+                            android:layout_width="90dp"
+                            android:layout_height="90dp"
+                            android:src="@mipmap/img_home_add_image"
+                            android:layout_marginVertical="@dimen/dp_16"
+                            android:layout_marginRight="@dimen/dp_12"/>
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line"
+                        />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="文字上传"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_aptitude"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="end"
+                            android:singleLine="true"
+                            android:background="@color/transparent"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+                </LinearLayout>
+
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/shape_white_8radius"
+                    android:layout_marginTop="@dimen/dp_12">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:text="项目运营主体"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="个人"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:drawableLeft="@mipmap/icon_checked"
+                            android:drawablePadding="7dp"
+                            />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="企业"
+                            android:textColor="@color/space_text_secondary"
+                            android:textSize="14sp"
+                            android:drawableLeft="@mipmap/icon_unchecked"
+                            android:drawablePadding="7dp"
+                            android:layout_marginLeft="@dimen/dp_20"
+                            android:layout_marginRight="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:text="股东信息"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+
+
+                        <ImageView
+                            android:id="@+id/iv_shareholder"
+                            android:layout_width="90dp"
+                            android:layout_height="90dp"
+                            android:src="@mipmap/img_home_add_image"
+                            android:layout_marginVertical="@dimen/dp_16"
+                            android:layout_marginRight="@dimen/dp_12"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="@dimen/dp_12"
+                    android:layout_marginBottom="@dimen/dp_20"
+                    android:background="@drawable/shape_white_8radius">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="需求方向"
+                        android:textColor="@color/space_text_primary"
+                        android:textSize="16sp"
+                        android:layout_marginVertical="@dimen/dp_16"
+                        android:layout_marginLeft="12dp"
+                        android:textStyle="bold"
+                        />
+
+                    <View style="@style/view_line" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="资金"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_money"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="end"
+                            android:singleLine="true"
+                            android:background="@color/transparent"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="预创业地址"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_address"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:gravity="end"
+                            android:singleLine="true"
+                            android:background="@color/transparent"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            />
+
+                    </LinearLayout>
+
+                    <View style="@style/view_line" />
+
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="运营团队人数"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:paddingVertical="16dp"
+                            android:layout_marginLeft="12dp"
+                            />
+                        <EditText
+                            android:id="@+id/tv_num"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="请输入"
+                            android:textColorHint="@color/space_text_secondary"
+                            android:textColor="@color/future_text_primary"
+                            android:textSize="14sp"
+                            android:layout_marginHorizontal="@dimen/dp_12"
+                            android:singleLine="true"
+                            android:gravity="end"
+                            android:background="@color/transparent"
+                            />
+
+                    </LinearLayout>
+                    <View style="@style/view_line" />
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="所需资源使用方向"
+                        android:textColor="@color/future_text_primary"
+                        android:textSize="14sp"
+                        android:paddingVertical="16dp"
+                        android:layout_marginLeft="12dp"
+                        />
+
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minHeight="@dimen/dp_103"
+                        android:background="@drawable/shape_f8f8fa_8radius"
+                        android:layout_marginHorizontal="@dimen/dp_12"
+                        android:hint="请输入"
+                        android:textColorHint="#ff999999"
+                        android:textColor = "@color/future_text_primary"
+                        android:textSize="14sp"
+                        android:gravity="top"
+                        android:padding="@dimen/dp_12"
+                        />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="图片展示"
+                        android:textColor="@color/future_text_primary"
+                        android:textSize="14sp"
+                        android:paddingVertical="16dp"
+                        android:layout_marginLeft="12dp"
+                        android:layout_marginTop="12dp"
+                        />
+
+                    <ImageView
+                        android:id="@+id/iv_img_show"
+                        android:layout_width="90dp"
+                        android:layout_height="90dp"
+                        android:src="@mipmap/img_home_add_image"
+                        android:layout_marginVertical="@dimen/dp_16"
+                        android:layout_marginLeft="@dimen/dp_12"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+
+
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/tv_confirm"
+            style="@style/main_button"
+            android:layout_margin="@dimen/dp_12"
+            android:text="提交"
+            app:shapeCornersRadius="@dimen/main_radius"
+            app:shapeSolidColor="#FD4B85"
+            />
+
+
+    </LinearLayout>
+
+</layout>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.benben.basecommon.widget.StatusBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <com.benben.widget.edittext.SearchEditText
+            android:id="@+id/search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:paddingVertical="@dimen/dp_4"
+            app:seEditClearIcon="@mipmap/icon_pop_close3"
+            app:seEditImeOptions="search"
+            app:seEditSolidColor="@color/color_FFFFFF_30"
+            app:seEditStrokeColor="@color/color_FFFFFF_50"
+            app:seEditStrokeWidth="0.5dp"
+            app:seEditTextColor="@color/white"
+            app:seEditTextHintColor="@color/white"
+            app:seEditTextSize="@dimen/sp_12"
+            app:seIsShowClearIcon="true"
+            app:seSearchEndColor="@color/white"
+            app:seSearchGravity="no_search"
+            app:seSearchIcon="@mipmap/ic_search_white"
+            app:seSearchStarColor="@color/white" />
+
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout
+            android:id="@+id/refreshLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/dp_12">
+
+            <com.scwang.smartrefresh.layout.header.ClassicsHeader
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srlAccentColor="@color/white" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    tools:listitem="@layout/item_family_list" />
+
+                <include
+                    android:id="@+id/no_data"
+                    layout="@layout/widget_empty_view" />
+
+            </RelativeLayout>
+
+            <com.scwang.smartrefresh.layout.footer.ClassicsFooter
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:srlAccentColor="@color/white" />
+
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </LinearLayout>
+</layout>

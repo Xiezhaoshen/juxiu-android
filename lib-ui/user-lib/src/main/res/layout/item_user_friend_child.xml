@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_130"
+    android:background="@drawable/shape_friend_child_bg"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tv_friend_level"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_24"
+        android:background="@drawable/shape_gradient_f3488e_ff8ebe_top12"
+        android:gravity="center"
+        android:textColor="@color/color_063A52"
+        android:textSize="@dimen/sp_12"
+        android:textStyle="bold"
+        tools:text="Lv.1闺蜜" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_8">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/iv_header"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ava_default"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_oval="true" />
+
+        <ImageView
+            android:id="@+id/iv_sex"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="@id/iv_header"
+            app:layout_constraintEnd_toEndOf="@id/iv_header"
+            tools:src="@mipmap/ic_sex_woman" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <TextView
+        android:id="@+id/tv_friend_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_6"
+        android:textColor="@color/color_DBDBDB"
+        android:textSize="@dimen/sp_12"
+        android:textStyle="bold"
+        tools:text="亲吻" />
+
+    <TextView
+        android:id="@+id/tv_friend_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_2"
+        android:textColor="@color/color_FFF689"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        tools:text="x2" />
+</LinearLayout>

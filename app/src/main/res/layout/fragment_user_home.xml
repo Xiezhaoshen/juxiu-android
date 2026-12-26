@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="MissingDefaultResource">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/dp_20">
+
+
+        <com.benben.widget.customrecyclerview.CustomRecyclerView
+            android:id="@+id/crvView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+
+        <TextView
+            android:id="@+id/tv_friend_room"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginRight="@dimen/dp_16"
+            android:layout_marginBottom="@dimen/dp_100"
+            android:background="@drawable/shape_main_22radius"
+            android:drawableLeft="@mipmap/icon_room_video"
+            android:drawablePadding="@dimen/dp_5"
+            android:paddingHorizontal="@dimen/dp_10"
+            android:paddingVertical="@dimen/dp_7"
+            android:text="好友房间"
+            android:textColor="@color/space_text_primary"
+            android:textSize="13sp" />
+
+    </RelativeLayout>
+
+</layout>

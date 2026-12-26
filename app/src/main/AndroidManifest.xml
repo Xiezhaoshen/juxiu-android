@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="${applicationId}">
+
+    <permission-group android:name="${applicationId}.andpermission" />
+
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.CALL_PHONE" /> <!-- 用于进行网络定位 -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /> <!-- 用于访问GPS定位 -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /> <!-- 用于获取运营商信息，用于支持提供运营商信息相关的接口 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- 用于访问wifi网络信息，wifi信息会用于进行网络定位 -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" /> <!-- 用于获取wifi的获取权限，wifi信息会用来进行网络定位 -->
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" /> <!-- 用于访问网络，网络定位需要上网 -->
+    <uses-permission android:name="android.permission.INTERNET" /> <!-- 用于写入缓存数据到扩展存储卡 -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" /> <!-- 用于申请调用A-GPS模块 -->
+    <uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" /> <!-- 如果设置了target >= 28 如果需要启动后台定位则必须声明这个权限 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" /> <!-- 如果您的应用需要后台定位权限，且有可能运行在Android Q设备上,并且设置了target>28，必须增加这个权限声明 -->
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" /> <!-- <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" /> &lt;!&ndash; 用于申请调用A-GPS模块 &ndash;&gt; -->
+    <!-- 允许写设备缓存，用于问题排查 -->
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" /> <!-- 允许读设备等信息，用于问题排查 -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Android 14+ 前台服务类型权限 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <application
+        android:name="com.phyl.app.frame.AppApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:requestLegacyExternalStorage="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="true"
+        tools:replace="android:allowBackup,android:theme,android:icon">
+        <service
+            android:name="com.phyl.app.frame.service.IForegroundService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="microphone|mediaPlayback"
+            android:permission="android.permission.FOREGROUND_SERVICE" />
+
+        <meta-data
+            android:name="design_width_in_dp"
+            android:value="375"/>
+        <meta-data
+            android:name="design_height_in_dp"
+            android:value="667"/>
+
+        <activity
+            android:name="com.phyl.app.frame.ui.home.activity.HomeRankActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.phyl.app.frame.ui.home.activity.AddRegionActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.phyl.app.frame.ui.home.activity.RegionActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.phyl.app.frame.ui.home.activity.ReviewProgressActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.phyl.app.frame.ui.home.activity.PublishCoalitionActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.phyl.app.frame.ui.home.activity.CoalitionActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.phyl.app.frame.ui.SelectCityActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.phyl.app.frame.ui.home.activity.AllGameSearchActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.home.activity.HotRoomListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.InteractionMessageActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- //开发者申请的key -->
+        <service android:name="com.amap.api.location.APSService" />
+
+        <!--        高德地图Key值 -->
+        <meta-data
+            android:name="com.amap.api.v2.apikey"
+            android:value="b9a01dcc5a94f4ffc9c3297215ec0bd5" />
+
+        <activity
+            android:name="com.phyl.app.frame.ui.message.SearchActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.SplashActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:theme="@style/SplashActivityThemes">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.phyl.app.frame.ui.MainActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.guide.GuideActivity"
+            android:screenOrientation="portrait" /> <!-- 配置APP ID -->
+        <meta-data
+            android:name="BUGLY_APPID"
+            android:value="${BUGGLYID}" /> <!-- 配置APP版本号 -->
+        <meta-data
+            android:name="BUGLY_APP_VERSION"
+            android:value="${BUGLY_APP_VERSION}" /> <!-- 配置APP渠道号 -->
+        <meta-data
+            android:name="BUGLY_APP_CHANNEL"
+            android:value="test" /> <!-- 配置Bugly调试模式（true或者false） -->
+        <meta-data
+            android:name="BUGLY_ENABLE_DEBUG"
+            android:value="true" /> <!-- 微信分享 配置begin -->
+        <meta-data
+            android:name="WX_SECRET"
+            android:value="${WX_SECRET}" />
+        <meta-data
+            android:name="WX_APPID"
+            android:value="${WX_APPID}" />
+        <meta-data
+            android:name="ScopedStorage"
+            android:value="true" />
+
+        <activity
+            android:name="com.phyl.app.wxapi.WXEntryActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:scheme="${WX_APPID}" />
+            </intent-filter>
+        </activity> <!-- 微信分享 配置 end -->
+        <!-- 微信支付配置 start -->
+        <activity
+            android:name="com.phyl.app.wxapi.WXPayEntryActivity"
+            android:exported="true"
+            android:launchMode="singleTop" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.MessageDetailActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.publish.PublishActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name="com.phyl.app.frame.ui.demo.DemoActivity" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.MyMessageActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.fragment.MessageAttentionActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.MessageCollectionActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.ImMessagePopActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/DialogTheme" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.ImMessageDetailPopActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/DialogTheme"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.ImMessageGroupDetailPopActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.MessageCommentActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.SystemMessageActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.InvitationActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.AuthCoreActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.RealAuthActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.AuthFaceOutComeActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.MyServerActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.AnchorCenterActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.CommonProblemActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.WealthLevelActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.UserNobilityActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.MyLevelActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.MineRoomActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.MyCoupleActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.MyGiftActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.DressCenterActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.MyDressActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.message.ShareFriendActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.home.activity.RankingTipsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.BankCardListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.PointsDetailsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.home.activity.ContactsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.DressHomeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.DressListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.phyl.app.frame.ui.mine.activity.ModifyKingNameActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name="com.phyl.app.frame.ui.PhoneLoginActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme" />
+        <activity
+            android:name="com.mobile.auth.gatewayauth.LoginAuthActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind" />
+        <activity
+            android:name="com.mobile.auth.gatewayauth.activity.AuthWebVeiwActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind" />
+        <activity
+            android:name="com.mobile.auth.gatewayauth.PrivacyDialogActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind" />
+    </application>
+
+</manifest>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--登录页面-->
+    <color name="color_1DA1F2">#1DA1F2</color>
+    <color name="color_999999">#8AA89A</color>
+    <color name="color_666666">#666666</color>
+    <color name="color_29BBAC">#29BBAC</color>
+    <color name="color_hint">#666666</color>
+    <color name="color_0e0d12">#0E0D12</color>
+    <color name="color_dcd7d7">#DCD7D7</color>
+    <color name="color_dddddd">#DDDDDD</color>
+    <color name="color_1DBD84">#1DBD84</color>
+    <color name="color_6AEDA1">#6AEDA1</color>
+    <color name="color_063A52">#06120C</color>
+    <color name="color_1DBD84_35">#591DBD84</color>
+
+</resources>

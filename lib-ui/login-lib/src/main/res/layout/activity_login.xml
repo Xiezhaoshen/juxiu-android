@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- 深空黑底 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_space_page_dark" />
+
+        <!-- 动态星空：闪烁 + 流星 -->
+        <com.benben.widget.starfield.StarfieldView
+            android:id="@+id/starfield"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:isShowBottomView="false"
+            app:isShowLeft="false"
+            app:setBarColor="@color/transparent"
+            app:setBgColor="@color/transparent" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/bar"
+            android:fillViewport="true"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="90dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_marginTop="25dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/iv_logo">
+
+                    <net.center.blurview.ShapeBlurView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:blur_corner_radius="24dp"
+                        app:blur_corner_radius_top_left="16dp"
+                        app:blur_corner_radius_top_right="16dp"
+                        app:blur_overlay_color="@color/color_00201D_69" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:id="@+id/ll_phone_edit"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/dp_28"
+                            android:layout_marginTop="56dp"
+                            android:gravity="center_vertical"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="手机号"
+                                android:textColor="@color/white"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <com.benben.frame.base.edittext.PhoneEditText
+                                android:id="@+id/edt_phone"
+                                style="@style/ediText_14"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginTop="11dp"
+                                android:background="@drawable/shape_login_input"
+                                android:hint="请输入手机号"
+                                android:paddingHorizontal="16dp"
+                                android:paddingVertical="10dp" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/ll_password"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/dp_28"
+                            android:layout_marginTop="@dimen/dp_16"
+                            android:gravity="center_vertical"
+                            android:orientation="vertical"
+                            android:visibility="gone"
+                            tools:visibility="visible">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="密码"
+                                android:textColor="@color/white"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <com.benben.frame.base.edittext.PasswordEditText
+                                android:id="@+id/edt_Password"
+                                style="@style/phone_password_style"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="11dp"
+                                android:background="@drawable/shape_login_input"
+                                android:drawableTint="@color/white"
+                                android:hint="请输入密码(6~12位字母+数字)"
+                                android:paddingHorizontal="16dp"
+                                android:paddingVertical="10dp" />
+
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:id="@+id/ll_code"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/dp_28"
+                            android:layout_marginTop="@dimen/dp_16"
+                            android:gravity="center_vertical"
+                            android:orientation="vertical"
+                            android:visibility="gone"
+                            tools:visibility="visible">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="验证码"
+                                android:textColor="@color/white"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="11dp"
+                                android:background="@drawable/shape_login_input"
+                                android:orientation="horizontal">
+
+                                <EditText
+                                    android:id="@+id/code"
+                                    style="@style/phone_code_style"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:paddingHorizontal="16dp"
+                                    android:paddingVertical="10dp" />
+
+                                <com.benben.widget.CustomTimeDeadTextView
+                                    android:id="@+id/tv_login_get_code"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:gravity="center"
+                                    android:paddingEnd="@dimen/dp_16"
+                                    android:textColor="@color/main_color"
+                                    android:textSize="12sp"
+                                    android:visibility="visible" />
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/tv_login_type"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:layout_marginEnd="@dimen/dp_28"
+                            android:gravity="end"
+                            android:paddingVertical="@dimen/dp_16"
+                            android:text="@string/login2_by_code"
+                            android:textColor="@color/white"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/tv_login"
+                            style="@style/main_bt_style"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="24dp"
+                            android:text="@string/login2_login" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="16dp"
+                            android:gravity="center">
+
+                            <TextView
+                                android:id="@+id/tv_regist"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingLeft="12dp"
+                                android:paddingRight="12dp"
+                                android:text="注册账号"
+                                android:textColor="@color/white"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:includeFontPadding="false"
+                                android:text="|"
+                                android:textColor="@color/white"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/tv_forget_psd"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingLeft="12dp"
+                                android:paddingRight="12dp"
+                                android:text="@string/login2_forget_password"
+                                android:textColor="@color/white"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1" />
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="@string/quick_login"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_14" />
+
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:paddingTop="@dimen/dp_20"
+                            android:paddingBottom="@dimen/dp_14">
+
+                            <ImageView
+                                android:id="@+id/img_login_by_wchat"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:layout_weight="1"
+                                android:src="@mipmap/login_wx_chat" />
+
+                            <ImageView
+                                android:id="@+id/img_login_by_qq"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:layout_marginStart="28dp"
+                                android:layout_weight="1"
+                                android:src="@mipmap/login_qq" />
+
+                            <ImageView
+                                android:id="@+id/img_login_by_id"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/dp_40"
+                                android:src="@mipmap/login_id"
+                                android:visibility="gone" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/ll_login_by_wechat"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="@dimen/space_24"
+                            android:background="@drawable/shape_f4f4f4_24radius"
+                            android:gravity="center_horizontal"
+                            android:orientation="horizontal"
+                            android:paddingHorizontal="@dimen/dp_20"
+                            android:paddingVertical="@dimen/dp_8"
+                            android:visibility="gone">
+
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="@dimen/dp_8"
+                                android:text="微信快捷登录"
+                                android:textColor="@color/space_text_tertiary"
+                                android:textSize="14sp" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/ll_agree"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:paddingTop="@dimen/space_8"
+                            android:paddingBottom="@dimen/space_24"
+                            android:visibility="visible">
+
+                            <com.benben.widget.CheckView
+                                android:id="@+id/cb_treaty"
+                                android:layout_width="@dimen/dp_16"
+                                android:layout_height="@dimen/dp_16" />
+
+                            <TextView
+                                android:id="@+id/tv_login_agree"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="4dp"
+                                android:text="@string/login2_I_have_read_and_agreed"
+                                android:textColor="@color/color_DBDBDB"
+                                android:textSize="@dimen/font_size_12" />
+
+                            <TextView
+                                android:id="@+id/tv_registration_protocol"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/login2_user_registration_agreement"
+                                android:textColor="@color/main_color"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/login2_and"
+                                android:textColor="@color/color_DBDBDB"
+                                android:textSize="@dimen/font_size_12" />
+
+                            <TextView
+                                android:id="@+id/tv_rivacy_protocol"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/login2_privacy_policy"
+                                android:textColor="@color/main_color"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </FrameLayout>
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/iv_logo"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:src="@mipmap/ic_logo"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:riv_corner_radius="@dimen/dp_18" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </ScrollView>
+
+    </RelativeLayout>
+</layout>

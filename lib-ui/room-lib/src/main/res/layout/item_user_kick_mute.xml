@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?><!-- RecyclerView 的 Item 布局 -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/item_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/riv_header"
+        android:layout_width="@dimen/dp_48"
+        android:layout_height="@dimen/dp_48"
+        android:layout_margin="@dimen/dp_16"
+        android:scaleType="centerCrop"
+        tools:src="@mipmap/img_test"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:riv_oval="true" />
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_12"
+        android:layout_marginTop="@dimen/dp_2"
+        android:text="手可摘星辰"
+        android:textColor="@color/space_text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/riv_header"
+        app:layout_constraintTop_toTopOf="@id/riv_header" />
+
+
+    <LinearLayout
+        android:id="@+id/ll_sex"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_6"
+        android:background="@drawable/shape_sex_man"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/dp_6"
+        android:paddingVertical="@dimen/dp_2"
+        app:layout_constraintStart_toStartOf="@id/tv_name"
+        app:layout_constraintTop_toBottomOf="@id/tv_name">
+
+        <ImageView
+            android:id="@+id/iv_sex"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/icon_sex_man" />
+
+
+        <TextView
+            android:id="@+id/tv_age"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_3"
+            android:text="20"
+            android:textColor="@color/space_text_primary"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_sex"
+            app:layout_constraintStart_toEndOf="@id/iv_sex"
+            app:layout_constraintTop_toTopOf="@id/iv_sex" />
+
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/tv_kick_mute"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/dp_16"
+        android:background="@drawable/shape_f8_18radius"
+        android:paddingHorizontal="@dimen/dp_13"
+        android:paddingVertical="@dimen/dp_6"
+        android:textColor="@color/future_text_secondary"
+        android:textSize="12sp"
+        android:text="移除"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/riv_header"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/riv_header" />
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/space_0.5"
+        android:layout_marginHorizontal="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_16"
+        android:background="#e5e5e5"
+        app:layout_constraintTop_toBottomOf="@id/riv_header" />
+</androidx.constraintlayout.widget.ConstraintLayout>

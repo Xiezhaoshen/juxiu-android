@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">@color/main_color</color>
+    <color name="colorPrimaryDark">@color/main_color</color>
+    <color name="colorAccent">#D81B60</color>
+    <color name="black">#000000</color>
+    <color name="colorTheme">#000000</color>
+    <color name="main">#EA4158</color>
+    <color name="color_7b7f96">#7B7F96</color>
+    <color name="color_cbe0fc">#CBE0FC</color>
+    <color name="color_76">#767676</color>
+    <color name="c_2ba5ff">#2BA5FF</color>
+    <color name="color_f6f7f9">#f6f7f9</color>
+    <color name="color_663276FE">#667BA0EB</color>
+
+
+</resources>

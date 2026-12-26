@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <com.allen.library.shape.ShapeRelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="@dimen/dp_12"
+            app:shapeCornersRadius="@dimen/dp_12"
+            app:shapeSolidColor="@color/color_FFFFFF">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_content"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone" />
+
+            <include
+                android:id="@+id/empty_view"
+                layout="@layout/widget_empty_view" />
+
+        </com.allen.library.shape.ShapeRelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</layout>
+
+
+

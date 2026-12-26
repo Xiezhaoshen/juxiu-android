@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_dialog_top12"
+            android:maxHeight="@dimen/dp_400"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_55">
+
+                <TextView
+                    android:id="@+id/tv_cancel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingHorizontal="@dimen/dp_16"
+                    android:text="@string/cancel"
+                    android:textColor="@color/dialog_left"
+                    android:textSize="@dimen/font_size_16" />
+
+                <TextView
+                    android:id="@+id/tv_sure"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentRight="true"
+                    android:gravity="center"
+                    android:paddingHorizontal="@dimen/dp_16"
+                    android:text="完成"
+                    android:textColor="@color/dialog_right"
+                    android:textSize="@dimen/font_size_16" />
+                <TextView
+                    android:id="@+id/tv_title"
+                    android:layout_centerInParent="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:layout_toRightOf="@id/tv_cancel"
+                    android:layout_toLeftOf="@id/tv_sure"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="@dimen/font_size_16"/>
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_0_5"
+                android:background="@color/future_stroke" />
+
+         <com.github.gzuliyujiang.wheelview.widget.WheelView
+             android:layout_width="match_parent"
+             android:layout_height="@dimen/dp_253"
+             app:wheel_visibleItemCount="5"
+             app:wheel_itemTextColor="@color/text_title1"
+             app:wheel_indicatorColor="#E9E9E9"
+             app:wheel_itemTextColorSelected="#5197F7"
+             app:wheel_itemTextBoldSelected="true"
+             />
+
+
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

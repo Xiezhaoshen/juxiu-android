@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_white_12radius"
+        android:paddingTop="@dimen/dp_28"
+        android:paddingBottom="@dimen/dp_40">
+
+        <com.benben.widget.PeerageBadgeView
+            android:id="@+id/iv_peerage"
+            android:layout_width="@dimen/dp_120"
+            android:layout_height="@dimen/dp_110"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_peerage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_12"
+            android:textColor="@color/future_text_primary"
+            android:textSize="@dimen/sp_18"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/iv_peerage"
+            tools:text="勇士" />
+
+        <TextView
+            android:id="@+id/tv_peerage_tips"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_14"
+            android:textColor="@color/future_text_secondary"
+            android:textSize="@dimen/sp_14"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_peerage"
+            tools:text="勇士爵位用户可拥有该尊贵图标" />
+
+        <TextView
+            android:id="@+id/tv_open_peerage"
+            style="@style/main_bt_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_73"
+            android:layout_marginTop="@dimen/dp_28"
+            android:text="@string/peerage_tips_open"
+            app:layout_constraintTop_toBottomOf="@id/tv_peerage_tips" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

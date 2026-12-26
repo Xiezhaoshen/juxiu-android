@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleText="@string/bank_card" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/dp_16">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="持卡人姓名"
+                android:textColor="@color/color_DBDBDB"
+                android:textSize="@dimen/sp_16" />
+
+            <EditText
+                android:layout_marginTop="10dp"
+                android:id="@+id/edName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_white_8radius"
+                android:hint="请输入真实姓名"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/color_FFFFFF_50"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/dp_16">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="银行名称"
+                android:textColor="@color/color_DBDBDB"
+                android:textSize="@dimen/sp_16" />
+
+            <EditText
+                android:id="@+id/edBankName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/shape_white_8radius"
+                android:hint="请输入银行名称"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/color_FFFFFF_50"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/dp_16">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="银行卡号"
+                android:textColor="@color/color_DBDBDB"
+                android:textSize="@dimen/sp_16" />
+
+            <EditText
+                android:id="@+id/edBankNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/shape_white_8radius"
+                android:hint="请输入银行卡号"
+                android:inputType="number"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/color_FFFFFF_50"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/dp_16">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="开户行"
+                android:textColor="@color/color_DBDBDB"
+                android:textSize="@dimen/sp_16" />
+
+            <EditText
+                android:id="@+id/edBankStartName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/shape_white_8radius"
+                android:hint="请输入开户行"
+                android:padding="12dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/color_FFFFFF_50"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_10"
+            android:background="@color/future_surface"
+            android:orientation="vertical"
+            android:padding="@dimen/dp_16"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/textTitle1_16"
+                android:textStyle="bold"
+                tools:text="验证绑定手机：152****5631" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/edt_code"
+                    style="@style/ediText_14"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_55"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:hint="@string/please_enter_verification_code" />
+
+                <com.benben.widget.CustomTimeDeadTextView
+                    android:id="@+id/get_code"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:paddingHorizontal="@dimen/dp_16" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_10"
+            android:background="@color/future_surface"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/dp_16"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/setting_default_bank"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_16"
+                android:textStyle="bold" />
+
+            <com.benben.widget.CheckView
+                android:id="@+id/default_bank"
+                android:layout_width="@dimen/dp_36"
+                android:layout_height="@dimen/dp_16"
+                app:check_check_img="@mipmap/ic_switch_on"
+                app:check_isAuto="false"
+                app:check_uncCheck_img="@mipmap/ic_switch_off" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="bottom|center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/bank_relieve"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:gravity="center"
+                android:paddingVertical="@dimen/dp_14"
+                android:text="@string/bank_relieve"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_14"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tv_confirm"
+                style="@style/main_bt_style"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dp_20"
+                android:gravity="center"
+                android:text="提交" />
+        </LinearLayout>
+
+    </LinearLayout>
+</layout>

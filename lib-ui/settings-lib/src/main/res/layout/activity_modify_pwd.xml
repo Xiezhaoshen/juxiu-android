@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleText="@string/history_record" />
+
+        <TextView
+            android:id="@+id/tv_alarm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="61dp"
+            android:text="@string/verification_alarm"
+            android:textColor="@color/color_DBDBDB"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_phone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="27dp"
+            android:text="000****0000"
+            android:textColor="@color/color_DBDBDB"
+            android:textSize="16sp" />
+
+
+        <com.benben.widget.countdown.PasswordInputView
+            android:id="@+id/et_text"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginLeft="25dp"
+            android:layout_marginTop="36dp"
+            android:layout_marginRight="25dp"
+            android:cursorVisible="false"
+            android:inputType="number"
+            android:maxLength="6"
+            android:minHeight="44dp"
+            app:pivBorderColor="@color/color_0F0F11"
+            app:pivBorderRadius="6dp"
+            app:pivBorderWidth="1dp"
+            app:pivPasswordColor="@color/white"
+            app:pivPasswordLength="6"
+            app:pivPasswordWidth="5dp" />
+
+        <com.benben.widget.CustomTimeDeadTextView
+            android:id="@+id/tv_change_password_code"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginTop="@dimen/space_20"
+            android:textColor="@color/main_color"
+            android:textSize="@dimen/font_size_14" />
+
+
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/btn_next"
+            style="@style/main_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_22"
+            android:text="下一步"
+            app:shapeCornersRadius="@dimen/main_radius"
+            app:shapeSolidColor="@color/main_color" />
+
+    </LinearLayout>
+</layout>

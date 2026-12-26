@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setTitleText="绑定手机号" />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+
+                <EditText
+                    android:id="@+id/edt_email"
+                    style="@style/ediText_16"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/dp_28"
+                    android:drawableLeft="@mipmap/ic_login_email"
+                    android:drawablePadding="@dimen/dp_11"
+                    android:hint="@string/input_email"
+                    android:paddingHorizontal="@dimen/dp_2"
+                    android:paddingVertical="@dimen/dp_16"
+                    android:visibility="gone"
+                    tools:visibility="gone" />
+
+
+                <LinearLayout
+                    android:id="@+id/ll_phone_edit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:src="@mipmap/ic_login_phone"
+                        android:text="手机号"
+                        android:textColor="@color/white"
+                        android:textSize="14sp" />
+
+                    <com.benben.frame.base.edittext.PhoneEditText
+                        android:id="@+id/edt_phone"
+                        style="@style/ediText_14"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/shape_fff_20_25radius"
+                        android:hint="请输入手机号"
+                        android:paddingHorizontal="@dimen/dp_16"
+                        android:paddingVertical="10dp"
+                        android:translationZ="@dimen/space_0.5" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:src="@mipmap/ic_login_phone"
+                        android:text="验证码"
+                        android:textColor="@color/white"
+                        android:textSize="14sp" />
+
+                    <LinearLayout
+                        android:id="@+id/ll_phone_code"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_44"
+                        android:layout_marginTop="@dimen/dp_14"
+                        android:background="@drawable/shape_fff_20_25radius"
+                        android:gravity="center_vertical"
+                        android:visibility="visible"
+                        tools:visibility="visible">
+
+
+                        <EditText
+                            android:id="@+id/code"
+                            style="@style/phone_code_style"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:paddingHorizontal="@dimen/dp_16" />
+
+                        <com.benben.widget.CustomTimeDeadTextView
+                            android:id="@+id/tv_login_get_code"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:paddingEnd="@dimen/dp_16"
+                            android:textColor="@color/main_color"
+                            android:textSize="@dimen/sp_14"
+                            android:visibility="visible" />
+
+                    </LinearLayout>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/ll_password"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:visibility="visible"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:src="@mipmap/ic_login_phone"
+                        android:text="密码"
+                        android:textColor="@color/white"
+                        android:textSize="14sp" />
+
+
+                    <com.benben.frame.base.edittext.PasswordEditText
+                        android:id="@+id/edt_Password"
+                        style="@style/phone_password_style"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/shape_fff_20_25radius"
+                        android:hint="请输入密码(6~12位字母+数字)"
+                        android:paddingHorizontal="@dimen/dp_16" />
+
+
+                </LinearLayout>
+
+
+                <EditText
+                    android:id="@+id/ed_bind_invite"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/dp_28"
+                    android:background="@null"
+                    android:drawableLeft="@mipmap/ic_login_password"
+                    android:drawablePadding="@dimen/dp_11"
+                    android:hint="邀请码（选填）"
+                    android:inputType="textPassword"
+                    android:maxLength="12"
+                    android:maxLines="1"
+                    android:paddingHorizontal="@dimen/dp_2"
+                    android:paddingVertical="@dimen/dp_16"
+                    android:singleLine="true"
+                    android:textColorHint="#ffc2c2c2"
+                    android:textSize="16sp"
+                    android:visibility="gone" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginHorizontal="@dimen/dp_28"
+                    android:background="@color/view_line"
+                    android:visibility="gone"
+                    tools:visibility="gone" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <LinearLayout
+                    android:id="@+id/ll_agree"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingTop="@dimen/space_8"
+                    android:paddingBottom="@dimen/space_24"
+                    android:visibility="visible">
+
+                    <com.benben.widget.CheckView
+                        android:id="@+id/cb_treaty"
+                        android:layout_width="@dimen/dp_16"
+                        android:layout_height="@dimen/dp_16" />
+
+                    <TextView
+                        android:id="@+id/tv_login_agree"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="4dp"
+                        android:text="@string/login2_I_have_read_and_agreed"
+                        android:textColor="@color/text_title2"
+                        android:textSize="@dimen/font_size_12" />
+
+                    <TextView
+                        android:id="@+id/tv_registration_protocol"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/login2_user_registration_agreement"
+                        android:textColor="@color/future_text_secondary"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/login2_and"
+                        android:textColor="@color/text_title2"
+                        android:textSize="@dimen/font_size_12" />
+
+                    <TextView
+                        android:id="@+id/tv_rivacy_protocol"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/login2_privacy_policy"
+                        android:textColor="@color/future_text_secondary"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_bind_submit"
+                    style="@style/main_bt_style"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/dp_20"
+                    android:text="@string/sure" />
+
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</layout>

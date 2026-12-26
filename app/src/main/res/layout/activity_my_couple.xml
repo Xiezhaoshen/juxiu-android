@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/color_FCF7F8">
+
+        <ImageView
+            android:id="@+id/iv_couple_bg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/transparent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:setTitleColor="@color/future_text_primary"
+            app:setTitleSize="@dimen/font_size_18"
+            app:setTitleText="我的情侣" />
+
+        <ImageView
+            android:id="@+id/iv_couple_rule"
+            android:layout_width="@dimen/dp_65"
+            android:layout_height="@dimen/dp_28"
+            android:src="@mipmap/ic_couple_rule"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bar" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_13"
+            android:text="规则"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="@dimen/sp_12"
+            app:layout_constraintBottom_toBottomOf="@id/iv_couple_rule"
+            app:layout_constraintStart_toStartOf="@id/iv_couple_rule"
+            app:layout_constraintTop_toTopOf="@id/iv_couple_rule" />
+
+        <ImageView
+            android:id="@+id/iv_couple_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/dp_18"
+            android:layout_marginBottom="@dimen/dp_30"
+            android:src="@mipmap/ic_couple_left"
+            app:layout_constraintBottom_toBottomOf="@id/iv_couple_love"
+            app:layout_constraintEnd_toStartOf="@id/iv_couple_love"
+            app:layout_constraintTop_toTopOf="@id/iv_couple_love" />
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/iv_user_avatar_left"
+            android:layout_width="@dimen/dp_64"
+            android:layout_height="@dimen/dp_64"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ava_default"
+            app:layout_constraintBottom_toBottomOf="@id/iv_couple_heard_left"
+            app:layout_constraintEnd_toEndOf="@id/iv_couple_heard_left"
+            app:layout_constraintStart_toStartOf="@id/iv_couple_heard_left"
+            app:layout_constraintTop_toTopOf="@id/iv_couple_heard_left"
+            app:riv_oval="true" />
+
+        <ImageView
+            android:id="@+id/iv_couple_heard_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp_14"
+            android:src="@mipmap/ic_couple_heard"
+            app:layout_constraintBottom_toBottomOf="@id/iv_couple_love"
+            app:layout_constraintEnd_toStartOf="@id/iv_couple_love"
+            app:layout_constraintTop_toTopOf="@id/iv_couple_love" />
+
+        <ImageView
+            android:id="@+id/iv_couple_love"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/ic_couple_love"
+            app:layout_constraintBottom_toBottomOf="@id/iv_couple_bg"
+            app:layout_constraintEnd_toEndOf="@id/iv_couple_bg"
+            app:layout_constraintStart_toStartOf="@id/iv_couple_bg"
+            app:layout_constraintTop_toTopOf="@id/iv_couple_bg" />
+
+        <ImageView
+            android:id="@+id/iv_couple_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_18"
+            android:layout_marginBottom="@dimen/dp_30"
+            android:src="@mipmap/ic_couple_right"
+            app:layout_constraintBottom_toBottomOf="@id/iv_couple_love"
+            app:layout_constraintStart_toEndOf="@id/iv_couple_love"
+            app:layout_constraintTop_toTopOf="@id/iv_couple_love" />
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/iv_user_avatar_right"
+            android:layout_width="@dimen/dp_64"
+            android:layout_height="@dimen/dp_64"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ava_default"
+            app:layout_constraintBottom_toBottomOf="@id/iv_couple_heard_right"
+            app:layout_constraintEnd_toEndOf="@id/iv_couple_heard_right"
+            app:layout_constraintStart_toStartOf="@id/iv_couple_heard_right"
+            app:layout_constraintTop_toTopOf="@id/iv_couple_heard_right"
+            app:riv_oval="true" />
+
+        <ImageView
+            android:id="@+id/iv_couple_heard_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp_14"
+            android:src="@mipmap/ic_couple_heard"
+            app:layout_constraintBottom_toBottomOf="@id/iv_couple_love"
+            app:layout_constraintStart_toEndOf="@id/iv_couple_love"
+            app:layout_constraintTop_toTopOf="@id/iv_couple_love" />
+
+        <TextView
+            android:id="@+id/tv_user_name_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_8"
+            android:textColor="@color/future_text_primary"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@id/iv_user_avatar_left"
+            app:layout_constraintStart_toStartOf="@id/iv_user_avatar_left"
+            app:layout_constraintTop_toBottomOf="@id/iv_user_avatar_left"
+            tools:text="人生如梦" />
+
+        <TextView
+            android:id="@+id/tv_user_name_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_8"
+            android:text="虚位以待"
+            android:textColor="@color/future_text_primary"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@id/iv_user_avatar_right"
+            app:layout_constraintStart_toStartOf="@id/iv_user_avatar_right"
+            app:layout_constraintTop_toBottomOf="@id/iv_user_avatar_right"
+            tools:text="人生如梦" />
+
+        <TextView
+            android:id="@+id/tv_user_id_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_6"
+            android:textColor="@color/future_text_secondary"
+            android:textSize="@dimen/sp_12"
+            app:layout_constraintEnd_toEndOf="@id/tv_user_name_left"
+            app:layout_constraintStart_toStartOf="@id/tv_user_name_left"
+            app:layout_constraintTop_toBottomOf="@id/tv_user_name_left"
+            tools:text="ID:125212" />
+
+        <LinearLayout
+            android:id="@+id/ll_pretty_number_left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_6"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/dp_5"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="@id/tv_user_name_left"
+            app:layout_constraintStart_toStartOf="@id/tv_user_name_left"
+            app:layout_constraintTop_toBottomOf="@id/tv_user_name_left">
+
+            <ImageView
+                android:id="@+id/iv_pretty_bg_left"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/dp_3"
+                android:src="@mipmap/icon_sign_header" />
+
+            <TextView
+                android:id="@+id/tv_pretty_number_left"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_5"
+                android:paddingVertical="@dimen/dp_2"
+                android:text="666"
+                android:textColor="@color/future_text_primary"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_user_id_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_6"
+            android:textColor="@color/future_text_secondary"
+            android:textSize="@dimen/sp_12"
+            app:layout_constraintEnd_toEndOf="@id/tv_user_name_right"
+            app:layout_constraintStart_toStartOf="@id/tv_user_name_right"
+            app:layout_constraintTop_toBottomOf="@id/tv_user_name_right"
+            tools:text="ID:125212" />
+
+        <LinearLayout
+            android:id="@+id/ll_pretty_number_right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_6"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/dp_5"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="@id/tv_user_name_right"
+            app:layout_constraintStart_toStartOf="@id/tv_user_name_right"
+            app:layout_constraintTop_toBottomOf="@id/tv_user_name_right">
+
+            <ImageView
+                android:id="@+id/iv_pretty_bg_right"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_18"
+                android:layout_marginVertical="@dimen/dp_3"
+                android:src="@mipmap/icon_sign_header" />
+
+            <TextView
+                android:id="@+id/tv_pretty_number_right"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_5"
+                android:paddingVertical="@dimen/dp_2"
+                android:textColor="@color/future_text_primary"
+                android:textSize="10sp"
+                tools:text="666" />
+        </LinearLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cl_info"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/iv_couple_love">
+
+            <ImageView
+                android:id="@+id/iv_couple_info"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_192"
+                android:layout_marginTop="@dimen/dp_86"
+                android:src="@mipmap/ic_couple_info"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_couple_info_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_5"
+                android:text="TA的CP"
+                android:textColor="@color/color_FFFFFF"
+                android:textSize="@dimen/sp_16"
+                app:layout_constraintEnd_toEndOf="@id/iv_couple_info"
+                app:layout_constraintStart_toStartOf="@id/iv_couple_info"
+                app:layout_constraintTop_toTopOf="@id/iv_couple_info" />
+
+            <TextView
+                android:id="@+id/tv_info_name_left"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_32"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_14"
+                app:layout_constraintBottom_toBottomOf="@id/iv_couple_info"
+                app:layout_constraintStart_toStartOf="@id/iv_couple_info"
+                app:layout_constraintTop_toTopOf="@id/iv_couple_info"
+                tools:text="故人初故人初" />
+
+            <TextView
+                android:id="@+id/tv_info_name_right"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/dp_32"
+                android:textColor="@color/future_text_primary"
+                android:textSize="@dimen/sp_14"
+                app:layout_constraintBottom_toBottomOf="@id/iv_couple_info"
+                app:layout_constraintEnd_toEndOf="@id/iv_couple_info"
+                app:layout_constraintTop_toTopOf="@id/iv_couple_info"
+                tools:text="故人初故人初" />
+
+            <TextView
+                android:id="@+id/tv_couple_info_duration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_56"
+                android:textColor="@color/color_FFFFFF"
+                android:textSize="@dimen/font_size_10"
+                app:layout_constraintEnd_toEndOf="@id/tv_couple_info_title"
+                app:layout_constraintStart_toStartOf="@id/tv_couple_info_title"
+                app:layout_constraintTop_toBottomOf="@id/tv_couple_info_title"
+                tools:text="相伴 7 天" />
+
+            <TextView
+                android:id="@+id/tv_day"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_18"
+                android:background="@mipmap/ic_couple_info_time"
+                android:gravity="center"
+                android:textColor="@color/color_FF2781"
+                android:textSize="@dimen/font_size_10"
+                app:layout_constraintBottom_toBottomOf="@id/iv_couple_info"
+                app:layout_constraintEnd_toEndOf="@id/iv_couple_info"
+                app:layout_constraintStart_toStartOf="@id/iv_couple_info"
+                app:layout_constraintTop_toBottomOf="@id/tv_couple_info_duration"
+                tools:text="2022年5月21日在一起了" />
+
+            <TextView
+                android:id="@+id/tv_expiration_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_16"
+                android:textColor="#A08E91"
+                android:textSize="@dimen/font_size_10"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/iv_couple_info"
+                tools:text="情侣有效期至 2023-06-12 10:46:41" />
+
+            <com.allen.library.shape.ShapeTextView
+                android:id="@+id/tv_relieve"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_44"
+                android:layout_marginHorizontal="@dimen/dp_16"
+                android:layout_marginTop="@dimen/dp_32"
+                android:layout_marginBottom="@dimen/dp_24"
+                android:gravity="center"
+                android:text="解除关系"
+                android:textColor="@color/color_FFFFFF"
+                android:textSize="@dimen/sp_16"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_expiration_date"
+                app:shapeCornersRadius="@dimen/dp_22"
+                app:shapeGradientEndColor="@color/color_FC622A"
+                app:shapeGradientStartColor="@color/color_FC355F" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

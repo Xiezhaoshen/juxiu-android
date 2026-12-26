@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 一键登录授权页：蓝湖「2-登录注册」偏移 -->
+    <dimen name="auth_other_phone_margin_top">492dp</dimen>
+</resources>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_white_12radius"
+        android:paddingStart="@dimen/dp_12"
+        android:paddingEnd="@dimen/dp_8">
+
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/riv_header"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            android:layout_marginTop="@dimen/dp_12"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ava_default"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_oval="true" />
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_9"
+            android:layout_marginTop="@dimen/dp_2"
+            android:textColor="@color/future_text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/riv_header"
+            app:layout_constraintTop_toTopOf="@id/riv_header"
+            tools:text="希希" />
+
+
+        <LinearLayout
+            android:id="@+id/ll_center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_4"
+            android:orientation="horizontal"
+            app:layout_constraintStart_toStartOf="@id/tv_name"
+            app:layout_constraintTop_toBottomOf="@id/tv_name">
+
+            <LinearLayout
+                android:id="@+id/ll_sex"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_sex_women"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/dp_6"
+                android:paddingVertical="@dimen/dp_2">
+
+                <ImageView
+                    android:id="@+id/iv_sex"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_sex_man" />
+
+
+                <TextView
+                    android:id="@+id/tv_age"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp_3"
+                    android:text="20"
+                    android:textColor="@color/space_text_primary"
+                    android:textSize="10sp"
+                    app:layout_constraintBottom_toBottomOf="@id/iv_sex"
+                    app:layout_constraintStart_toEndOf="@id/iv_sex"
+                    app:layout_constraintTop_toTopOf="@id/iv_sex" />
+
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/tv_city"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_8"
+                android:background="@drawable/shape_city"
+                android:drawableLeft="@mipmap/img_location"
+                android:drawablePadding="@dimen/dp_4"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="@dimen/dp_8"
+                android:paddingVertical="@dimen/dp_2"
+                android:textColor="@color/space_text_body"
+                android:textSize="10sp"
+                android:visibility="gone"
+                tools:text="浙江省"
+                tools:visibility="visible" />
+
+
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/tv_sign"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_4"
+            android:layout_marginRight="@dimen/dp_9"
+            android:layout_marginBottom="@dimen/dp_11"
+            android:text="个性签名，个性签名签名签名签名签名"
+            android:textColor="@color/space_text_secondary"
+            android:textSize="12sp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/tv_name"
+            app:layout_constraintTop_toBottomOf="@id/ll_center" />
+
+
+        <TextView
+            android:id="@+id/tv_doing"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="@dimen/dp_2"
+            android:paddingHorizontal="@dimen/dp_8"
+            android:paddingVertical="@dimen/dp_4"
+            android:text="三个相亲中"
+            android:textColor="#fffc622a"
+            android:textSize="12sp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_0_5"
+            android:layout_marginTop="@dimen/dp_12"
+            android:background="@color/future_stroke"
+            app:layout_constraintTop_toBottomOf="@+id/riv_header" />
+
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/tv_enter_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_28"
+            android:layout_marginEnd="@dimen/dp_8"
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/dp_8"
+            android:text="个人主页"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="@dimen/sp_12"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/tv_enter_live"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeCornersRadius="@dimen/dp_22"
+            app:shapeGradientEndColor="#1CC2F4"
+            app:shapeGradientStartColor="#428EF5" />
+
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/tv_enter_live"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_28"
+            android:layout_marginEnd="@dimen/dp_8"
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/dp_8"
+            android:text="进入房间"
+            android:textColor="@color/color_FFFFFF"
+            android:textSize="@dimen/sp_12"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeCornersRadius="@dimen/dp_22"
+            app:shapeGradientEndColor="#FC622A"
+            app:shapeGradientStartColor="#FC355F" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    tools:context=".activity.WithdrawSuccessActivity">
+<com.benben.widget.ToolBarView
+    android:id="@+id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"/>
+
+    <ImageView
+        android:layout_width="125dp"
+        android:layout_height="90dp"
+        android:layout_marginTop="@dimen/dp_74"
+        android:src="@mipmap/icon_review_sucss" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_20"
+        android:text="提交申请成功"
+        android:textColor="@color/future_text_primary"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tv_pay_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_16"
+        android:text="提现方式：微信"
+        android:textColor="@color/space_text_tertiary"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/tv_withdraw_money"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_8"
+        android:text="提现金额：100星钻"
+        android:textColor="@color/space_text_tertiary"
+        android:textSize="14sp" />
+
+    <com.allen.library.shape.ShapeTextView
+        android:id="@+id/tv_master_consulting"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_36"
+        android:layout_marginTop="@dimen/dp_51"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/dp_42"
+        android:paddingVertical="@dimen/dp_8"
+        android:text="返回钱包"
+        android:textColor="@color/color_FFFFFF"
+        android:textSize="@dimen/sp_14"
+        android:visibility="gone"
+        app:shapeCornersRadius="@dimen/dp_22"
+        app:shapeGradientEndColor="@color/color_FC622A"
+        app:shapeGradientStartColor="@color/color_FC355F" />
+
+</LinearLayout>

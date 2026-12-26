@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <com.benben.widget.edittext.SearchEditText
+            android:id="@+id/search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_16"
+            android:paddingVertical="@dimen/dp_4"
+            app:seBackIconIsShow="false"
+            app:seEditClearIcon="@mipmap/icon_pop_close3"
+            app:seEditImeOptions="search"
+            app:seEditSolidColor="@color/color_363636"
+            app:seEditTextColor="@color/white"
+            app:seEditTextHintColor="@color/white"
+            app:seEditTextSize="@dimen/sp_12"
+            app:seIsShowClearIcon="true"
+            app:seSearchIcon="@mipmap/ic_search_gray"
+            app:seSearchEndColor="@color/color_363636"
+            app:seSearchGravity="no_search"
+            app:seSearchStarColor="@color/color_363636" />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <com.scwang.smart.refresh.layout.SmartRefreshLayout
+                android:id="@+id/refresh_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:srlEnablePreviewInEditMode="true">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rv_list"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <include
+                        android:id="@+id/noData"
+                        layout="@layout/widget_empty_view"
+                        android:visibility="gone" />
+                </RelativeLayout>
+
+
+            </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</layout>

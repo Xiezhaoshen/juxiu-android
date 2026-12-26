@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/future_surface"
+        android:orientation="vertical">
+
+        <com.benben.widget.ToolBarView
+            android:id="@+id/bar"
+            style="@style/bar_style"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:setRightImage="@mipmap/ic_calendar"
+            app:isShowRightIcon="true"
+            app:setTitleText="@string/balance_detail"/>
+
+        <com.flyco.tablayout.SlidingTabLayout
+            android:id="@+id/tab"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_47"
+            android:background="@drawable/shape_white_top16"
+            app:tl_indicator_color="@color/main_color"
+            app:tl_indicator_gravity="BOTTOM"
+            app:tl_indicator_height="@dimen/dp_4"
+            app:tl_indicator_style="NORMAL"
+            app:tl_indicator_width="@dimen/dp_25"
+            app:tl_tab_padding="@dimen/dp_20"
+            app:tl_textBold="SELECT"
+            app:tl_tab_space_equal="true"
+            app:tl_textSelectColor="@color/main_color"
+            app:tl_textUnselectColor="@color/future_text_primary"
+            app:tl_textsize="@dimen/font_size_16" />
+
+        <androidx.viewpager.widget.ViewPager
+            android:id="@+id/vp_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@color/future_surface" />
+
+
+    </LinearLayout>
+</layout>

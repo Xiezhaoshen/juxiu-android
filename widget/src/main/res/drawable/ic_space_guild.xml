@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 公会消息图标：盾牌 + 星，示意公会/组织 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E4F2EA"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,2.6 L20,5.6 L20,11.2 C20,16.1 16.6,20 12,21.4 C7.4,20 4,16.1 4,11.2 L4,5.6 L12,2.6 Z" />
+
+    <path
+        android:fillColor="#E4F2EA"
+        android:pathData="M12,8.2 L13.25,10.6 L15.9,11.0 L14.0,12.9 L14.45,15.5 L12,14.25 L9.55,15.5 L10,12.9 L8.1,11.0 L10.75,10.6 Z" />
+
+</vector>

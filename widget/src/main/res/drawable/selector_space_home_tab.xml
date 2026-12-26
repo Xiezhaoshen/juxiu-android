@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    首页频道标签文字色
+    选中：高亮黄绿（配合底部导航的绿黄渐变）
+    未选：次级灰绿
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/space_text_secondary" android:state_selected="false" />
+    <item android:color="#D2F06B" android:state_selected="true" />
+</selector>

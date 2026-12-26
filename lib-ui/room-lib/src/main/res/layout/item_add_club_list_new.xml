@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?><!-- RecyclerView 的 Item 布局 -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="data"
+            type="com.benben.room.bean.ClubListBean" />
+    </data>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+
+        android:id="@+id/item_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_16">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/riv_header"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            android:scaleType="centerCrop"
+            tools:src="@mipmap/img_test"
+            app:imageUrl="@{data.avatar}"
+
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_oval="true" />
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:layout_marginTop="@dimen/dp_2"
+            android:text='@{data.groupName??""}'
+            android:textColor="@color/space_text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/riv_header"
+            app:layout_constraintTop_toTopOf="@id/riv_header"
+            tools:text="手可摘星辰" />
+
+
+        <LinearLayout
+            android:id="@+id/ll_center"
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="@id/tv_name">
+
+
+            <TextView
+                android:id="@+id/tv_city"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_city"
+                android:drawableLeft="@mipmap/icon_people"
+                android:drawablePadding="@dimen/dp_4"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="@dimen/dp_8"
+                android:paddingVertical="@dimen/dp_2"
+                android:text='@{data.memberCount??""}'
+                android:textColor="@color/space_text_body"
+                android:textSize="10sp"
+                tools:text="浙江省" />
+
+
+        </LinearLayout>
+
+
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/tvAdd"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_28"
+            android:drawableStart="@mipmap/ic_add_group"
+            android:drawablePadding="@dimen/dp_8"
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/dp_6"
+            android:text="加入"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_12"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeCornersRadius="@dimen/dp_40"
+            app:shapeGradientAngle="left_right"
+            app:shapeGradientEndColor="#FC622A"
+            app:shapeGradientStartColor="#FC355F" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

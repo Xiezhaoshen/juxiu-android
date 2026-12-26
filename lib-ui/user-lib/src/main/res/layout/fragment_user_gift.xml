@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.flyco.tablayout.SlidingTabLayout
+            android:id="@+id/tabLayout"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_46"
+            app:tl_indicator_height="@dimen/dp_0"
+            app:tl_indicator_style="NORMAL"
+            app:tl_indicator_width="@dimen/dp_24"
+            app:tl_tab_padding="@dimen/dp_20"
+            app:tl_tab_space_equal="false"
+            app:tl_textBold="SELECT"
+            app:tl_textSelectColor="@color/color_3276FE"
+            app:tl_textUnselectColor="@color/future_text_primary"
+            app:tl_textsize="@dimen/sp_14" />
+
+        <LinearLayout
+            android:id="@+id/ll_gift_lighten"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_24"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="@dimen/dp_11"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:background="@drawable/shape_f8f8f8_16radius">
+
+            <TextView
+                android:id="@+id/tv_gift_lighten_on"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@drawable/shape_main_12radius"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/dp_12"
+                android:text="已点亮(0)"
+                android:textColor="@color/white"
+                android:textSize="@dimen/sp_11" />
+
+            <TextView
+                android:id="@+id/tv_gift_lighten_off"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/dp_12"
+                android:text="未点亮(0)"
+                android:textColor="@color/future_text_secondary"
+                android:textSize="@dimen/sp_11" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_apple_friend"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="@dimen/dp_11"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:background="@drawable/shape_fd93bb_fee4ee_32"
+            android:paddingHorizontal="@dimen/dp_12"
+            android:paddingVertical="@dimen/dp_4"
+            android:text="挚友申请 >"
+            android:textColor="@color/color_9A1F4D"
+            android:textSize="@dimen/sp_11"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <androidx.viewpager.widget.ViewPager
+            android:id="@+id/view_pager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/tabLayout" />
+
+    </RelativeLayout>
+
+</layout>

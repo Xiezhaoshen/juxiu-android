@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 登录输入框：半透明玻璃 + 薄荷细描边 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="20dp" />
+    <solid android:color="#5912221A" />
+    <stroke
+        android:width="0.5dp"
+        android:color="#295EE7AE" />
+</shape>

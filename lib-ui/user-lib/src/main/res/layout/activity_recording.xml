@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/future_surface"
+        android:orientation="vertical"
+        tools:ignore="MissingDefaultResource">
+
+        <com.benben.basecommon.widget.StatusBarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/future_surface"/>
+
+        <include
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            layout="@layout/layout_common_title_bar"
+            android:background="@color/future_surface"/>
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@color/future_surface">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="说出你的交友誓言"
+                android:textColor="@color/future_text_primary"
+                android:textSize="16sp"
+                android:gravity="center_horizontal"
+                android:layout_marginTop="@dimen/dp_20"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="实在不知道说什么的话，还可以参考下面的示例哦"
+                android:textColor="@color/space_text_secondary"
+                android:textSize="12sp"
+                android:layout_marginTop="@dimen/dp_11"
+                android:gravity="center_horizontal"
+                />
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/shape_white_8radius"
+                android:layout_marginHorizontal="@dimen/dp_16"
+                android:layout_marginTop="@dimen/dp_21">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="打个招呼"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="14sp"
+                    android:layout_marginTop="@dimen/dp_16"
+                    android:layout_marginLeft="@dimen/dp_12"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="热爱可抵岁月漫长，热爱可抵岁月漫长，热爱可抵岁
+月漫长热爱可抵岁月漫长，热爱可抵岁月漫长，热爱
+可抵岁月漫长，热爱可抵岁月漫长，热爱可抵岁月漫
+长，热爱可抵岁月漫长。"
+                    android:textColor="@color/space_text_tertiary"
+                    android:textSize="14sp"
+                    android:layout_marginHorizontal="@dimen/dp_12"
+                    android:layout_marginTop="@dimen/dp_9"
+                    android:layout_marginBottom="@dimen/dp_16"
+                    />
+
+            </LinearLayout>
+
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"/>
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_white_top12radius">
+
+
+                <TextView
+                    android:id="@+id/tv_tips"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="录制一段15秒以内的语音"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="13sp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:layout_marginTop="@dimen/dp_16"
+                    />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toBottomOf="@id/tv_tips"
+                    android:layout_marginTop="@dimen/dp_12"
+                    android:layout_marginHorizontal="@dimen/dp_12"/>
+
+
+
+                <TextView
+                    android:id="@+id/tv_times"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="00:00"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="16sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/rv_type"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:layout_marginTop="@dimen/dp_59"
+                    />
+
+
+                <RelativeLayout
+                    android:id="@+id/ll_sound"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toBottomOf="@id/tv_times"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:layout_marginTop="@dimen/dp_12">
+
+                    <ImageView
+                        android:id="@+id/iv_sound_play"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/img_recording"
+
+                        />
+
+
+                    <ImageView
+                        android:id="@+id/iv_sound_pause"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_record_palying"
+                        android:visibility="gone"/>
+
+                </RelativeLayout>
+
+
+
+                <TextView
+                    android:id="@+id/tv_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="点击开始录音"
+                    android:textColor="@color/space_text_secondary"
+                    android:textSize="12sp"
+                    app:layout_constraintStart_toStartOf="@id/ll_sound"
+                    app:layout_constraintEnd_toEndOf="@id/ll_sound"
+                    app:layout_constraintTop_toBottomOf="@id/ll_sound"
+                    android:layout_marginTop="@dimen/dp_12"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginBottom="@dimen/dp_36"
+                    />
+
+
+
+                <ImageView
+                    android:id="@+id/iv_sound_anew"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/img_sound_record_anew"
+                    app:layout_constraintTop_toTopOf="@id/ll_sound"
+                    app:layout_constraintBottom_toBottomOf="@id/ll_sound"
+                    app:layout_constraintStart_toStartOf="parent"
+                    android:layout_marginLeft="@dimen/dp_44"
+                    android:visibility="gone"
+                    tools:visibility="visible"/>
+                <TextView
+                    android:id="@+id/tv_sound_anew"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="重新录制"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="12sp"
+                    app:layout_constraintTop_toBottomOf="@id/iv_sound_anew"
+                    app:layout_constraintStart_toStartOf="@id/iv_sound_anew"
+                    app:layout_constraintEnd_toEndOf="@id/iv_sound_anew"
+                    android:layout_marginTop="@dimen/dp_8"
+                    android:visibility="gone"
+                    tools:visibility="visible"
+                    />
+
+
+                <ImageView
+                    android:id="@+id/iv_upload"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/img_sound_record_upload"
+                    app:layout_constraintTop_toTopOf="@id/ll_sound"
+                    app:layout_constraintBottom_toBottomOf="@id/ll_sound"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:layout_marginEnd="@dimen/dp_44"
+                    android:visibility="gone"
+                    tools:visibility="visible"/>
+
+
+                <TextView
+                    android:id="@+id/tv_upload"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="确认上传"
+                    android:textColor="@color/future_text_primary"
+                    android:textSize="12sp"
+                    app:layout_constraintTop_toBottomOf="@id/iv_upload"
+                    app:layout_constraintStart_toStartOf="@id/iv_upload"
+                    app:layout_constraintEnd_toEndOf="@id/iv_upload"
+                    android:layout_marginTop="@dimen/dp_8"
+                    android:visibility="gone"
+                    tools:visibility="visible"
+                    />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</layout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:id="@+id/c_level_bg"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="0dp"
+        android:src="@mipmap/ic_vip_person"
+        app:layout_constraintWidth_default="wrap"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/c_level"
+        android:layout_width="@dimen/dp_0"
+        android:layout_height="@dimen/dp_0"
+        android:gravity="center"
+        android:text="VIP 20"
+        android:textColor="@color/white"
+        android:textSize="@dimen/font_size_8"
+        android:textStyle="bold"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@id/c_level_bg"
+        app:layout_constraintEnd_toEndOf="@id/c_level_bg"
+        app:layout_constraintHorizontal_bias="0.88"
+        app:layout_constraintStart_toStartOf="@id/c_level_bg"
+        app:layout_constraintTop_toTopOf="@id/c_level_bg"
+        app:layout_constraintWidth_default="wrap" />
+</androidx.constraintlayout.widget.ConstraintLayout>

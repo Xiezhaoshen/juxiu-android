@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="input_email">请输入邮箱号</string>
+    <string name="agree_agreement">请先同意《用户注册协议》和《隐私政策》</string>
+</resources>

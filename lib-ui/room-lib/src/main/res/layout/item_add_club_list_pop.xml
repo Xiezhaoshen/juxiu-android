@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?><!-- RecyclerView 的 Item 布局 -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="data"
+            type="com.benben.room.bean.ClubPeopleBean" />
+
+        <import type="android.view.View" />
+    </data>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+
+        android:id="@+id/item_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_16">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/riv_header"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            android:scaleType="centerCrop"
+            tools:src="@mipmap/img_test"
+            app:imageUrl="@{data.avatar}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:riv_oval="true" />
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:layout_marginTop="@dimen/dp_2"
+            android:text='@{data.nickname??""}'
+
+            android:textColor="@color/space_text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/riv_header"
+            app:layout_constraintTop_toTopOf="@id/riv_header"
+            tools:text="手可摘星辰" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#fff55d88"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@id/riv_header"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/riv_header" />
+
+
+        <ImageView
+            android:id="@+id/iv_level"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_18"
+            android:layout_marginBottom="@dimen/dp_4"
+            app:imageUrl='@{data.consumeImage}'
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="@id/tv_name" />
+
+
+        <TextView
+            android:id="@+id/tv_level"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="5dp"
+            android:text='@{data.consumeLevel??""}'
+            android:textColor="@color/space_text_primary"
+            android:textSize="11sp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/iv_level"
+            app:layout_constraintEnd_toEndOf="@id/iv_level"
+            app:layout_constraintTop_toTopOf="@id/iv_level"
+            tools:text="19" />
+
+        <LinearLayout
+            android:id="@+id/ll_center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_6"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="@id/iv_level"
+            app:layout_constraintStart_toEndOf="@id/iv_level"
+            app:layout_constraintTop_toTopOf="@id/iv_level">
+
+            <LinearLayout
+                android:id="@+id/ll_sex"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_sex_women"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/dp_6"
+                android:paddingVertical="@dimen/dp_2">
+
+                <ImageView
+                    android:id="@+id/iv_sex"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_sex_man" />
+
+
+                <TextView
+                    android:id="@+id/tv_age"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp_3"
+                    android:text="20"
+                    android:textColor="@color/space_text_primary"
+                    android:textSize="10sp"
+                    app:layout_constraintBottom_toBottomOf="@id/iv_sex"
+                    app:layout_constraintStart_toEndOf="@id/iv_sex"
+                    app:layout_constraintTop_toTopOf="@id/iv_sex" />
+
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/tv_city"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_8"
+                android:background="@drawable/shape_city"
+                android:drawableLeft="@mipmap/img_location"
+                android:drawablePadding="@dimen/dp_4"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="@dimen/dp_8"
+                android:paddingVertical="@dimen/dp_2"
+                android:text='@{data.homeProvince??""}'
+                android:textColor="@color/space_text_body"
+                android:textSize="10sp"
+                tools:text="浙江省" />
+
+
+        </LinearLayout>
+
+
+        <com.allen.library.shape.ShapeTextView
+            android:id="@+id/isGroupOwer"
+            android:layout_width="@dimen/dp_68"
+            android:layout_height="@dimen/dp_28"
+            android:layout_marginLeft="@dimen/dp_8"
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/dp_6"
+            android:text="群主"
+            android:textColor="#FC622A"
+            android:textSize="@dimen/sp_14"
+            android:textStyle="bold"
+            android:visibility="@{data.type==1?View.VISIBLE:View.GONE}"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeCornersRadius="@dimen/dp_40"
+            app:shapeGradientAngle="left_right"
+            app:shapeGradientEndColor="@color/white"
+            app:shapeGradientStartColor="@color/white"
+            tools:visibility="visible" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

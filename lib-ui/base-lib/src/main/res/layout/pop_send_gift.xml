@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_white_top12"
+        tools:ignore="MissingDefaultResource">
+
+
+        <TextView
+            android:id="@+id/tv_gift_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="礼物"
+            android:textColor="@color/future_text_primary"
+            android:textSize="14sp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="@dimen/dp_16"
+            android:layout_marginLeft="@dimen/dp_16"
+            />
+        <androidx.viewpager.widget.ViewPager
+            android:id="@+id/viewPager"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_230"
+            app:layout_constraintTop_toBottomOf="@id/tv_gift_text"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            />
+        <com.benben.frame.base.utils.ViewPagerIndicator
+            android:id="@+id/vp_gift"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_4"
+            android:layout_gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/viewPager"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+
+        <TextView
+            android:id="@+id/tv_money"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="6723468"
+            android:textColor="#ff6c6a7f"
+            android:textSize="12sp"
+            android:drawableLeft="@mipmap/img_gold"
+            app:layout_constraintTop_toBottomOf="@id/vp_gift"
+            android:layout_marginTop="@dimen/dp_28"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginBottom="@dimen/dp_19"
+            android:drawablePadding="@dimen/dp_4"
+            android:gravity="center_vertical"
+            android:layout_marginLeft="@dimen/dp_19"
+            />
+        <TextView
+            android:id="@+id/tv_recharge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="充值 >"
+            android:textColor="@color/space_accent"
+            android:textSize="12sp"
+            android:paddingHorizontal="@dimen/dp_9"
+            android:paddingVertical="@dimen/dp_3"
+            app:layout_constraintTop_toTopOf="@id/tv_money"
+            app:layout_constraintStart_toEndOf="@id/tv_money"
+            app:layout_constraintBottom_toBottomOf="@id/tv_money"
+            android:layout_marginLeft="@dimen/dp_5"
+            />
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="数量"
+            android:textColor="@color/future_text_primary"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toStartOf="@id/et_num"
+            app:layout_constraintTop_toTopOf="@id/et_num"
+            app:layout_constraintBottom_toBottomOf="@id/et_num"
+            android:layout_marginRight="@dimen/dp_10"
+            />
+
+
+        <EditText
+            android:id="@+id/et_num"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1"
+            android:textColor="@color/future_text_primary"
+            android:textSize="14sp"
+            android:minWidth="57dp"
+            android:paddingVertical="@dimen/dp_3"
+            app:layout_constraintTop_toTopOf="@id/tv_send"
+            app:layout_constraintBottom_toBottomOf="@id/tv_send"
+            app:layout_constraintEnd_toStartOf="@id/tv_send"
+            android:layout_marginRight="@dimen/dp_20"
+            android:background="@drawable/shape_e7_3radius"
+            android:gravity="center"
+            android:singleLine="true"
+            android:inputType="number"
+            />
+        <TextView
+            android:id="@+id/tv_send"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="赠送"
+            android:textColor="@color/space_text_primary"
+            android:textSize="12sp"
+            app:layout_constraintTop_toTopOf="@id/tv_money"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="@id/tv_money"
+            android:layout_marginRight="@dimen/dp_12"
+            android:background="@drawable/shape_ff9521_24radius"
+            android:paddingHorizontal="@dimen/dp_21"
+            android:paddingVertical="@dimen/dp_6"
+            />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

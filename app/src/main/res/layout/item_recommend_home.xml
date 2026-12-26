@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_8radius"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginHorizontal="@dimen/dp_5"
+    android:layout_marginBottom="@dimen/dp_10">
+
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/riv_cover"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintDimensionRatio="1:1"
+        app:riv_corner_radius_top_left="@dimen/dp_8"
+        app:riv_corner_radius_top_right="@dimen/dp_8"
+        />
+
+
+    <TextView
+        android:id="@+id/tv_hot_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="热度：63"
+        android:textColor="@color/space_text_primary"
+        android:textSize="10sp"
+        android:drawableLeft="@mipmap/img_home_hot"
+        android:layout_marginTop="@dimen/dp_11"
+        android:layout_marginLeft="@dimen/dp_7"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+
+    <ImageView
+        android:id="@+id/iv_video_play"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="@id/riv_cover"
+        app:layout_constraintStart_toStartOf="@id/riv_cover"
+        app:layout_constraintEnd_toEndOf="@id/riv_cover"
+        app:layout_constraintBottom_toBottomOf="@id/riv_cover"
+        android:src="@mipmap/img_video_play"
+        android:visibility="gone"
+        tools:visibility="invisible"/>
+
+
+
+    <ImageView
+        android:id="@+id/iv_sex_bg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_7"
+        android:src="@mipmap/img_sex_man_bg"
+        app:layout_constraintStart_toStartOf="@id/riv_cover"
+        app:layout_constraintBottom_toBottomOf="@id/riv_cover"
+        android:layout_marginLeft="@dimen/dp_6"
+        android:layout_marginBottom="@dimen/dp_8"/>
+
+
+    <ImageView
+        android:id="@+id/iv_sex"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_3"
+        android:src="@mipmap/icon_sex_man"
+        app:layout_constraintBottom_toBottomOf="@id/iv_sex_bg"
+        app:layout_constraintStart_toStartOf="@id/iv_sex_bg"
+        app:layout_constraintTop_toTopOf="@id/iv_sex_bg" />
+
+
+    <TextView
+        android:id="@+id/tv_age"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_2"
+        android:text="20"
+        android:textColor="@color/space_text_primary"
+        android:textSize="10sp"
+        app:layout_constraintBottom_toBottomOf="@id/iv_sex"
+        app:layout_constraintStart_toEndOf="@id/iv_sex"
+        app:layout_constraintTop_toTopOf="@id/iv_sex" />
+
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="@id/iv_sex_bg"
+        app:layout_constraintStart_toEndOf="@id/iv_sex_bg"
+        android:layout_marginLeft="@dimen/dp_8"
+        app:layout_constraintBottom_toBottomOf="@id/iv_sex_bg"
+        app:layout_constraintEnd_toEndOf="@id/riv_cover"/>
+
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="画图的蔡菜菜"
+        android:textColor="@color/future_text_primary"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/riv_cover"
+        app:layout_constraintStart_toStartOf="@id/riv_cover"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginLeft="@dimen/dp_8"
+        android:singleLine="true"
+        android:ellipsize="end"
+        />
+
+    <TextView
+        android:id="@+id/tv_address"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="郑州丨56.15km"
+        android:textColor="@color/space_text_tertiary"
+        android:textSize="11sp"
+        app:layout_constraintStart_toStartOf="@id/tv_name"
+        app:layout_constraintTop_toBottomOf="@id/tv_name"
+        android:drawableLeft="@mipmap/img_location"
+        android:drawablePadding="@dimen/dp_4"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="@dimen/dp_12"
+        android:layout_marginTop="@dimen/dp_5"
+        android:gravity="center_vertical"
+        />
+
+
+
+
+    <ImageView
+        android:id="@+id/iv_video_bg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/img_home_item_video_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginRight="@dimen/dp_7"/>
+
+
+
+
+    <ImageView
+        android:id="@+id/iv_video"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/img_video_home"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/iv_video_bg"
+        android:layout_marginBottom="@dimen/dp_17"
+        android:layout_marginRight="@dimen/dp_4"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
